@@ -1,0 +1,15 @@
+[submodule "math"]
+	path = src/openai/math
+	url = https://github.com/openai/math.git
+[submodule "NavierStokesAndEuler"]
+	path = src/openai/NavierStokesAndEuler
+	url = https://github.com/openai/NavierStokesAndEuler.git
+[submodule "ten-proofs"]
+	path = src/openai/ten-proofs
+	url = https://github.com/openai/ten-proofs.git
+[submodule "formal-math"]
+	path = src/anthropic/formal-math
+	url = https://github.com/anthropics/formal-math.git
+[submodule "fermats-last-theorem"]
+	path = src/anthropic/fermats-last-theorem
+	url = https://github.com/anthropics/fermats-last-theorem.git
