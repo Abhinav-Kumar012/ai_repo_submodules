@@ -13,3 +13,165 @@
 [submodule "fermats-last-theorem"]
 	path = src/anthropic/fermats-last-theorem
 	url = https://github.com/anthropics/fermats-last-theorem.git
+[submodule "deepmind-research"]
+	path = src/deepmind/deepmind-research
+	url = https://github.com/google-deepmind/deepmind-research.git
+[submodule "formal-conjectures"]
+	path = src/deepmind/formal-conjectures
+	url = https://github.com/google-deepmind/formal-conjectures.git
+[submodule "cryptids"]
+	path = src/deepmind/cryptids
+	url = https://github.com/google-deepmind/cryptids.git
+[submodule "pre1500s"]
+	path = src/deepmind/formal-papers/pre1500s
+	url = https://github.com/google-deepmind/formal-papers-pre1500.git
+[submodule "1500s"]
+	path = src/deepmind/formal-papers/1500s
+	url = https://github.com/google-deepmind/formal-papers-1500s.git
+[submodule "1600s"]
+	path = src/deepmind/formal-papers/1600s
+	url = https://github.com/google-deepmind/formal-papers-1600s.git
+[submodule "1700s"]
+	path = src/deepmind/formal-papers/1700s
+	url = https://github.com/google-deepmind/formal-papers-1700s.git
+[submodule "1900s"]
+	path = src/deepmind/formal-papers/1900s
+	url = https://github.com/google-deepmind/formal-papers-1900s.git
+[submodule "1910s"]
+	path = src/deepmind/formal-papers/1910s
+	url = https://github.com/google-deepmind/formal-papers-1910s.git
+[submodule "1800s"]
+	path = src/deepmind/formal-papers/1800s
+	url = https://github.com/google-deepmind/formal-papers-1800s.git
+[submodule "1920s"]
+	path = src/deepmind/formal-papers/1920s
+	url = https://github.com/google-deepmind/formal-papers-1920s.git
+[submodule "2026"]
+	path = src/deepmind/formal-papers/2026
+	url = https://github.com/google-deepmind/formal-papers-2026.git
+[submodule "1930s"]
+	path = src/deepmind/formal-papers/1930s
+	url = https://github.com/google-deepmind/formal-papers-1930s.git
+[submodule "1950s"]
+	path = src/deepmind/formal-papers/1950s
+	url = https://github.com/google-deepmind/formal-papers-1950s.git
+[submodule "1940s"]
+	path = src/deepmind/formal-papers/1940s
+	url = https://github.com/google-deepmind/formal-papers-1940s.git
+[submodule "1960s"]
+	path = src/deepmind/formal-papers/1960s
+	url = https://github.com/google-deepmind/formal-papers-1960s.git
+[submodule "2024"]
+	path = src/deepmind/formal-papers/2024
+	url = https://github.com/google-deepmind/formal-papers-2024.git
+[submodule "2000"]
+	path = src/deepmind/formal-papers/2000
+	url = https://github.com/google-deepmind/formal-papers-2000.git
+[submodule "1970s"]
+	path = src/deepmind/formal-papers/1970s
+	url = https://github.com/google-deepmind/formal-papers-1970s.git
+[submodule "1980s"]
+	path = src/deepmind/formal-papers/1980s
+	url = https://github.com/google-deepmind/formal-papers-1980s.git
+[submodule "1990s"]
+	path = src/deepmind/formal-papers/1990s
+	url = https://github.com/google-deepmind/formal-papers-1990s.git
+[submodule "2002"]
+	path = src/deepmind/formal-papers/2002
+	url = https://github.com/google-deepmind/formal-papers-2002.git
+[submodule "2003"]
+	path = src/deepmind/formal-papers/2003
+	url = https://github.com/google-deepmind/formal-papers-2003.git
+[submodule "2008"]
+	path = src/deepmind/formal-papers/2008
+	url = https://github.com/google-deepmind/formal-papers-2008.git
+[submodule "2025"]
+	path = src/deepmind/formal-papers/2025
+	url = https://github.com/google-deepmind/formal-papers-2025.git
+[submodule "2009"]
+	path = src/deepmind/formal-papers/2009
+	url = https://github.com/google-deepmind/formal-papers-2009.git
+[submodule "2010"]
+	path = src/deepmind/formal-papers/2010
+	url = https://github.com/google-deepmind/formal-papers-2010.git
+[submodule "2011"]
+	path = src/deepmind/formal-papers/2011
+	url = https://github.com/google-deepmind/formal-papers-2011.git
+[submodule "2012"]
+	path = src/deepmind/formal-papers/2012
+	url = https://github.com/google-deepmind/formal-papers-2012.git
+[submodule "2014"]
+	path = src/deepmind/formal-papers/2014
+	url = https://github.com/google-deepmind/formal-papers-2014.git
+[submodule "2013"]
+	path = src/deepmind/formal-papers/2013
+	url = https://github.com/google-deepmind/formal-papers-2013.git
+[submodule "2015"]
+	path = src/deepmind/formal-papers/2015
+	url = https://github.com/google-deepmind/formal-papers-2015.git
+[submodule "2017"]
+	path = src/deepmind/formal-papers/2017
+	url = https://github.com/google-deepmind/formal-papers-2017.git
+[submodule "2016"]
+	path = src/deepmind/formal-papers/2016
+	url = https://github.com/google-deepmind/formal-papers-2016.git
+[submodule "2020"]
+	path = src/deepmind/formal-papers/2020
+	url = https://github.com/google-deepmind/formal-papers-2020.git
+[submodule "2018"]
+	path = src/deepmind/formal-papers/2018
+	url = https://github.com/google-deepmind/formal-papers-2018.git
+[submodule "2023"]
+	path = src/deepmind/formal-papers/2023
+	url = https://github.com/google-deepmind/formal-papers-2023.git
+[submodule "2019"]
+	path = src/deepmind/formal-papers/2019
+	url = https://github.com/google-deepmind/formal-papers-2019.git
+[submodule "2021"]
+	path = src/deepmind/formal-papers/2021
+	url = https://github.com/google-deepmind/formal-papers-2021.git
+[submodule "2022"]
+	path = src/deepmind/formal-papers/2022
+	url = https://github.com/google-deepmind/formal-papers-2022.git
+[submodule "2001"]
+	path = src/deepmind/formal-papers/2001
+	url = https://github.com/google-deepmind/formal-papers-2001.git
+[submodule "formal-papers"]
+	path = src/deepmind/formal-papers/formal-papers
+	url = https://github.com/google-deepmind/formal-papers.git
+[submodule "2007"]
+	path = src/deepmind/formal-papers/2007
+	url = https://github.com/google-deepmind/formal-papers-2007.git
+[submodule "2006"]
+	path = src/deepmind/formal-papers/2006
+	url = https://github.com/google-deepmind/formal-papers-2006.git
+[submodule "2004"]
+	path = src/deepmind/formal-papers/2004
+	url = https://github.com/google-deepmind/formal-papers-2004.git
+[submodule "2005"]
+	path = src/deepmind/formal-papers/2005
+	url = https://github.com/google-deepmind/formal-papers-2005.git
+[submodule "code-verification"]
+	path = src/deepmind/code-verification
+	url = https://github.com/google-deepmind/code-verification.git
+[submodule "superhuman"]
+	path = src/deepmind/superhuman
+	url = https://github.com/google-deepmind/superhuman.git
+[submodule "formal-quantum-computation"]
+	path = src/deepmind/formal-quantum-computation
+	url = https://github.com/google-deepmind/formal-quantum-computation.git
+[submodule "formal-putnam-like"]
+	path = src/deepmind/formal-putnam-like
+	url = https://github.com/google-deepmind/formal-putnam-like.git
+[submodule "alphaproof-nexus-results"]
+	path = src/deepmind/alphaproof-nexus-results
+	url = https://github.com/google-deepmind/alphaproof-nexus-results.git
+[submodule "miniF2F"]
+	path = src/deepmind/miniF2F
+	url = https://github.com/google-deepmind/miniF2F.git
+[submodule "formal-imo"]
+	path = src/deepmind/formal-imo
+	url = https://github.com/google-deepmind/formal-imo.git
+[submodule "debate"]
+	path = src/deepmind/debate
+	url = https://github.com/google-deepmind/debate.git
