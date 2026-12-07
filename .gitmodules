@@ -208,3 +208,6 @@
 [submodule "lean4"]
 	path = src/lean/lean4
 	url = https://github.com/leanprover/lean4.git
+[submodule "batteries"]
+	path = src/lean/batteries
+	url = https://github.com/leanprover-community/batteries.git
