@@ -178,3 +178,33 @@
 [submodule "alphaevolve_repository_of_problems"]
 	path = src/deepmind/alphaevolve_repository_of_problems
 	url = https://github.com/google-deepmind/alphaevolve_repository_of_problems.git
+[submodule "barrier-free-synch-proof"]
+	path = src/amazon/amazon-science/barrier-free-synch-proof
+	url = https://github.com/amazon-science/barrier-free-synch-proof.git
+[submodule "verify-rust-std"]
+	path = src/amazon/model-checking/verify-rust-std
+	url = https://github.com/model-checking/verify-rust-std.git
+[submodule "cslib"]
+	path = src/lean/cslib
+	url = https://github.com/leanprover/cslib.git
+[submodule "cedar"]
+	path = src/amazon/cedar-policy/cedar
+	url = https://github.com/cedar-policy/cedar.git
+[submodule "aeneas"]
+	path = src/lean/aeneas
+	url = https://github.com/AeneasVerif/aeneas.git
+[submodule "ArkLib"]
+	path = src/lean/ArkLib
+	url = https://github.com/Verified-zkEVM/ArkLib.git
+[submodule "mathlib4"]
+	path = src/lean/mathlib4
+	url = https://github.com/leanprover-community/mathlib4.git
+[submodule "riemann-hypothesis"]
+	path = src/lean/riemann-hypothesis
+	url = https://github.com/leanprover-community/riemann-hypothesis.git
+[submodule "physlib"]
+	path = src/lean/physlib
+	url = https://github.com/leanprover-community/physlib.git
+[submodule "lean4"]
+	path = src/lean/lean4
+	url = https://github.com/leanprover/lean4.git
