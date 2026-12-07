@@ -175,3 +175,6 @@
 [submodule "debate"]
 	path = src/deepmind/debate
 	url = https://github.com/google-deepmind/debate.git
+[submodule "alphaevolve_repository_of_problems"]
+	path = src/deepmind/alphaevolve_repository_of_problems
+	url = https://github.com/google-deepmind/alphaevolve_repository_of_problems.git
