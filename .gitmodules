@@ -211,3 +211,15 @@
 [submodule "batteries"]
 	path = src/lean/batteries
 	url = https://github.com/leanprover-community/batteries.git
+[submodule "global-law"]
+	path = src/lexifina/global-law
+	url = https://github.com/lexifina/global-law.git
+[submodule "lean-us-law"]
+	path = src/lexifina/lean-us-law
+	url = https://github.com/lexifina/lean-us-law.git
+[submodule "india-law"]
+	path = src/lexifina/india-law
+	url = https://github.com/lexifina/india-law.git
+[submodule "india-maharashtra-law"]
+	path = src/lexifina/india-maharashtra-law
+	url = https://github.com/lexifina/india-maharashtra-law.git
