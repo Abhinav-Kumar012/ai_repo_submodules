@@ -70,7 +70,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git switch -c "$BRANCH"
+          # -C (capital) creates the branch or resets it to the current HEAD,
+          # so re-runs on an existing branch don't fail.
+          git switch -C "$BRANCH"
           git commit -m "chore: update submodule references"
           git push --force-with-lease origin "$BRANCH"
 
@@ -85,8 +87,16 @@ jobs:
               --head "$BRANCH" \
               --title "chore: update submodule references" \
               --body "Updated automatically by the *Update submodule references* workflow. Remote HEADs were resolved with \`git ls-remote\` in parallel, so no submodule repository was cloned or fetched."
+          else
+            # PR already exists (e.g. a previous run is still open); the
+            # force-push above already updated its head branch, so nothing
+            # else is needed here.
+            :
           fi
           # Prefer auto-merge (waits for any required checks/reviews);
           # fall back to an immediate squash merge if auto-merge is disabled.
+          # If both fail (e.g. a required review is missing), leave the PR
+          # open instead of failing the whole run.
           gh pr merge "$BRANCH" --auto --squash --delete-branch \
-            || gh pr merge "$BRANCH" --squash --delete-branch
+            || gh pr merge "$BRANCH" --squash --delete-branch \
+            || echo "::notice::PR \`$BRANCH\` left open: merge blocked by pending checks or required reviews."
