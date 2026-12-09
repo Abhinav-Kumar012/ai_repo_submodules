@@ -226,3 +226,12 @@
 [submodule "lean-tax-models"]
 	path = src/lexifina/lean-tax-models
 	url = https://github.com/lexifina/lean-tax-models.git
+[submodule "tax-code-search"]
+	path = src/lexifina/tax-code-search
+	url = https://github.com/lexifina/tax-code-search.git
+[submodule "tax-calculator-search"]
+	path = src/lexifina/tax-calculator-search
+	url = https://github.com/lexifina/tax-calculator-search.git
+[submodule "tax-calculator-benchmarks"]
+	path = src/lexifina/tax-calculator-benchmarks
+	url = https://github.com/lexifina/tax-calculator-benchmarks.git
