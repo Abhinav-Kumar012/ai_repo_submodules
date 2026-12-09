@@ -1,0 +1,92 @@
+
+name: Update submodule references
+
+# Dependabot's `gitsubmodule` updater clones every submodule repository
+# (full history included) to work out which branch a pinned SHA belongs to.
+# With large repos such as Lean that times out, and dependabot.yml exposes
+# no shallow/parallel option to change it. This workflow instead runs
+# scripts/update_all_submodule_refs.sh, which resolves each remote HEAD with
+# `git ls-remote` (a ref-only query: no objects are cloned or fetched) in
+# parallel, then stages the new gitlinks.
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # daily, 06:00 UTC
+  workflow_dispatch:
+    inputs:
+      jobs:
+        description: "Parallel ls-remote jobs"
+        type: string
+        default: "32"
+      dry_run:
+        description: "Report updates without committing"
+        type: boolean
+        default: false
+
+concurrency:
+  group: update-submodule-refs
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+env:
+  BRANCH: chore/update-submodule-refs
+
+jobs:
+  update-refs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      # Superproject only: submodules:false and a shallow history mean no
+      # submodule (Lean included) is ever cloned by this job.
+      - name: Check out superproject (no submodules)
+        uses: actions/checkout@v4
+        with:
+          submodules: false
+          fetch-depth: 1
+
+      - name: Resolve remote HEADs in parallel (ls-remote, no clone)
+        id: update
+        env:
+          JOBS: ${{ inputs.jobs }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          args=(--jobs "${JOBS:-32}")
+          if [ "$DRY_RUN" = "true" ]; then
+            args+=(--dry-run)
+          fi
+          ./scripts/update_all_submodule_refs.sh "${args[@]}"
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit updated refs
+        if: steps.update.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          git commit -m "chore: update submodule references"
+          git push --force-with-lease origin "$BRANCH"
+
+      - name: Open PR and enable auto-merge
+        if: steps.update.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if ! gh pr view "$BRANCH" >/dev/null 2>&1; then
+            gh pr create \
+              --base main \
+              --head "$BRANCH" \
+              --title "chore: update submodule references" \
+              --body "Updated automatically by the *Update submodule references* workflow. Remote HEADs were resolved with \`git ls-remote\` in parallel, so no submodule repository was cloned or fetched."
+          fi
+          # Prefer auto-merge (waits for any required checks/reviews);
+          # fall back to an immediate squash merge if auto-merge is disabled.
+          gh pr merge "$BRANCH" --auto --squash --delete-branch \
+            || gh pr merge "$BRANCH" --squash --delete-branch
