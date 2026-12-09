@@ -223,3 +223,6 @@
 [submodule "india-maharashtra-law"]
 	path = src/lexifina/india-maharashtra-law
 	url = https://github.com/lexifina/india-maharashtra-law.git
+[submodule "lean-tax-models"]
+	path = src/lexifina/lean-tax-models
+	url = https://github.com/lexifina/lean-tax-models.git
