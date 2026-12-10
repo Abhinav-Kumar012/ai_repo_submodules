@@ -4,7 +4,7 @@ name: Update submodule references
 # then stages and commits the new gitlinks directly to main.
 on:
   schedule:
-    - cron: "0 6 * * *" # daily, 06:00 UTC
+    - cron: "53 5 * * *" # daily, 05:53 UTC (11:23 IST)
   workflow_dispatch:
 
 permissions:
