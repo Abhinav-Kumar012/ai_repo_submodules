@@ -13,13 +13,13 @@ permissions:
 jobs:
   update-refs:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 5
 
     steps:
       # Superproject only: submodules:false and shallow history mean no
       # submodule (Lean included) is ever cloned by this job.
       - name: Check out superproject (no submodules)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           submodules: false
           fetch-depth: 1
