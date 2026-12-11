@@ -5,6 +5,7 @@ name: Update submodule references
 on:
   schedule:
     - cron: "53 5 * * *" # daily, 05:53 UTC (11:23 IST)
+    - cron: "*/5 * * * *" # TEMPORARY TEST
   workflow_dispatch:
 
 permissions:
