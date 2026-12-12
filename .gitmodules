@@ -235,3 +235,15 @@
 [submodule "tax-calculator-benchmarks"]
 	path = src/lexifina/tax-calculator-benchmarks
 	url = https://github.com/lexifina/tax-calculator-benchmarks.git
+[submodule "LinearIndependenceLog2Pi2"]
+	path = src/individual/princeanand099/LinearIndependenceLog2Pi2
+	url = https://github.com/princeanand099/LinearIndependenceLog2Pi2.git
+[submodule "elliptic-log-lean"]
+	path = src/individual/princeanand099/elliptic-log-lean
+	url = https://github.com/princeanand099/elliptic-log-lean.git
+[submodule "effective-mahler-t-numbers-lean4"]
+	path = src/individual/princeanand099/effective-mahler-t-numbers-lean4
+	url = https://github.com/princeanand099/effective-mahler-t-numbers-lean4.git
+[submodule "irrationality-2adic-beta4-lean4"]
+	path = src/individual/princeanand099/irrationality-2adic-beta4-lean4
+	url = https://github.com/princeanand099/irrationality-2adic-beta4-lean4.git
