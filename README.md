@@ -1,33 +1,80 @@
 # ai_repo_submodules
-ai repo for submodules (math proofs and stuff)
 
-## Updating submodule references
+A curated index of interesting AI-related repositories from AI labs and the community, tracked as git submodules — spanning formal mathematics, formal verification, law, and more.
 
-Dependabot's `gitsubmodule` updater clones every submodule repository
-(full history included) to find which branch a pinned SHA belongs to. With
-large repos like Lean that times out, and `dependabot.yml` has no
-shallow/parallel option for it — so Dependabot is no longer used here.
+This repository does **not** vendor any of the tracked projects — it only pins specific commits (gitlinks) so you can see, diff, and bump what the AI labs and the community are publishing without cloning gigabytes of Lean builds.
 
-Instead, `.github/workflows/update-submodule-refs.yml` (daily) runs
-`scripts/update_all_submodule_refs.sh`, which resolves the remote HEAD of
-every submodule with `git ls-remote HEAD` — a ref-only query that transfers
-no objects or history — in parallel, then stages the new gitlinks and opens
-an auto-merging PR with all updates in one commit.
+## Why it's structured this way
 
-Run it manually:
+Many tracked repositories are large (mathlib-scale Lean projects and beyond). Cloning everything is impractical, so this superproject records only:
+
+- the submodule path and URL (`.gitmodules`), and
+- the pinned commit SHA for each submodule.
+
+Checking out the actual contents is opt-in and should be done shallowly (see [Cloning](#cloning)).
+
+## Layout
+
+Repositories are grouped by organization under `src/`. Folders are added as new sources appear; `.gitmodules` is the source of truth for what's tracked.
+
+- **`src/openai`** — OpenAI's formal-math releases and proofs.
+- **`src/anthropic`** — Anthropic's formal-math research artifacts.
+- **`src/deepmind`** — Google DeepMind's formalization corpus, including the era-organized `formal-papers` Lean libraries alongside benchmarks and verification projects.
+- **`src/lean`** — the Lean ecosystem core (toolchain, mathlib, batteries) and adjacent formalization projects built on it.
+- **`src/amazon`** — Amazon's formal verification and policy projects.
+- **`src/lexifina`** — formalized law and tax code.
+- **`src/individual`** — independent contributors' projects.
+- **`src/group`** — collaborative / community group efforts.
+
+## Cloning
+
+Clone everything shallowly:
 
 ```sh
-# Preview only: which refs would move, and to what
-./scripts/update_all_submodule_refs.sh --dry-run --jobs 32
-
-# Stage the updates in the index (review with `git diff --cached`)
-./scripts/update_all_submodule_refs.sh --jobs 32
-
-# Update a single submodule, or fail CI if anything is outdated
-./scripts/update_all_submodule_refs.sh src/lean/mathlib4
-./scripts/update_all_submodule_refs.sh --check
+git clone --recurse-submodules --shallow-submodules <this-repo-url>
 ```
 
-Nothing is ever cloned or fetched: the script only writes new gitlink SHAs
-into the index. To actually check out the submodules locally, use shallow
-clones, e.g. `git clone --recurse-submodules --shallow-submodules <url>`.
+Or check out only what you need:
+
+```sh
+git submodule update --init --depth 1 src/lean/mathlib4
+```
+
+## Maintenance
+
+Submodule references are bumped automatically by `.github/workflows/update-submodule-refs.yml`, which runs daily and pushes any updates to `main`. The workflow does the equivalent of:
+
+```sh
+./scripts/update_all_submodule_refs.sh --jobs 32
+```
+
+That script resolves every submodule's remote HEAD with `git ls-remote` — a ref-only query that transfers no objects or history, so multi-gigabyte repos cost the same as tiny ones — in parallel, then stages the new gitlinks. It never clones or fetches anything. Useful flags:
+
+```sh
+# Preview which refs would move, stage nothing
+./scripts/update_all_submodule_refs.sh --dry-run --jobs 32
+
+# Fail (exit 1) if any ref is outdated — for CI
+./scripts/update_all_submodule_refs.sh --check
+
+# Update a single submodule
+./scripts/update_all_submodule_refs.sh src/lean/mathlib4
+```
+
+To add a new submodule (also without cloning):
+
+```sh
+./scripts/add_sumodule_repo.sh <repo-url> <destination-path>
+```
+
+To bump a single submodule to its remote HEAD by hand:
+
+```sh
+./scripts/update_submodule_ref.sh <submodule-path>
+```
+
+## Notes
+
+- Upstream licenses apply to each submodule; see the individual repositories.
+- No submodule contents are vendored here — every path is a gitlink.
+- The list of tracked repositories lives in `.gitmodules` and may grow over time.
