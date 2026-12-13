@@ -253,3 +253,6 @@
 [submodule "pequalnp-proofs"]
 	path = src/group/open-goat/pequalnp-proofs
 	url = https://github.com/open-goat/pequalnp-proofs.git
+[submodule "awesome-ai-math"]
+	path = src/lists/alvarlaigna/awesome-ai-math
+	url = https://github.com/alvarlaigna/awesome-ai-math.git

@@ -25,6 +25,7 @@ Repositories are grouped by organization under `src/`. Folders are added as new 
 - **`src/lexifina`** — formalized law and tax code.
 - **`src/individual`** — independent contributors' projects.
 - **`src/group`** — collaborative / community group efforts.
+- **`src/lists`** — curated lists and indexes of AI-related repositories and resources.
 
 ## Cloning
 
