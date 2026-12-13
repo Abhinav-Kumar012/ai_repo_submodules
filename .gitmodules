@@ -247,3 +247,9 @@
 [submodule "irrationality-2adic-beta4-lean4"]
 	path = src/individual/princeanand099/irrationality-2adic-beta4-lean4
 	url = https://github.com/princeanand099/irrationality-2adic-beta4-lean4.git
+[submodule "open-math-agents"]
+	path = src/group/lefttosolve2/open-math-agents
+	url = https://github.com/lefttosolve2/open-math-agents.git
+[submodule "pequalnp-proofs"]
+	path = src/group/open-goat/pequalnp-proofs
+	url = https://github.com/open-goat/pequalnp-proofs.git
