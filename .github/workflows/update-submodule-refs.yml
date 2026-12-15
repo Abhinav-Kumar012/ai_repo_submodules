@@ -3,7 +3,7 @@ name: Update submodule references
 # Resolves each remote HEAD with `git ls-remote` (no clone/fetch) in parallel,
 # then stages and commits the new gitlinks directly to main.
 on:
-  schedule: # hoping it works (github gods plz grace this yaml file)
+  schedule:
     - cron: "53 5 * * *" # daily, 05:53 UTC (11:23 IST) 
   workflow_dispatch:
 
@@ -27,7 +27,7 @@ jobs:
       - name: Resolve remote HEADs in parallel (ls-remote, no clone)
         id: update
         run: |
-          ./scripts/update_all_submodule_refs.sh --jobs 32
+          ./scripts/update_all_submodule_refs.sh --jobs 64
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
