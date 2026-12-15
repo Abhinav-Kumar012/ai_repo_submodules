@@ -256,3 +256,48 @@
 [submodule "awesome-ai-math"]
 	path = src/lists/alvarlaigna/awesome-ai-math
 	url = https://github.com/alvarlaigna/awesome-ai-math.git
+[submodule "rocq"]
+	path = src/rocq-prover/rocq
+	url = https://github.com/rocq-prover/rocq.git
+[submodule "opam"]
+	path = src/rocq-prover/opam
+	url = https://github.com/rocq-prover/opam.git
+[submodule "platform"]
+	path = src/rocq-prover/platform
+	url = https://github.com/rocq-prover/platform.git
+[submodule "platform-docs"]
+	path = src/rocq-prover/platform-docs
+	url = https://github.com/rocq-prover/platform-docs.git
+[submodule "doc"]
+	path = src/rocq-prover/doc
+	url = https://github.com/rocq-prover/doc.git
+[submodule "equations"]
+	path = src/rocq-prover/equations
+	url = https://github.com/rocq-prover/equations.git
+[submodule "stdlib"]
+	path = src/rocq-prover/stdlib
+	url = https://github.com/rocq-prover/stdlib.git
+[submodule "oss-verify-proofs"]
+	path = src/theorem-labs/oss-verify-proofs
+	url = https://github.com/theorem-labs/oss-verify-proofs.git
+[submodule "rocq-linux-process-semantics"]
+	path = src/theorem-labs/rocq-linux-process-semantics
+	url = https://github.com/theorem-labs/rocq-linux-process-semantics.git
+[submodule "oss-verify"]
+	path = src/theorem-labs/oss-verify
+	url = https://github.com/theorem-labs/oss-verify.git
+[submodule "metarocq"]
+	path = src/rocq-prover/MetaRocq/metarocq
+	url = https://github.com/MetaRocq/metarocq.git
+[submodule "hawk"]
+	path = src/METR/hawk
+	url = https://github.com/METR/hawk.git
+[submodule "inspect_ai"]
+	path = src/gov/UKGovernmentBEIS/inspect_ai
+	url = https://github.com/UKGovernmentBEIS/inspect_ai.git
+[submodule "inspect_k8s_sandbox"]
+	path = src/gov/UKGovernmentBEIS/inspect_k8s_sandbox
+	url = https://github.com/UKGovernmentBEIS/inspect_k8s_sandbox.git
+[submodule "inspect_scout"]
+	path = src/meridianlabs-ai/inspect_scout
+	url = https://github.com/meridianlabs-ai/inspect_scout.git
