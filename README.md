@@ -20,6 +20,7 @@ Repositories are grouped by organization under `src/`. Folders are added as new 
 - **`src/openai`** — OpenAI's formal-math releases and proofs.
 - **`src/anthropic`** — Anthropic's formal-math research artifacts.
 - **`src/deepmind`** — Google DeepMind's formalization corpus, including the era-organized `formal-papers` Lean libraries alongside benchmarks and verification projects.
+- **`src/AxiomMath`** — Axiom Math's formal-math releases and proofs from AxiomProver: the CFSG formalization, IMO 2026 / Putnam 2025 solutions, and formalizations of research papers.
 - **`src/epoch-research`** — Epoch AI's AI-in-math research artifacts: the LeanOpenProblems benchmark and results, plus the `ai-math-arxiv` dataset behind their AI-use-in-math-research explorer.
 - **`src/lean`** — the Lean ecosystem core (toolchain, mathlib, batteries) and adjacent formalization projects built on it.
 - **`src/rocq-prover`** — the Rocq (formerly Coq) proof assistant ecosystem: the compiler, standard library, platform tooling and docs, Equations, and MetaRocq.

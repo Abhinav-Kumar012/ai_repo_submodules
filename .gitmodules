@@ -310,3 +310,234 @@
 [submodule "ai-math-arxiv"]
 	path = src/epoch-research/ai-math-arxiv
 	url = https://github.com/epoch-research/ai-math-arxiv.git
+[submodule "AgreeToDisagree"]
+	path = src/AxiomMath/AgreeToDisagree
+	url = https://github.com/AxiomMath/AgreeToDisagree.git
+[submodule "AnalyticRankExpDecay"]
+	path = src/AxiomMath/AnalyticRankExpDecay
+	url = https://github.com/AxiomMath/AnalyticRankExpDecay.git
+[submodule "AreaLaw2D"]
+	path = src/AxiomMath/AreaLaw2D
+	url = https://github.com/AxiomMath/AreaLaw2D.git
+[submodule "BGP212"]
+	path = src/AxiomMath/BGP212
+	url = https://github.com/AxiomMath/BGP212.git
+[submodule "BSDTamagawa"]
+	path = src/AxiomMath/BSDTamagawa
+	url = https://github.com/AxiomMath/BSDTamagawa.git
+[submodule "BandMatrixQUE"]
+	path = src/AxiomMath/BandMatrixQUE
+	url = https://github.com/AxiomMath/BandMatrixQUE.git
+[submodule "BerkovichUncu"]
+	path = src/AxiomMath/BerkovichUncu
+	url = https://github.com/AxiomMath/BerkovichUncu.git
+[submodule "Biswal"]
+	path = src/AxiomMath/Biswal
+	url = https://github.com/AxiomMath/Biswal.git
+[submodule "BondalThomsen"]
+	path = src/AxiomMath/BondalThomsen
+	url = https://github.com/AxiomMath/BondalThomsen.git
+[submodule "BrowningSawin"]
+	path = src/AxiomMath/BrowningSawin
+	url = https://github.com/AxiomMath/BrowningSawin.git
+[submodule "CFSG"]
+	path = src/AxiomMath/CFSG
+	url = https://github.com/AxiomMath/CFSG.git
+[submodule "CFSG-applications"]
+	path = src/AxiomMath/CFSG-applications
+	url = https://github.com/AxiomMath/CFSG-applications.git
+[submodule "CFSGCorollary"]
+	path = src/AxiomMath/CFSGCorollary
+	url = https://github.com/AxiomMath/CFSGCorollary.git
+[submodule "ClusterAlgebras"]
+	path = src/AxiomMath/ClusterAlgebras
+	url = https://github.com/AxiomMath/ClusterAlgebras.git
+[submodule "CollatzPositiveDensity"]
+	path = src/AxiomMath/CollatzPositiveDensity
+	url = https://github.com/AxiomMath/CollatzPositiveDensity.git
+[submodule "CycleCutoff"]
+	path = src/AxiomMath/CycleCutoff
+	url = https://github.com/AxiomMath/CycleCutoff.git
+[submodule "DedekindZetaZeroFree"]
+	path = src/AxiomMath/DedekindZetaZeroFree
+	url = https://github.com/AxiomMath/DedekindZetaZeroFree.git
+[submodule "EnumerativeCombinatorics"]
+	path = src/AxiomMath/EnumerativeCombinatorics
+	url = https://github.com/AxiomMath/EnumerativeCombinatorics.git
+[submodule "EulerianModularity"]
+	path = src/AxiomMath/EulerianModularity
+	url = https://github.com/AxiomMath/EulerianModularity.git
+[submodule "EvenExponentDihedralMonotonicity"]
+	path = src/AxiomMath/EvenExponentDihedralMonotonicity
+	url = https://github.com/AxiomMath/EvenExponentDihedralMonotonicity.git
+[submodule "Granville"]
+	path = src/AxiomMath/Granville
+	url = https://github.com/AxiomMath/Granville.git
+[submodule "GranvilleMoore"]
+	path = src/AxiomMath/GranvilleMoore
+	url = https://github.com/AxiomMath/GranvilleMoore.git
+[submodule "HJO"]
+	path = src/AxiomMath/HJO
+	url = https://github.com/AxiomMath/HJO.git
+[submodule "HJOa3Small"]
+	path = src/AxiomMath/HJOa3Small
+	url = https://github.com/AxiomMath/HJOa3Small.git
+[submodule "HigherDyson"]
+	path = src/AxiomMath/HigherDyson
+	url = https://github.com/AxiomMath/HigherDyson.git
+[submodule "HigherDyson2"]
+	path = src/AxiomMath/HigherDyson2
+	url = https://github.com/AxiomMath/HigherDyson2.git
+[submodule "HigherDyson3"]
+	path = src/AxiomMath/HigherDyson3
+	url = https://github.com/AxiomMath/HigherDyson3.git
+[submodule "IMO2026"]
+	path = src/AxiomMath/IMO2026
+	url = https://github.com/AxiomMath/IMO2026.git
+[submodule "LatentError"]
+	path = src/AxiomMath/LatentError
+	url = https://github.com/AxiomMath/LatentError.git
+[submodule "LeanEval-solutions"]
+	path = src/AxiomMath/LeanEval-solutions
+	url = https://github.com/AxiomMath/LeanEval-solutions.git
+[submodule "LogNarayana"]
+	path = src/AxiomMath/LogNarayana
+	url = https://github.com/AxiomMath/LogNarayana.git
+[submodule "LyonsWhite"]
+	path = src/AxiomMath/LyonsWhite
+	url = https://github.com/AxiomMath/LyonsWhite.git
+[submodule "MMP"]
+	path = src/AxiomMath/MMP
+	url = https://github.com/AxiomMath/MMP.git
+[submodule "Mordell"]
+	path = src/AxiomMath/Mordell
+	url = https://github.com/AxiomMath/Mordell.git
+[submodule "NewmanParity"]
+	path = src/AxiomMath/NewmanParity
+	url = https://github.com/AxiomMath/NewmanParity.git
+[submodule "PartitionElliptic"]
+	path = src/AxiomMath/PartitionElliptic
+	url = https://github.com/AxiomMath/PartitionElliptic.git
+[submodule "PartitionParity"]
+	path = src/AxiomMath/PartitionParity
+	url = https://github.com/AxiomMath/PartitionParity.git
+[submodule "PartitionPolynomial"]
+	path = src/AxiomMath/PartitionPolynomial
+	url = https://github.com/AxiomMath/PartitionPolynomial.git
+[submodule "PartitionZheng"]
+	path = src/AxiomMath/PartitionZheng
+	url = https://github.com/AxiomMath/PartitionZheng.git
+[submodule "PrimeGapsLib"]
+	path = src/AxiomMath/PrimeGapsLib
+	url = https://github.com/AxiomMath/PrimeGapsLib.git
+[submodule "PrincipalComponentError"]
+	path = src/AxiomMath/PrincipalComponentError
+	url = https://github.com/AxiomMath/PrincipalComponentError.git
+[submodule "Putnam2025"]
+	path = src/AxiomMath/Putnam2025
+	url = https://github.com/AxiomMath/Putnam2025.git
+[submodule "QBinomialTrace"]
+	path = src/AxiomMath/QBinomialTrace
+	url = https://github.com/AxiomMath/QBinomialTrace.git
+[submodule "QSeriesLib"]
+	path = src/AxiomMath/QSeriesLib
+	url = https://github.com/AxiomMath/QSeriesLib.git
+[submodule "RR_a3"]
+	path = src/AxiomMath/RR_a3
+	url = https://github.com/AxiomMath/RR_a3.git
+[submodule "RamanujanPetersson"]
+	path = src/AxiomMath/RamanujanPetersson
+	url = https://github.com/AxiomMath/RamanujanPetersson.git
+[submodule "RiemannJensen"]
+	path = src/AxiomMath/RiemannJensen
+	url = https://github.com/AxiomMath/RiemannJensen.git
+[submodule "RogersRamanujan"]
+	path = src/AxiomMath/RogersRamanujan
+	url = https://github.com/AxiomMath/RogersRamanujan.git
+[submodule "RogersRamanujan-artifacts"]
+	path = src/AxiomMath/RogersRamanujan-artifacts
+	url = https://github.com/AxiomMath/RogersRamanujan-artifacts.git
+[submodule "StableAdams"]
+	path = src/AxiomMath/StableAdams
+	url = https://github.com/AxiomMath/StableAdams.git
+[submodule "Stacks"]
+	path = src/AxiomMath/Stacks
+	url = https://github.com/AxiomMath/Stacks.git
+[submodule "SupersingularCongruences"]
+	path = src/AxiomMath/SupersingularCongruences
+	url = https://github.com/AxiomMath/SupersingularCongruences.git
+[submodule "TanArctan"]
+	path = src/AxiomMath/TanArctan
+	url = https://github.com/AxiomMath/TanArctan.git
+[submodule "TernaryPoly"]
+	path = src/AxiomMath/TernaryPoly
+	url = https://github.com/AxiomMath/TernaryPoly.git
+[submodule "Weil"]
+	path = src/AxiomMath/Weil
+	url = https://github.com/AxiomMath/Weil.git
+[submodule "ZeroFree"]
+	path = src/AxiomMath/ZeroFree
+	url = https://github.com/AxiomMath/ZeroFree.git
+[submodule "Zeta5Irrational"]
+	path = src/AxiomMath/Zeta5Irrational
+	url = https://github.com/AxiomMath/Zeta5Irrational.git
+[submodule "ZetaZeros"]
+	path = src/AxiomMath/ZetaZeros
+	url = https://github.com/AxiomMath/ZetaZeros.git
+[submodule "ZetaZerosV2"]
+	path = src/AxiomMath/ZetaZerosV2
+	url = https://github.com/AxiomMath/ZetaZerosV2.git
+[submodule "andrews_dhar_problem"]
+	path = src/AxiomMath/andrews_dhar_problem
+	url = https://github.com/AxiomMath/andrews_dhar_problem.git
+[submodule "challenge_3"]
+	path = src/AxiomMath/challenge_3
+	url = https://github.com/AxiomMath/challenge_3.git
+[submodule "dead-ends"]
+	path = src/AxiomMath/dead-ends
+	url = https://github.com/AxiomMath/dead-ends.git
+[submodule "erdos-public"]
+	path = src/AxiomMath/erdos-public
+	url = https://github.com/AxiomMath/erdos-public.git
+[submodule "erh-preprint"]
+	path = src/AxiomMath/erh-preprint
+	url = https://github.com/AxiomMath/erh-preprint.git
+[submodule "erh-totally-real"]
+	path = src/AxiomMath/erh-totally-real
+	url = https://github.com/AxiomMath/erh-totally-real.git
+[submodule "fel-polynomial"]
+	path = src/AxiomMath/fel-polynomial
+	url = https://github.com/AxiomMath/fel-polynomial.git
+[submodule "gdm-formal-conjectures"]
+	path = src/AxiomMath/gdm-formal-conjectures
+	url = https://github.com/AxiomMath/gdm-formal-conjectures.git
+[submodule "kaprekar4"]
+	path = src/AxiomMath/kaprekar4
+	url = https://github.com/AxiomMath/kaprekar4.git
+[submodule "lattice-triangle"]
+	path = src/AxiomMath/lattice-triangle
+	url = https://github.com/AxiomMath/lattice-triangle.git
+[submodule "parity-differential"]
+	path = src/AxiomMath/parity-differential
+	url = https://github.com/AxiomMath/parity-differential.git
+[submodule "partial-regularity"]
+	path = src/AxiomMath/partial-regularity
+	url = https://github.com/AxiomMath/partial-regularity.git
+[submodule "paucity"]
+	path = src/AxiomMath/paucity
+	url = https://github.com/AxiomMath/paucity.git
+[submodule "quadratic-dinv"]
+	path = src/AxiomMath/quadratic-dinv
+	url = https://github.com/AxiomMath/quadratic-dinv.git
+[submodule "ramanujan-tau-misses-primes"]
+	path = src/AxiomMath/ramanujan-tau-misses-primes
+	url = https://github.com/AxiomMath/ramanujan-tau-misses-primes.git
+[submodule "record-compositions"]
+	path = src/AxiomMath/record-compositions
+	url = https://github.com/AxiomMath/record-compositions.git
+[submodule "zeta-h123"]
+	path = src/AxiomMath/zeta-h123
+	url = https://github.com/AxiomMath/zeta-h123.git
+[submodule "PrimeNumberTheoremAnd"]
+	path = src/individual/AlexKontorovich/PrimeNumberTheoremAnd
+	url = https://github.com/AlexKontorovich/PrimeNumberTheoremAnd.git
