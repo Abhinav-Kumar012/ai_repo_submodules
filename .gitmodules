@@ -301,3 +301,12 @@
 [submodule "inspect_scout"]
 	path = src/meridianlabs-ai/inspect_scout
 	url = https://github.com/meridianlabs-ai/inspect_scout.git
+[submodule "LeanOpenProblems"]
+	path = src/epoch-research/LeanOpenProblems
+	url = https://github.com/epoch-research/LeanOpenProblems.git
+[submodule "LeanOpenProblems-results"]
+	path = src/epoch-research/LeanOpenProblems-results
+	url = https://github.com/epoch-research/LeanOpenProblems-results.git
+[submodule "ai-math-arxiv"]
+	path = src/epoch-research/ai-math-arxiv
+	url = https://github.com/epoch-research/ai-math-arxiv.git
