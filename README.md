@@ -20,8 +20,14 @@ Repositories are grouped by organization under `src/`. Folders are added as new 
 - **`src/openai`** — OpenAI's formal-math releases and proofs.
 - **`src/anthropic`** — Anthropic's formal-math research artifacts.
 - **`src/deepmind`** — Google DeepMind's formalization corpus, including the era-organized `formal-papers` Lean libraries alongside benchmarks and verification projects.
+- **`src/epoch-research`** — Epoch AI's AI-in-math research artifacts: the LeanOpenProblems benchmark and results, plus the `ai-math-arxiv` dataset behind their AI-use-in-math-research explorer.
 - **`src/lean`** — the Lean ecosystem core (toolchain, mathlib, batteries) and adjacent formalization projects built on it.
+- **`src/rocq-prover`** — the Rocq (formerly Coq) proof assistant ecosystem: the compiler, standard library, platform tooling and docs, Equations, and MetaRocq.
+- **`src/theorem-labs`** — Theorem's OSS Verify program: formal verification of open-source fuzz targets (RISC-V binaries) with machine-checked Rocq proofs.
 - **`src/amazon`** — Amazon's formal verification and policy projects.
+- **`src/gov`** — government repositories from around the world (currently UK: BEIS / UK AI Security Institute, including the Inspect AI evaluation framework and its Kubernetes sandbox).
+- **`src/meridianlabs-ai`** — Meridian Labs' tooling, including Inspect Scout for analyzing Inspect AI evaluation logs at scale.
+- **`src/METR`** — METR's Hawk platform for running Inspect AI evaluations at scale in the cloud.
 - **`src/lexifina`** — formalized law and tax code.
 - **`src/individual`** — independent contributors' projects.
 - **`src/group`** — collaborative / community group efforts.
