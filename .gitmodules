@@ -541,3 +541,30 @@
 [submodule "PrimeNumberTheoremAnd"]
 	path = src/individual/AlexKontorovich/PrimeNumberTheoremAnd
 	url = https://github.com/AlexKontorovich/PrimeNumberTheoremAnd.git
+[submodule "laver-reflection"]
+	path = src/individual/Rogerhu12/laver-reflection
+	url = https://github.com/Rogerhu12/laver-reflection.git
+[submodule "continuous-flexibility"]
+	path = src/individual/Rogerhu12/continuous-flexibility
+	url = https://github.com/Rogerhu12/continuous-flexibility.git
+[submodule "math-preprints"]
+	path = src/individual/Rogerhu12/math-preprints
+	url = https://github.com/Rogerhu12/math-preprints.git
+[submodule "hecke-seven-eighths"]
+	path = src/individual/Rogerhu12/hecke-seven-eighths
+	url = https://github.com/Rogerhu12/hecke-seven-eighths.git
+[submodule "math-research-public"]
+	path = src/individual/Rogerhu12/math-research-public
+	url = https://github.com/Rogerhu12/math-research-public.git
+[submodule "openai-math-extensions"]
+	path = src/individual/Rogerhu12/openai-math-extensions
+	url = https://github.com/Rogerhu12/openai-math-extensions.git
+[submodule "convex-nivat-lean"]
+	path = src/individual/Rogerhu12/convex-nivat-lean
+	url = https://github.com/Rogerhu12/convex-nivat-lean.git
+[submodule "Erdos1045"]
+	path = src/individual/Rogerhu12/Erdos1045
+	url = https://github.com/Rogerhu12/Erdos1045.git
+[submodule "erdos888-sharp"]
+	path = src/individual/Rogerhu12/erdos888-sharp
+	url = https://github.com/Rogerhu12/erdos888-sharp.git
