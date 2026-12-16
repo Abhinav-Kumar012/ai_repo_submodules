@@ -568,3 +568,9 @@
 [submodule "erdos888-sharp"]
 	path = src/individual/Rogerhu12/erdos888-sharp
 	url = https://github.com/Rogerhu12/erdos888-sharp.git
+[submodule "kzoacn-math"]
+	path = src/individual/kzoacn/kzoacn-math
+	url = https://github.com/kzoacn/math.git
+[submodule "goldbach-proofs"]
+	path = src/group/CGandGameEngineLearner/goldbach-proofs
+	url = https://github.com/CGandGameEngineLearner/goldbach-proofs.git
