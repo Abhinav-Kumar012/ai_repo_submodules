@@ -111,3 +111,13 @@ To bump a single submodule to its remote HEAD by hand:
 - Upstream licenses apply to each submodule; see the individual repositories.
 - No submodule contents are vendored here — every path is a gitlink.
 - The list of tracked repositories lives in `.gitmodules` and may grow over time.
+
+## Licensing and Third-Party Content
+
+This repository contains references to third-party projects through Git submodules.
+
+I do not claim ownership of any third-party projects or their contents. Each submodule remains the property of its respective authors and contributors and is governed by its own license.
+
+The license of this repository applies only to original contributions made by me, excluding third-party materials.
+
+Please refer to the respective upstream repositories for their licensing terms.
