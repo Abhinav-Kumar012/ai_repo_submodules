@@ -761,7 +761,7 @@
 	path = src/mistralai/FLTEval
 	url = https://github.com/mistralai/FLTEval
 [submodule "lean-pool"]
-	path = src/Vilin97/lean-pool
+	path = src/individual/Vilin97/lean-pool
 	url = https://github.com/Vilin97/lean-pool
 [submodule "FLT"]
 	path = src/ImperialCollegeLondon/FLT
