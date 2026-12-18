@@ -784,3 +784,6 @@
 [submodule "erdosproblems"]
 	path = src/individual/teorth/erdosproblems
 	url = https://github.com/teorth/erdosproblems.git
+[submodule "RH-Alpoge-Reconstruction"]
+	path = src/individual/jimjamzola/RH-Alpoge-Reconstruction
+	url = https://github.com/jimjamzola/RH-Alpoge-Reconstruction.git
