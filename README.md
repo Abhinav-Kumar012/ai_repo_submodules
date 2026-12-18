@@ -21,8 +21,18 @@ Repositories are grouped by organization under [`src/`](src/). Folders are added
 - **[`src/anthropic`](src/anthropic/)** — Anthropic's formal-math research artifacts.
 - **[`src/deepmind`](src/deepmind/)** — Google DeepMind's formalization corpus, including the era-organized `formal-papers` Lean libraries alongside benchmarks and verification projects.
 - **[`src/google-research`](src/google-research/)** — Google Research's Lean 4 formalization of the symmetric q-stability conjecture for Boolean functions (arXiv:2612.11578).
+- **[`src/math-inc`](src/math-inc/)** — Math, Inc.'s Gauss-autoformalized Lean results: sphere packing in dimensions 8 and 24, the strong PNT, the Riemann Hypothesis for curves, Kakeya over finite fields, the FRI protocol's security proof, and Erdős 1196.
+- **[`src/harmonic-ai`](src/harmonic-ai/)** — Harmonic's Aristotle: Lean proofs for IMO 2025 (gold-medal performance).
+- **[`src/MoonshotAI`](src/MoonshotAI/)** — Moonshot/Kimi: the Kimina Prover (paper and artifacts) and the CombiBench combinatorics benchmark.
+- **[`src/deepseek-ai`](src/deepseek-ai/)** — DeepSeek-Prover-V2: subgoal-decomposition RL prover for Lean 4.
+- **[`src/Huawei-AI4Math`](src/Huawei-AI4Math/)** — Mathesis: natural language → Lean formalization pipeline (Gaokao benchmark).
+- **[`src/MiniMax-AI`](src/MiniMax-AI/)** — MiniMax research artifacts, including Lean-verified counterexamples to the bent-function conjectures (Tokareva).
 - **[`src/AxiomMath`](src/AxiomMath/)** — Axiom Math's formal-math releases and proofs from AxiomProver: the CFSG formalization, IMO 2026 / Putnam 2025 solutions, and formalizations of research papers.
 - **[`src/epoch-research`](src/epoch-research/)** — Epoch AI's AI-in-math research artifacts: the LeanOpenProblems benchmark and results, plus the `ai-math-arxiv` dataset behind their AI-use-in-math-research explorer.
+- **[`src/facebookresearch`](src/facebookresearch/)** — Meta's ATLAS: a dependency graph of formalizable mathematics and science (Lean), spanning biology, economics, materials science, chemistry and more.
+- **[`src/lean-dojo`](src/lean-dojo/)** — LeanDojo: QuantumLean-Bench, a quantum-science reasoning benchmark with Lean formalizations (AI4Physics @ ICML 2026).
+- **[`src/richardsondx`](src/richardsondx/)** — the Science in Lean program: Lean libraries for astronomy, chemistry, biology, earth and climate science, neuroscience, medicine, ecology, materials science and physics, plus the program hub.
+- **[`src/science`](src/science/)** — independent science-formalization projects, grouped by owner: `lamm-mit/FormalGen`, `souspilot/Lean4PHYS_WIP`, `jmeadows17/formal-science`, `QuAIR/Lean-QIT`, `QudeLeap/Lean-QuantumAlg`, `LionSR/QICLean`, `physical-superintelligence/oqp-batch-2026`, `eic/EpsilonEridani`, `humanfia/hoa` (IMO/IPhO/IChO/IBO).
 - **[`src/lean`](src/lean/)** — the Lean ecosystem core (toolchain, mathlib, batteries) and adjacent formalization projects built on it.
 - **[`src/rocq-prover`](src/rocq-prover/)** — the Rocq (formerly Coq) proof assistant ecosystem: the compiler, standard library, platform tooling and docs, Equations, and MetaRocq.
 - **[`src/theorem-labs`](src/theorem-labs/)** — Theorem's OSS Verify program: formal verification of open-source fuzz targets (RISC-V binaries) with machine-checked Rocq proofs.
@@ -30,10 +40,11 @@ Repositories are grouped by organization under [`src/`](src/). Folders are added
 - **[`src/gov`](src/gov/)** — government repositories from around the world (currently UK: BEIS / UK AI Security Institute, including the Inspect AI evaluation framework and its Kubernetes sandbox).
 - **[`src/meridianlabs-ai`](src/meridianlabs-ai/)** — Meridian Labs' tooling, including Inspect Scout for analyzing Inspect AI evaluation logs at scale.
 - **[`src/METR`](src/METR/)** — METR's Hawk platform for running Inspect AI evaluations at scale in the cloud.
-- **[`src/lexifina`](src/lexifina/)** — formalized law and tax code.
+- **[`src/lexifina`](src/lexifina/)** — formalized law and tax code, including `china-law`, the China law-history corpus.
+- **[`src/law`](src/law/)** — independent legal-formalization projects, grouped by owner: `lean-cn-law` (China), `lean-ch-law` (Switzerland), `portugalean` (Portugal), `lean-brlaw` (Brazil), `lean-canadian-law` / `lean-qc-law` / `lean-on-law` (Canada), `eu-law-lean` ×2 (EU, AI Act / GDPR / DSA / DMA), `dvns-law` (Italy), and `legal-lean` (framework).
 - **[`src/individual`](src/individual/)** — independent contributors' projects.
 - **[`src/group`](src/group/)** — collaborative / community group efforts.
-- **[`src/lists`](src/lists/)** — curated lists and indexes of AI-related repositories and resources.
+- **[`src/lists`](src/lists/)** — curated lists and indexes of AI-related repositories and resources, including `lexifina/awesome-formal-law` (index of law-formalization projects).
 
 ## Cloning
 

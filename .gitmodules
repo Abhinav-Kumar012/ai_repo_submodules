@@ -580,3 +580,144 @@
 [submodule "symmetric-q-stability-lean"]
 	path = src/google-research/symmetric-q-stability-lean
 	url = https://github.com/google-research/symmetric-q-stability-lean.git
+[submodule "Sphere-Packing-Lean"]
+	path = src/math-inc/Sphere-Packing-Lean
+	url = https://github.com/math-inc/Sphere-Packing-Lean
+[submodule "strongpnt"]
+	path = src/math-inc/strongpnt
+	url = https://github.com/math-inc/strongpnt
+[submodule "RiemannHypothesisCurves"]
+	path = src/math-inc/RiemannHypothesisCurves
+	url = https://github.com/math-inc/RiemannHypothesisCurves
+[submodule "KakeyaFiniteFields"]
+	path = src/math-inc/KakeyaFiniteFields
+	url = https://github.com/math-inc/KakeyaFiniteFields
+[submodule "ZkLinalg"]
+	path = src/math-inc/ZkLinalg
+	url = https://github.com/math-inc/ZkLinalg
+[submodule "Erdos1196"]
+	path = src/math-inc/Erdos1196
+	url = https://github.com/math-inc/Erdos1196
+[submodule "IMO2025"]
+	path = src/harmonic-ai/IMO2025
+	url = https://github.com/harmonic-ai/IMO2025
+[submodule "Kimina-Prover-Preview"]
+	path = src/MoonshotAI/Kimina-Prover-Preview
+	url = https://github.com/MoonshotAI/Kimina-Prover-Preview
+[submodule "CombiBench"]
+	path = src/MoonshotAI/CombiBench
+	url = https://github.com/MoonshotAI/CombiBench
+[submodule "DeepSeek-Prover-V2"]
+	path = src/deepseek-ai/DeepSeek-Prover-V2
+	url = https://github.com/deepseek-ai/DeepSeek-Prover-V2
+[submodule "Mathesis"]
+	path = src/Huawei-AI4Math/Mathesis
+	url = https://github.com/Huawei-AI4Math/Mathesis
+[submodule "Research"]
+	path = src/MiniMax-AI/Research
+	url = https://github.com/MiniMax-AI/Research
+[submodule "atlas-lean"]
+	path = src/facebookresearch/atlas-lean
+	url = https://github.com/facebookresearch/atlas-lean
+[submodule "QuantumLean-Bench"]
+	path = src/lean-dojo/QuantumLean-Bench
+	url = https://github.com/lean-dojo/QuantumLean-Bench
+[submodule "science-in-lean"]
+	path = src/richardsondx/science-in-lean
+	url = https://github.com/richardsondx/science-in-lean
+[submodule "lean-astronomy"]
+	path = src/richardsondx/lean-astronomy
+	url = https://github.com/richardsondx/lean-astronomy
+[submodule "lean-chemistry"]
+	path = src/richardsondx/lean-chemistry
+	url = https://github.com/richardsondx/lean-chemistry
+[submodule "lean-biology"]
+	path = src/richardsondx/lean-biology
+	url = https://github.com/richardsondx/lean-biology
+[submodule "lean-earth-science"]
+	path = src/richardsondx/lean-earth-science
+	url = https://github.com/richardsondx/lean-earth-science
+[submodule "lean-climate-science"]
+	path = src/richardsondx/lean-climate-science
+	url = https://github.com/richardsondx/lean-climate-science
+[submodule "lean-neuroscience"]
+	path = src/richardsondx/lean-neuroscience
+	url = https://github.com/richardsondx/lean-neuroscience
+[submodule "lean-medicine"]
+	path = src/richardsondx/lean-medicine
+	url = https://github.com/richardsondx/lean-medicine
+[submodule "lean-ecology"]
+	path = src/richardsondx/lean-ecology
+	url = https://github.com/richardsondx/lean-ecology
+[submodule "lean-materials-science"]
+	path = src/richardsondx/lean-materials-science
+	url = https://github.com/richardsondx/lean-materials-science
+[submodule "physics-in-lean"]
+	path = src/richardsondx/physics-in-lean
+	url = https://github.com/richardsondx/physics-in-lean
+[submodule "FormalGen"]
+	path = src/science/lamm-mit/FormalGen
+	url = https://github.com/lamm-mit/FormalGen
+[submodule "Lean4PHYS_WIP"]
+	path = src/science/souspilot/Lean4PHYS_WIP
+	url = https://github.com/souspilot/Lean4PHYS_WIP
+[submodule "formal-science"]
+	path = src/science/jmeadows17/formal-science
+	url = https://github.com/jmeadows17/formal-science
+[submodule "Lean-QIT"]
+	path = src/science/QuAIR/Lean-QIT
+	url = https://github.com/QuAIR/Lean-QIT
+[submodule "Lean-QuantumAlg"]
+	path = src/science/QudeLeap/Lean-QuantumAlg
+	url = https://github.com/QudeLeap/Lean-QuantumAlg
+[submodule "QICLean"]
+	path = src/science/LionSR/QICLean
+	url = https://github.com/LionSR/QICLean
+[submodule "oqp-batch-2026"]
+	path = src/science/physical-superintelligence/oqp-batch-2026
+	url = https://github.com/physical-superintelligence/oqp-batch-2026
+[submodule "EpsilonEridani"]
+	path = src/science/eic/EpsilonEridani
+	url = https://github.com/eic/EpsilonEridani
+[submodule "hoa"]
+	path = src/science/humanfia/hoa
+	url = https://github.com/humanfia/hoa
+[submodule "lean-cn-law"]
+	path = src/law/lean-cn-law/lean-cn-law
+	url = https://github.com/lean-cn-law/lean-cn-law
+[submodule "lean-ch-law"]
+	path = src/law/swissspidy/lean-ch-law
+	url = https://github.com/swissspidy/lean-ch-law
+[submodule "portugalean"]
+	path = src/law/microchipgnu/portugalean
+	url = https://github.com/microchipgnu/portugalean
+[submodule "lean-brlaw"]
+	path = src/law/caarlos0/lean-brlaw
+	url = https://github.com/caarlos0/lean-brlaw
+[submodule "lean-canadian-law"]
+	path = src/law/richardsondx/lean-canadian-law
+	url = https://github.com/richardsondx/lean-canadian-law
+[submodule "lean-qc-law"]
+	path = src/law/andrewkoumoudjian/lean-qc-law
+	url = https://github.com/andrewkoumoudjian/lean-qc-law
+[submodule "lean-on-law"]
+	path = src/law/jaxson/lean-on-law
+	url = https://github.com/jaxson/lean-on-law
+[submodule "eu-law-lean"]
+	path = src/law/ValentinStrach/eu-law-lean
+	url = https://github.com/ValentinStrach/eu-law-lean
+[submodule "dvns-law"]
+	path = src/law/dg996/dvns-law
+	url = https://github.com/dg996/dvns-law
+[submodule "legal-lean"]
+	path = src/law/edu-ap/legal-lean
+	url = https://github.com/edu-ap/legal-lean
+[submodule "awesome-formal-law"]
+	path = src/lists/lexifina/awesome-formal-law
+	url = https://github.com/lexifina/awesome-formal-law
+[submodule "china-law"]
+	path = src/lexifina/china-law
+	url = https://github.com/lexifina/china-law
+[submodule "pzauner-eu-law-lean"]
+	path = src/law/pzauner/eu-law-lean
+	url = https://github.com/pzauner/eu-law-lean
