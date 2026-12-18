@@ -721,3 +721,54 @@
 [submodule "pzauner-eu-law-lean"]
 	path = src/law/pzauner/eu-law-lean
 	url = https://github.com/pzauner/eu-law-lean
+[submodule "TauCeti"]
+	path = src/lean/TauCeti
+	url = https://github.com/TauCetiProject/TauCeti
+[submodule "TauCetiRoadmap"]
+	path = src/lean/TauCetiRoadmap
+	url = https://github.com/TauCetiProject/TauCetiRoadmap
+[submodule "TauCetiReview"]
+	path = src/lean/TauCetiReview
+	url = https://github.com/TauCetiProject/TauCetiReview
+[submodule "Seed-Prover"]
+	path = src/ByteDance-Seed/Seed-Prover
+	url = https://github.com/ByteDance-Seed/Seed-Prover
+[submodule "Goedel-Prover"]
+	path = src/Goedel-LM/Goedel-Prover
+	url = https://github.com/Goedel-LM/Goedel-Prover
+[submodule "Goedel-Prover-V2"]
+	path = src/Goedel-LM/Goedel-Prover-V2
+	url = https://github.com/Goedel-LM/Goedel-Prover-V2
+[submodule "Goedel-Prover-V3"]
+	path = src/princeton-pli/Goedel-Prover-V3
+	url = https://github.com/princeton-pli/Goedel-Prover-V3
+[submodule "Hyra-results"]
+	path = src/Tencent-Hunyuan/Hyra-results
+	url = https://github.com/Tencent-Hunyuan/Hyra-results
+[submodule "StepFun-Prover-Preview"]
+	path = src/stepfun-ai/StepFun-Prover-Preview
+	url = https://github.com/stepfun-ai/StepFun-Prover-Preview
+[submodule "StepFun-Formalizer"]
+	path = src/stepfun-ai/StepFun-Formalizer
+	url = https://github.com/stepfun-ai/StepFun-Formalizer
+[submodule "OProver"]
+	path = src/multimodal-art-projection/OProver
+	url = https://github.com/multimodal-art-projection/OProver
+[submodule "LeanstralSafeVerify"]
+	path = src/mistralai/LeanstralSafeVerify
+	url = https://github.com/mistralai/LeanstralSafeVerify
+[submodule "FLTEval"]
+	path = src/mistralai/FLTEval
+	url = https://github.com/mistralai/FLTEval
+[submodule "lean-pool"]
+	path = src/Vilin97/lean-pool
+	url = https://github.com/Vilin97/lean-pool
+[submodule "FLT"]
+	path = src/ImperialCollegeLondon/FLT
+	url = https://github.com/ImperialCollegeLondon/FLT
+[submodule "alphageometry"]
+	path = src/deepmind/alphageometry
+	url = https://github.com/google-deepmind/alphageometry
+[submodule "alphageometry2"]
+	path = src/deepmind/alphageometry2
+	url = https://github.com/google-deepmind/alphageometry2
