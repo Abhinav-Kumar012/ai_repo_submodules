@@ -772,3 +772,6 @@
 [submodule "alphageometry2"]
 	path = src/deepmind/alphageometry2
 	url = https://github.com/google-deepmind/alphageometry2
+[submodule "rattle"]
+	path = src/anthropic/rattle
+	url = https://github.com/anthropics/rattle.git
