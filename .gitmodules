@@ -775,3 +775,12 @@
 [submodule "rattle"]
 	path = src/anthropic/rattle
 	url = https://github.com/anthropics/rattle.git
+[submodule "blackadar-handelman-lean4"]
+	path = src/individual/princeanand099/blackadar-handelman-lean4
+	url = https://github.com/princeanand099/blackadar-handelman-lean4.git
+[submodule "erdos"]
+	path = src/group/plasma-ai/erdos
+	url = https://github.com/plasma-ai/erdos.git
+[submodule "erdosproblems"]
+	path = src/individual/teorth/erdosproblems
+	url = https://github.com/teorth/erdosproblems.git
