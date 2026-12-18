@@ -37,10 +37,15 @@ Repositories are grouped by organization under [`src/`](src/). Folders are added
 
 ## Cloning
 
+Clone without cloning submodules:
+```sh
+git clone https://github.com/Abhinav-Kumar012/ai_repo_submodules.git
+```
+
 Clone everything shallowly:
 
 ```sh
-git clone --recurse-submodules --shallow-submodules <this-repo-url>
+git clone --recurse-submodules --shallow-submodules https://github.com/Abhinav-Kumar012/ai_repo_submodules.git
 ```
 
 Or check out only what you need:
