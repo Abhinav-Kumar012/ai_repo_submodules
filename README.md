@@ -15,24 +15,25 @@ Checking out the actual contents is opt-in and should be done shallowly (see [Cl
 
 ## Layout
 
-Repositories are grouped by organization under `src/`. Folders are added as new sources appear; `.gitmodules` is the source of truth for what's tracked.
+Repositories are grouped by organization under [`src/`](src/). Folders are added as new sources appear; `.gitmodules` is the source of truth for what's tracked.
 
-- **`src/openai`** — OpenAI's formal-math releases and proofs.
-- **`src/anthropic`** — Anthropic's formal-math research artifacts.
-- **`src/deepmind`** — Google DeepMind's formalization corpus, including the era-organized `formal-papers` Lean libraries alongside benchmarks and verification projects.
-- **`src/AxiomMath`** — Axiom Math's formal-math releases and proofs from AxiomProver: the CFSG formalization, IMO 2026 / Putnam 2025 solutions, and formalizations of research papers.
-- **`src/epoch-research`** — Epoch AI's AI-in-math research artifacts: the LeanOpenProblems benchmark and results, plus the `ai-math-arxiv` dataset behind their AI-use-in-math-research explorer.
-- **`src/lean`** — the Lean ecosystem core (toolchain, mathlib, batteries) and adjacent formalization projects built on it.
-- **`src/rocq-prover`** — the Rocq (formerly Coq) proof assistant ecosystem: the compiler, standard library, platform tooling and docs, Equations, and MetaRocq.
-- **`src/theorem-labs`** — Theorem's OSS Verify program: formal verification of open-source fuzz targets (RISC-V binaries) with machine-checked Rocq proofs.
-- **`src/amazon`** — Amazon's formal verification and policy projects.
-- **`src/gov`** — government repositories from around the world (currently UK: BEIS / UK AI Security Institute, including the Inspect AI evaluation framework and its Kubernetes sandbox).
-- **`src/meridianlabs-ai`** — Meridian Labs' tooling, including Inspect Scout for analyzing Inspect AI evaluation logs at scale.
-- **`src/METR`** — METR's Hawk platform for running Inspect AI evaluations at scale in the cloud.
-- **`src/lexifina`** — formalized law and tax code.
-- **`src/individual`** — independent contributors' projects.
-- **`src/group`** — collaborative / community group efforts.
-- **`src/lists`** — curated lists and indexes of AI-related repositories and resources.
+- **[`src/openai`](src/openai/)** — OpenAI's formal-math releases and proofs.
+- **[`src/anthropic`](src/anthropic/)** — Anthropic's formal-math research artifacts.
+- **[`src/deepmind`](src/deepmind/)** — Google DeepMind's formalization corpus, including the era-organized `formal-papers` Lean libraries alongside benchmarks and verification projects.
+- **[`src/google-research`](src/google-research/)** — Google Research's Lean 4 formalization of the symmetric q-stability conjecture for Boolean functions (arXiv:2612.11578).
+- **[`src/AxiomMath`](src/AxiomMath/)** — Axiom Math's formal-math releases and proofs from AxiomProver: the CFSG formalization, IMO 2026 / Putnam 2025 solutions, and formalizations of research papers.
+- **[`src/epoch-research`](src/epoch-research/)** — Epoch AI's AI-in-math research artifacts: the LeanOpenProblems benchmark and results, plus the `ai-math-arxiv` dataset behind their AI-use-in-math-research explorer.
+- **[`src/lean`](src/lean/)** — the Lean ecosystem core (toolchain, mathlib, batteries) and adjacent formalization projects built on it.
+- **[`src/rocq-prover`](src/rocq-prover/)** — the Rocq (formerly Coq) proof assistant ecosystem: the compiler, standard library, platform tooling and docs, Equations, and MetaRocq.
+- **[`src/theorem-labs`](src/theorem-labs/)** — Theorem's OSS Verify program: formal verification of open-source fuzz targets (RISC-V binaries) with machine-checked Rocq proofs.
+- **[`src/amazon`](src/amazon/)** — Amazon's formal verification and policy projects.
+- **[`src/gov`](src/gov/)** — government repositories from around the world (currently UK: BEIS / UK AI Security Institute, including the Inspect AI evaluation framework and its Kubernetes sandbox).
+- **[`src/meridianlabs-ai`](src/meridianlabs-ai/)** — Meridian Labs' tooling, including Inspect Scout for analyzing Inspect AI evaluation logs at scale.
+- **[`src/METR`](src/METR/)** — METR's Hawk platform for running Inspect AI evaluations at scale in the cloud.
+- **[`src/lexifina`](src/lexifina/)** — formalized law and tax code.
+- **[`src/individual`](src/individual/)** — independent contributors' projects.
+- **[`src/group`](src/group/)** — collaborative / community group efforts.
+- **[`src/lists`](src/lists/)** — curated lists and indexes of AI-related repositories and resources.
 
 ## Cloning
 
