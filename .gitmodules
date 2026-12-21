@@ -1678,3 +1678,6 @@
 [submodule "src/law/lszoszk/lean-law-map"]
 	path = src/law/lszoszk/lean-law-map
 	url = https://github.com/lszoszk/lean-law-map
+[submodule "jillclimb"]
+	path = src/openai/jillclimb
+	url = https://github.com/openai/jillclimb.git
