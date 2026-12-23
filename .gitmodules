@@ -582,196 +582,196 @@
 	url = https://github.com/google-research/symmetric-q-stability-lean.git
 [submodule "Sphere-Packing-Lean"]
 	path = src/math-inc/Sphere-Packing-Lean
-	url = https://github.com/math-inc/Sphere-Packing-Lean
+	url = https://github.com/math-inc/Sphere-Packing-Lean.git
 [submodule "strongpnt"]
 	path = src/math-inc/strongpnt
-	url = https://github.com/math-inc/strongpnt
+	url = https://github.com/math-inc/strongpnt.git
 [submodule "RiemannHypothesisCurves"]
 	path = src/math-inc/RiemannHypothesisCurves
-	url = https://github.com/math-inc/RiemannHypothesisCurves
+	url = https://github.com/math-inc/RiemannHypothesisCurves.git
 [submodule "KakeyaFiniteFields"]
 	path = src/math-inc/KakeyaFiniteFields
-	url = https://github.com/math-inc/KakeyaFiniteFields
+	url = https://github.com/math-inc/KakeyaFiniteFields.git
 [submodule "ZkLinalg"]
 	path = src/math-inc/ZkLinalg
-	url = https://github.com/math-inc/ZkLinalg
+	url = https://github.com/math-inc/ZkLinalg.git
 [submodule "Erdos1196"]
 	path = src/math-inc/Erdos1196
-	url = https://github.com/math-inc/Erdos1196
+	url = https://github.com/math-inc/Erdos1196.git
 [submodule "IMO2025"]
 	path = src/harmonic-ai/IMO2025
-	url = https://github.com/harmonic-ai/IMO2025
+	url = https://github.com/harmonic-ai/IMO2025.git
 [submodule "Kimina-Prover-Preview"]
 	path = src/MoonshotAI/Kimina-Prover-Preview
-	url = https://github.com/MoonshotAI/Kimina-Prover-Preview
+	url = https://github.com/MoonshotAI/Kimina-Prover-Preview.git
 [submodule "CombiBench"]
 	path = src/MoonshotAI/CombiBench
-	url = https://github.com/MoonshotAI/CombiBench
+	url = https://github.com/MoonshotAI/CombiBench.git
 [submodule "DeepSeek-Prover-V2"]
 	path = src/deepseek-ai/DeepSeek-Prover-V2
-	url = https://github.com/deepseek-ai/DeepSeek-Prover-V2
+	url = https://github.com/deepseek-ai/DeepSeek-Prover-V2.git
 [submodule "Mathesis"]
 	path = src/Huawei-AI4Math/Mathesis
-	url = https://github.com/Huawei-AI4Math/Mathesis
+	url = https://github.com/Huawei-AI4Math/Mathesis.git
 [submodule "Research"]
 	path = src/MiniMax-AI/Research
-	url = https://github.com/MiniMax-AI/Research
+	url = https://github.com/MiniMax-AI/Research.git
 [submodule "atlas-lean"]
 	path = src/facebookresearch/atlas-lean
-	url = https://github.com/facebookresearch/atlas-lean
+	url = https://github.com/facebookresearch/atlas-lean.git
 [submodule "QuantumLean-Bench"]
 	path = src/lean-dojo/QuantumLean-Bench
-	url = https://github.com/lean-dojo/QuantumLean-Bench
+	url = https://github.com/lean-dojo/QuantumLean-Bench.git
 [submodule "science-in-lean"]
 	path = src/richardsondx/science-in-lean
-	url = https://github.com/richardsondx/science-in-lean
+	url = https://github.com/richardsondx/science-in-lean.git
 [submodule "lean-astronomy"]
 	path = src/richardsondx/lean-astronomy
-	url = https://github.com/richardsondx/lean-astronomy
+	url = https://github.com/richardsondx/lean-astronomy.git
 [submodule "lean-chemistry"]
 	path = src/richardsondx/lean-chemistry
-	url = https://github.com/richardsondx/lean-chemistry
+	url = https://github.com/richardsondx/lean-chemistry.git
 [submodule "lean-biology"]
 	path = src/richardsondx/lean-biology
-	url = https://github.com/richardsondx/lean-biology
+	url = https://github.com/richardsondx/lean-biology.git
 [submodule "lean-earth-science"]
 	path = src/richardsondx/lean-earth-science
-	url = https://github.com/richardsondx/lean-earth-science
+	url = https://github.com/richardsondx/lean-earth-science.git
 [submodule "lean-climate-science"]
 	path = src/richardsondx/lean-climate-science
-	url = https://github.com/richardsondx/lean-climate-science
+	url = https://github.com/richardsondx/lean-climate-science.git
 [submodule "lean-neuroscience"]
 	path = src/richardsondx/lean-neuroscience
-	url = https://github.com/richardsondx/lean-neuroscience
+	url = https://github.com/richardsondx/lean-neuroscience.git
 [submodule "lean-medicine"]
 	path = src/richardsondx/lean-medicine
-	url = https://github.com/richardsondx/lean-medicine
+	url = https://github.com/richardsondx/lean-medicine.git
 [submodule "lean-ecology"]
 	path = src/richardsondx/lean-ecology
-	url = https://github.com/richardsondx/lean-ecology
+	url = https://github.com/richardsondx/lean-ecology.git
 [submodule "lean-materials-science"]
 	path = src/richardsondx/lean-materials-science
-	url = https://github.com/richardsondx/lean-materials-science
+	url = https://github.com/richardsondx/lean-materials-science.git
 [submodule "physics-in-lean"]
 	path = src/richardsondx/physics-in-lean
-	url = https://github.com/richardsondx/physics-in-lean
+	url = https://github.com/richardsondx/physics-in-lean.git
 [submodule "FormalGen"]
 	path = src/science/lamm-mit/FormalGen
-	url = https://github.com/lamm-mit/FormalGen
+	url = https://github.com/lamm-mit/FormalGen.git
 [submodule "Lean4PHYS_WIP"]
 	path = src/science/souspilot/Lean4PHYS_WIP
-	url = https://github.com/souspilot/Lean4PHYS_WIP
+	url = https://github.com/souspilot/Lean4PHYS_WIP.git
 [submodule "formal-science"]
 	path = src/science/jmeadows17/formal-science
-	url = https://github.com/jmeadows17/formal-science
+	url = https://github.com/jmeadows17/formal-science.git
 [submodule "Lean-QIT"]
 	path = src/science/QuAIR/Lean-QIT
-	url = https://github.com/QuAIR/Lean-QIT
+	url = https://github.com/QuAIR/Lean-QIT.git
 [submodule "Lean-QuantumAlg"]
 	path = src/science/QudeLeap/Lean-QuantumAlg
-	url = https://github.com/QudeLeap/Lean-QuantumAlg
+	url = https://github.com/QudeLeap/Lean-QuantumAlg.git
 [submodule "QICLean"]
 	path = src/science/LionSR/QICLean
-	url = https://github.com/LionSR/QICLean
+	url = https://github.com/LionSR/QICLean.git
 [submodule "oqp-batch-2026"]
 	path = src/science/physical-superintelligence/oqp-batch-2026
-	url = https://github.com/physical-superintelligence/oqp-batch-2026
+	url = https://github.com/physical-superintelligence/oqp-batch-2026.git
 [submodule "EpsilonEridani"]
 	path = src/science/eic/EpsilonEridani
-	url = https://github.com/eic/EpsilonEridani
+	url = https://github.com/eic/EpsilonEridani.git
 [submodule "hoa"]
 	path = src/science/humanfia/hoa
-	url = https://github.com/humanfia/hoa
+	url = https://github.com/humanfia/hoa.git
 [submodule "src/law/lean-cn-law/lean-cn-law"]
 	path = src/law/lean-cn-law/lean-cn-law
-	url = https://github.com/lean-cn-law/lean-cn-law
+	url = https://github.com/lean-cn-law/lean-cn-law.git
 [submodule "src/law/swissspidy/lean-ch-law"]
 	path = src/law/swissspidy/lean-ch-law
-	url = https://github.com/swissspidy/lean-ch-law
+	url = https://github.com/swissspidy/lean-ch-law.git
 [submodule "src/law/microchipgnu/portugalean"]
 	path = src/law/microchipgnu/portugalean
-	url = https://github.com/microchipgnu/portugalean
+	url = https://github.com/microchipgnu/portugalean.git
 [submodule "src/law/caarlos0/lean-brlaw"]
 	path = src/law/caarlos0/lean-brlaw
-	url = https://github.com/caarlos0/lean-brlaw
+	url = https://github.com/caarlos0/lean-brlaw.git
 [submodule "src/law/richardsondx/lean-canadian-law"]
 	path = src/law/richardsondx/lean-canadian-law
-	url = https://github.com/richardsondx/lean-canadian-law
+	url = https://github.com/richardsondx/lean-canadian-law.git
 [submodule "src/law/andrewkoumoudjian/lean-qc-law"]
 	path = src/law/andrewkoumoudjian/lean-qc-law
-	url = https://github.com/andrewkoumoudjian/lean-qc-law
+	url = https://github.com/andrewkoumoudjian/lean-qc-law.git
 [submodule "src/law/jaxson/lean-on-law"]
 	path = src/law/jaxson/lean-on-law
-	url = https://github.com/jaxson/lean-on-law
+	url = https://github.com/jaxson/lean-on-law.git
 [submodule "src/law/ValentinStrach/eu-law-lean"]
 	path = src/law/ValentinStrach/eu-law-lean
-	url = https://github.com/ValentinStrach/eu-law-lean
+	url = https://github.com/ValentinStrach/eu-law-lean.git
 [submodule "src/law/dg996/dvns-law"]
 	path = src/law/dg996/dvns-law
-	url = https://github.com/dg996/dvns-law
+	url = https://github.com/dg996/dvns-law.git
 [submodule "src/law/edu-ap/legal-lean"]
 	path = src/law/edu-ap/legal-lean
-	url = https://github.com/edu-ap/legal-lean
+	url = https://github.com/edu-ap/legal-lean.git
 [submodule "awesome-formal-law"]
 	path = src/lists/lexifina/awesome-formal-law
-	url = https://github.com/lexifina/awesome-formal-law
+	url = https://github.com/lexifina/awesome-formal-law.git
 [submodule "china-law"]
 	path = src/lexifina/china-law
-	url = https://github.com/lexifina/china-law
+	url = https://github.com/lexifina/china-law.git
 [submodule "src/law/pzauner/eu-law-lean"]
 	path = src/law/pzauner/eu-law-lean
-	url = https://github.com/pzauner/eu-law-lean
+	url = https://github.com/pzauner/eu-law-lean.git
 [submodule "TauCeti"]
 	path = src/lean/TauCeti
-	url = https://github.com/TauCetiProject/TauCeti
+	url = https://github.com/TauCetiProject/TauCeti.git
 [submodule "TauCetiRoadmap"]
 	path = src/lean/TauCetiRoadmap
-	url = https://github.com/TauCetiProject/TauCetiRoadmap
+	url = https://github.com/TauCetiProject/TauCetiRoadmap.git
 [submodule "TauCetiReview"]
 	path = src/lean/TauCetiReview
-	url = https://github.com/TauCetiProject/TauCetiReview
+	url = https://github.com/TauCetiProject/TauCetiReview.git
 [submodule "Seed-Prover"]
 	path = src/ByteDance-Seed/Seed-Prover
-	url = https://github.com/ByteDance-Seed/Seed-Prover
+	url = https://github.com/ByteDance-Seed/Seed-Prover.git
 [submodule "Goedel-Prover"]
 	path = src/Goedel-LM/Goedel-Prover
-	url = https://github.com/Goedel-LM/Goedel-Prover
+	url = https://github.com/Goedel-LM/Goedel-Prover.git
 [submodule "Goedel-Prover-V2"]
 	path = src/Goedel-LM/Goedel-Prover-V2
-	url = https://github.com/Goedel-LM/Goedel-Prover-V2
+	url = https://github.com/Goedel-LM/Goedel-Prover-V2.git
 [submodule "Goedel-Prover-V3"]
 	path = src/princeton-pli/Goedel-Prover-V3
-	url = https://github.com/princeton-pli/Goedel-Prover-V3
+	url = https://github.com/princeton-pli/Goedel-Prover-V3.git
 [submodule "Hyra-results"]
 	path = src/Tencent-Hunyuan/Hyra-results
-	url = https://github.com/Tencent-Hunyuan/Hyra-results
+	url = https://github.com/Tencent-Hunyuan/Hyra-results.git
 [submodule "StepFun-Prover-Preview"]
 	path = src/stepfun-ai/StepFun-Prover-Preview
-	url = https://github.com/stepfun-ai/StepFun-Prover-Preview
+	url = https://github.com/stepfun-ai/StepFun-Prover-Preview.git
 [submodule "StepFun-Formalizer"]
 	path = src/stepfun-ai/StepFun-Formalizer
-	url = https://github.com/stepfun-ai/StepFun-Formalizer
+	url = https://github.com/stepfun-ai/StepFun-Formalizer.git
 [submodule "OProver"]
 	path = src/multimodal-art-projection/OProver
-	url = https://github.com/multimodal-art-projection/OProver
+	url = https://github.com/multimodal-art-projection/OProver.git
 [submodule "LeanstralSafeVerify"]
 	path = src/mistralai/LeanstralSafeVerify
-	url = https://github.com/mistralai/LeanstralSafeVerify
+	url = https://github.com/mistralai/LeanstralSafeVerify.git
 [submodule "FLTEval"]
 	path = src/mistralai/FLTEval
-	url = https://github.com/mistralai/FLTEval
+	url = https://github.com/mistralai/FLTEval.git
 [submodule "lean-pool"]
 	path = src/individual/Vilin97/lean-pool
-	url = https://github.com/Vilin97/lean-pool
+	url = https://github.com/Vilin97/lean-pool.git
 [submodule "FLT"]
 	path = src/ImperialCollegeLondon/FLT
-	url = https://github.com/ImperialCollegeLondon/FLT
+	url = https://github.com/ImperialCollegeLondon/FLT.git
 [submodule "alphageometry"]
 	path = src/deepmind/alphageometry
-	url = https://github.com/google-deepmind/alphageometry
+	url = https://github.com/google-deepmind/alphageometry.git
 [submodule "alphageometry2"]
 	path = src/deepmind/alphageometry2
-	url = https://github.com/google-deepmind/alphageometry2
+	url = https://github.com/google-deepmind/alphageometry2.git
 [submodule "rattle"]
 	path = src/anthropic/rattle
 	url = https://github.com/anthropics/rattle.git
@@ -792,892 +792,892 @@
 	url = https://github.com/google-research/google-research.git
 [submodule "src/law/CatalaLang/catala"]
 	path = src/law/CatalaLang/catala
-	url = https://github.com/CatalaLang/catala
+	url = https://github.com/CatalaLang/catala.git
 [submodule "src/law/Kuberwastaken/leanvidhan"]
 	path = src/law/Kuberwastaken/leanvidhan
-	url = https://github.com/Kuberwastaken/leanvidhan
+	url = https://github.com/Kuberwastaken/leanvidhan.git
 [submodule "src/law/degrootruben/lean-dutch-law"]
 	path = src/law/degrootruben/lean-dutch-law
-	url = https://github.com/degrootruben/lean-dutch-law
+	url = https://github.com/degrootruben/lean-dutch-law.git
 [submodule "src/law/renoirvieir4/lean-brazilian-civil-code"]
 	path = src/law/renoirvieir4/lean-brazilian-civil-code
-	url = https://github.com/renoirvieir4/lean-brazilian-civil-code
+	url = https://github.com/renoirvieir4/lean-brazilian-civil-code.git
 [submodule "src/law/CoyStan/lean-mexican-law"]
 	path = src/law/CoyStan/lean-mexican-law
-	url = https://github.com/CoyStan/lean-mexican-law
+	url = https://github.com/CoyStan/lean-mexican-law.git
 [submodule "src/law/madeyexz/taiwan-law-lean"]
 	path = src/law/madeyexz/taiwan-law-lean
-	url = https://github.com/madeyexz/taiwan-law-lean
+	url = https://github.com/madeyexz/taiwan-law-lean.git
 [submodule "src/law/Licitei/leis"]
 	path = src/law/Licitei/leis
-	url = https://github.com/Licitei/leis
+	url = https://github.com/Licitei/leis.git
 [submodule "src/law/CodeBBakGoSu/krlaw"]
 	path = src/law/CodeBBakGoSu/krlaw
-	url = https://github.com/CodeBBakGoSu/krlaw
+	url = https://github.com/CodeBBakGoSu/krlaw.git
 [submodule "src/law/kaminskypavel/lean-israeli-law"]
 	path = src/law/kaminskypavel/lean-israeli-law
-	url = https://github.com/kaminskypavel/lean-israeli-law
+	url = https://github.com/kaminskypavel/lean-israeli-law.git
 [submodule "src/law/mateuszkardas/polish-law-lean"]
 	path = src/law/mateuszkardas/polish-law-lean
-	url = https://github.com/mateuszkardas/polish-law-lean
+	url = https://github.com/mateuszkardas/polish-law-lean.git
 [submodule "src/law/IgorBlink/kz-law-lean"]
 	path = src/law/IgorBlink/kz-law-lean
-	url = https://github.com/IgorBlink/kz-law-lean
+	url = https://github.com/IgorBlink/kz-law-lean.git
 [submodule "src/law/maria-rcks/chiLEAN"]
 	path = src/law/maria-rcks/chiLEAN
-	url = https://github.com/maria-rcks/chiLEAN
+	url = https://github.com/maria-rcks/chiLEAN.git
 [submodule "src/law/reowszer/hong-kong-law-lean"]
 	path = src/law/reowszer/hong-kong-law-lean
-	url = https://github.com/reowszer/hong-kong-law-lean
+	url = https://github.com/reowszer/hong-kong-law-lean.git
 [submodule "src/law/luistodobom/pt_lean"]
 	path = src/law/luistodobom/pt_lean
-	url = https://github.com/luistodobom/pt_lean
+	url = https://github.com/luistodobom/pt_lean.git
 [submodule "src/law/michalasobczak/nomystria-polskie-prawo-lean"]
 	path = src/law/michalasobczak/nomystria-polskie-prawo-lean
-	url = https://github.com/michalasobczak/nomystria-polskie-prawo-lean
+	url = https://github.com/michalasobczak/nomystria-polskie-prawo-lean.git
 [submodule "src/law/13point5/slean-law"]
 	path = src/law/13point5/slean-law
-	url = https://github.com/13point5/slean-law
+	url = https://github.com/13point5/slean-law.git
 [submodule "src/law/eightman999/jp-law-lean"]
 	path = src/law/eightman999/jp-law-lean
-	url = https://github.com/eightman999/jp-law-lean
+	url = https://github.com/eightman999/jp-law-lean.git
 [submodule "src/law/richardsondx/lean-ontario-law"]
 	path = src/law/richardsondx/lean-ontario-law
-	url = https://github.com/richardsondx/lean-ontario-law
+	url = https://github.com/richardsondx/lean-ontario-law.git
 [submodule "src/law/renoirvieir4/lean-brazilian-criminal-code"]
 	path = src/law/renoirvieir4/lean-brazilian-criminal-code
-	url = https://github.com/renoirvieir4/lean-brazilian-criminal-code
+	url = https://github.com/renoirvieir4/lean-brazilian-criminal-code.git
 [submodule "src/law/Isaac-Kwon/lawlean"]
 	path = src/law/Isaac-Kwon/lawlean
-	url = https://github.com/Isaac-Kwon/lawlean
+	url = https://github.com/Isaac-Kwon/lawlean.git
 [submodule "src/law/mancap314/swiss-law-audit"]
 	path = src/law/mancap314/swiss-law-audit
-	url = https://github.com/mancap314/swiss-law-audit
+	url = https://github.com/mancap314/swiss-law-audit.git
 [submodule "src/law/remorses/stone-lang"]
 	path = src/law/remorses/stone-lang
-	url = https://github.com/remorses/stone-lang
+	url = https://github.com/remorses/stone-lang.git
 [submodule "src/law/thoriqakbar0/hukum-id-lean"]
 	path = src/law/thoriqakbar0/hukum-id-lean
-	url = https://github.com/thoriqakbar0/hukum-id-lean
+	url = https://github.com/thoriqakbar0/hukum-id-lean.git
 [submodule "src/law/dsanchezp18/montecristi-lean"]
 	path = src/law/dsanchezp18/montecristi-lean
-	url = https://github.com/dsanchezp18/montecristi-lean
+	url = https://github.com/dsanchezp18/montecristi-lean.git
 [submodule "src/law/haraldschilly/austrian-law-lean"]
 	path = src/law/haraldschilly/austrian-law-lean
-	url = https://github.com/haraldschilly/austrian-law-lean
+	url = https://github.com/haraldschilly/austrian-law-lean.git
 [submodule "src/law/szilagyipal/lean-hungarian-law"]
 	path = src/law/szilagyipal/lean-hungarian-law
-	url = https://github.com/szilagyipal/lean-hungarian-law
+	url = https://github.com/szilagyipal/lean-hungarian-law.git
 [submodule "src/law/cgarciae/lean-colombian-law"]
 	path = src/law/cgarciae/lean-colombian-law
-	url = https://github.com/cgarciae/lean-colombian-law
+	url = https://github.com/cgarciae/lean-colombian-law.git
 [submodule "src/law/laubeing-droid/legal-math-modeling"]
 	path = src/law/laubeing-droid/legal-math-modeling
-	url = https://github.com/laubeing-droid/legal-math-modeling
+	url = https://github.com/laubeing-droid/legal-math-modeling.git
 [submodule "src/law/hristovassilev/lean-montreal-law"]
 	path = src/law/hristovassilev/lean-montreal-law
-	url = https://github.com/hristovassilev/lean-montreal-law
+	url = https://github.com/hristovassilev/lean-montreal-law.git
 [submodule "src/law/richardsondx/lean-alberta-law"]
 	path = src/law/richardsondx/lean-alberta-law
-	url = https://github.com/richardsondx/lean-alberta-law
+	url = https://github.com/richardsondx/lean-alberta-law.git
 [submodule "src/law/crafter-research/leyes-pe"]
 	path = src/law/crafter-research/leyes-pe
-	url = https://github.com/crafter-research/leyes-pe
+	url = https://github.com/crafter-research/leyes-pe.git
 [submodule "src/law/pCwOrM/lean-tr-law"]
 	path = src/law/pCwOrM/lean-tr-law
-	url = https://github.com/pCwOrM/lean-tr-law
+	url = https://github.com/pCwOrM/lean-tr-law.git
 [submodule "src/law/MartinMikusat/lean-slovak-law"]
 	path = src/law/MartinMikusat/lean-slovak-law
-	url = https://github.com/MartinMikusat/lean-slovak-law
+	url = https://github.com/MartinMikusat/lean-slovak-law.git
 [submodule "src/law/conao3/lean-ritsuryo"]
 	path = src/law/conao3/lean-ritsuryo
-	url = https://github.com/conao3/lean-ritsuryo
+	url = https://github.com/conao3/lean-ritsuryo.git
 [submodule "src/law/tomzorz/lean-hu-law"]
 	path = src/law/tomzorz/lean-hu-law
-	url = https://github.com/tomzorz/lean-hu-law
+	url = https://github.com/tomzorz/lean-hu-law.git
 [submodule "src/law/franklinbaldo/leandro"]
 	path = src/law/franklinbaldo/leandro
-	url = https://github.com/franklinbaldo/leandro
+	url = https://github.com/franklinbaldo/leandro.git
 [submodule "src/law/dtsbourg/fr-law-formal"]
 	path = src/law/dtsbourg/fr-law-formal
-	url = https://github.com/dtsbourg/fr-law-formal
+	url = https://github.com/dtsbourg/fr-law-formal.git
 [submodule "src/law/renoirvieir4/lean-brazilian-federal-constitution"]
 	path = src/law/renoirvieir4/lean-brazilian-federal-constitution
-	url = https://github.com/renoirvieir4/lean-brazilian-federal-constitution
+	url = https://github.com/renoirvieir4/lean-brazilian-federal-constitution.git
 [submodule "src/law/matanyall/lean-ketubah"]
 	path = src/law/matanyall/lean-ketubah
-	url = https://github.com/matanyall/lean-ketubah
+	url = https://github.com/matanyall/lean-ketubah.git
 [submodule "src/law/matanpaul/lean-israel-law"]
 	path = src/law/matanpaul/lean-israel-law
-	url = https://github.com/matanpaul/lean-israel-law
+	url = https://github.com/matanpaul/lean-israel-law.git
 [submodule "src/law/JUCK-Kurohasu/law-jp-lean"]
 	path = src/law/JUCK-Kurohasu/law-jp-lean
-	url = https://github.com/JUCK-Kurohasu/law-jp-lean
+	url = https://github.com/JUCK-Kurohasu/law-jp-lean.git
 [submodule "src/law/thecharter/charter"]
 	path = src/law/thecharter/charter
-	url = https://github.com/thecharter/charter
+	url = https://github.com/thecharter/charter.git
 [submodule "src/law/QuiqueAlfa/lean-derecho-espanol"]
 	path = src/law/QuiqueAlfa/lean-derecho-espanol
-	url = https://github.com/QuiqueAlfa/lean-derecho-espanol
+	url = https://github.com/QuiqueAlfa/lean-derecho-espanol.git
 [submodule "src/law/team-mirai/jp-law-lean"]
 	path = src/law/team-mirai/jp-law-lean
-	url = https://github.com/team-mirai/jp-law-lean
+	url = https://github.com/team-mirai/jp-law-lean.git
 [submodule "src/law/mjbommar/axeyum"]
 	path = src/law/mjbommar/axeyum
-	url = https://github.com/mjbommar/axeyum
+	url = https://github.com/mjbommar/axeyum.git
 [submodule "src/law/klaw-lean4/klaw-lean4"]
 	path = src/law/klaw-lean4/klaw-lean4
-	url = https://github.com/klaw-lean4/klaw-lean4
+	url = https://github.com/klaw-lean4/klaw-lean4.git
 [submodule "src/law/lucasputer/derecho-argentino-en-lean"]
 	path = src/law/lucasputer/derecho-argentino-en-lean
-	url = https://github.com/lucasputer/derecho-argentino-en-lean
+	url = https://github.com/lucasputer/derecho-argentino-en-lean.git
 [submodule "src/law/richardsondx/lean-manitoba-law"]
 	path = src/law/richardsondx/lean-manitoba-law
-	url = https://github.com/richardsondx/lean-manitoba-law
+	url = https://github.com/richardsondx/lean-manitoba-law.git
 [submodule "src/law/jyrkialakuijala/swisslaw-lean"]
 	path = src/law/jyrkialakuijala/swisslaw-lean
-	url = https://github.com/jyrkialakuijala/swisslaw-lean
+	url = https://github.com/jyrkialakuijala/swisslaw-lean.git
 [submodule "src/law/browniefed/oregon-lean"]
 	path = src/law/browniefed/oregon-lean
-	url = https://github.com/browniefed/oregon-lean
+	url = https://github.com/browniefed/oregon-lean.git
 [submodule "src/law/matanpaul/lean-shulchan-aruch"]
 	path = src/law/matanpaul/lean-shulchan-aruch
-	url = https://github.com/matanpaul/lean-shulchan-aruch
+	url = https://github.com/matanpaul/lean-shulchan-aruch.git
 [submodule "src/law/Unjuno/japan-tax-law-lean"]
 	path = src/law/Unjuno/japan-tax-law-lean
-	url = https://github.com/Unjuno/japan-tax-law-lean
+	url = https://github.com/Unjuno/japan-tax-law-lean.git
 [submodule "src/law/bjoernkjoshanssen/deontic"]
 	path = src/law/bjoernkjoshanssen/deontic
-	url = https://github.com/bjoernkjoshanssen/deontic
+	url = https://github.com/bjoernkjoshanssen/deontic.git
 [submodule "src/law/bokuweb/lawean"]
 	path = src/law/bokuweb/lawean
-	url = https://github.com/bokuweb/lawean
+	url = https://github.com/bokuweb/lawean.git
 [submodule "src/law/devitltduk/uk-tax-lean"]
 	path = src/law/devitltduk/uk-tax-lean
-	url = https://github.com/devitltduk/uk-tax-lean
+	url = https://github.com/devitltduk/uk-tax-lean.git
 [submodule "src/law/kuil09/korea-constitution-lean"]
 	path = src/law/kuil09/korea-constitution-lean
-	url = https://github.com/kuil09/korea-constitution-lean
+	url = https://github.com/kuil09/korea-constitution-lean.git
 [submodule "src/law/pragyaangaur/BNS-Lean-Check"]
 	path = src/law/pragyaangaur/BNS-Lean-Check
-	url = https://github.com/pragyaangaur/BNS-Lean-Check
+	url = https://github.com/pragyaangaur/BNS-Lean-Check.git
 [submodule "src/law/0hEve/lean-german-law"]
 	path = src/law/0hEve/lean-german-law
-	url = https://github.com/0hEve/lean-german-law
+	url = https://github.com/0hEve/lean-german-law.git
 [submodule "src/law/GustavFredrikson/lean-swedish-law"]
 	path = src/law/GustavFredrikson/lean-swedish-law
-	url = https://github.com/GustavFredrikson/lean-swedish-law
+	url = https://github.com/GustavFredrikson/lean-swedish-law.git
 [submodule "src/law/Trinkle23897/lean-us-ca-tax"]
 	path = src/law/Trinkle23897/lean-us-ca-tax
-	url = https://github.com/Trinkle23897/lean-us-ca-tax
+	url = https://github.com/Trinkle23897/lean-us-ca-tax.git
 [submodule "src/law/mfurkanakinci/lean-turkish-law"]
 	path = src/law/mfurkanakinci/lean-turkish-law
-	url = https://github.com/mfurkanakinci/lean-turkish-law
+	url = https://github.com/mfurkanakinci/lean-turkish-law.git
 [submodule "src/law/alektebel/boe2lean"]
 	path = src/law/alektebel/boe2lean
-	url = https://github.com/alektebel/boe2lean
+	url = https://github.com/alektebel/boe2lean.git
 [submodule "src/law/checkablelaw/vlrs"]
 	path = src/law/checkablelaw/vlrs
-	url = https://github.com/checkablelaw/vlrs
+	url = https://github.com/checkablelaw/vlrs.git
 [submodule "src/law/richardsondx/lean-british-columbia-law"]
 	path = src/law/richardsondx/lean-british-columbia-law
-	url = https://github.com/richardsondx/lean-british-columbia-law
+	url = https://github.com/richardsondx/lean-british-columbia-law.git
 [submodule "src/law/tajo48/lean-pl-konstytucja"]
 	path = src/law/tajo48/lean-pl-konstytucja
-	url = https://github.com/tajo48/lean-pl-konstytucja
+	url = https://github.com/tajo48/lean-pl-konstytucja.git
 [submodule "src/law/Patsantre/obligations-lean"]
 	path = src/law/Patsantre/obligations-lean
-	url = https://github.com/Patsantre/obligations-lean
+	url = https://github.com/Patsantre/obligations-lean.git
 [submodule "src/law/Zaangazowanie/rsa-lean"]
 	path = src/law/Zaangazowanie/rsa-lean
-	url = https://github.com/Zaangazowanie/rsa-lean
+	url = https://github.com/Zaangazowanie/rsa-lean.git
 [submodule "src/law/darwin/lean-cz-taxes"]
 	path = src/law/darwin/lean-cz-taxes
-	url = https://github.com/darwin/lean-cz-taxes
+	url = https://github.com/darwin/lean-cz-taxes.git
 [submodule "src/law/ctf714/lean-china-law"]
 	path = src/law/ctf714/lean-china-law
-	url = https://github.com/ctf714/lean-china-law
+	url = https://github.com/ctf714/lean-china-law.git
 [submodule "src/law/lxsmnsyc/ph-law-lean"]
 	path = src/law/lxsmnsyc/ph-law-lean
-	url = https://github.com/lxsmnsyc/ph-law-lean
+	url = https://github.com/lxsmnsyc/ph-law-lean.git
 [submodule "src/law/l0cka/lean-aus-law"]
 	path = src/law/l0cka/lean-aus-law
-	url = https://github.com/l0cka/lean-aus-law
+	url = https://github.com/l0cka/lean-aus-law.git
 [submodule "src/law/DakotaTexas/code-du-travail-renvois"]
 	path = src/law/DakotaTexas/code-du-travail-renvois
-	url = https://github.com/DakotaTexas/code-du-travail-renvois
+	url = https://github.com/DakotaTexas/code-du-travail-renvois.git
 [submodule "src/law/IvanPayan/lean-spanish-law"]
 	path = src/law/IvanPayan/lean-spanish-law
-	url = https://github.com/IvanPayan/lean-spanish-law
+	url = https://github.com/IvanPayan/lean-spanish-law.git
 [submodule "src/law/mfurkanakinci/lean-echr"]
 	path = src/law/mfurkanakinci/lean-echr
-	url = https://github.com/mfurkanakinci/lean-echr
+	url = https://github.com/mfurkanakinci/lean-echr.git
 [submodule "src/law/simiao-cavalcante/erros-logicos-cf88"]
 	path = src/law/simiao-cavalcante/erros-logicos-cf88
-	url = https://github.com/simiao-cavalcante/erros-logicos-cf88
-[submodule "src/law/yanadsl/tw-law-lean"]
-	path = src/law/yanadsl/tw-law-lean
-	url = https://github.com/yanadsl/tw-law-lean
+	url = https://github.com/simiao-cavalcante/erros-logicos-cf88.git
 [submodule "src/law/Solarity-AI/quran-in-lean"]
 	path = src/law/Solarity-AI/quran-in-lean
-	url = https://github.com/Solarity-AI/quran-in-lean
+	url = https://github.com/Solarity-AI/quran-in-lean.git
 [submodule "src/law/ashebson/kinin-lean"]
 	path = src/law/ashebson/kinin-lean
-	url = https://github.com/ashebson/kinin-lean
+	url = https://github.com/ashebson/kinin-lean.git
 [submodule "src/law/anonyme2704/legi-milei-V3"]
 	path = src/law/anonyme2704/legi-milei-V3
-	url = https://github.com/anonyme2704/legi-milei-V3
+	url = https://github.com/anonyme2704/legi-milei-V3.git
 [submodule "src/law/ai-yang/china-law-lean-atlas"]
 	path = src/law/ai-yang/china-law-lean-atlas
-	url = https://github.com/ai-yang/china-law-lean-atlas
+	url = https://github.com/ai-yang/china-law-lean-atlas.git
 [submodule "src/law/nlaanait/us-tax-lean"]
 	path = src/law/nlaanait/us-tax-lean
-	url = https://github.com/nlaanait/us-tax-lean
+	url = https://github.com/nlaanait/us-tax-lean.git
 [submodule "src/law/samarthg123/math157-finalproject-law-lean"]
 	path = src/law/samarthg123/math157-finalproject-law-lean
-	url = https://github.com/samarthg123/math157-finalproject-law-lean
+	url = https://github.com/samarthg123/math157-finalproject-law-lean.git
 [submodule "src/law/seungmiyoon/lean-law-ext"]
 	path = src/law/seungmiyoon/lean-law-ext
-	url = https://github.com/seungmiyoon/lean-law-ext
+	url = https://github.com/seungmiyoon/lean-law-ext.git
 [submodule "src/law/arniber21/ustax"]
 	path = src/law/arniber21/ustax
-	url = https://github.com/arniber21/ustax
+	url = https://github.com/arniber21/ustax.git
 [submodule "src/law/brenorb/leis-formais"]
 	path = src/law/brenorb/leis-formais
-	url = https://github.com/brenorb/leis-formais
+	url = https://github.com/brenorb/leis-formais.git
 [submodule "src/law/muahahaha55/LexProof"]
 	path = src/law/muahahaha55/LexProof
-	url = https://github.com/muahahaha55/LexProof
+	url = https://github.com/muahahaha55/LexProof.git
 [submodule "src/law/s5gw2wc849-lang/cotisations-sociales-et-patronales"]
 	path = src/law/s5gw2wc849-lang/cotisations-sociales-et-patronales
-	url = https://github.com/s5gw2wc849-lang/cotisations-sociales-et-patronales
+	url = https://github.com/s5gw2wc849-lang/cotisations-sociales-et-patronales.git
 [submodule "src/law/augusto-rehfeldt/ar-law-proofs"]
 	path = src/law/augusto-rehfeldt/ar-law-proofs
-	url = https://github.com/augusto-rehfeldt/ar-law-proofs
+	url = https://github.com/augusto-rehfeldt/ar-law-proofs.git
 [submodule "src/law/benfavre/impots-lean"]
 	path = src/law/benfavre/impots-lean
-	url = https://github.com/benfavre/impots-lean
+	url = https://github.com/benfavre/impots-lean.git
 [submodule "src/law/chaitanyarahalkar/australia-lean"]
 	path = src/law/chaitanyarahalkar/australia-lean
-	url = https://github.com/chaitanyarahalkar/australia-lean
+	url = https://github.com/chaitanyarahalkar/australia-lean.git
 [submodule "src/law/thewulf7/lean-cz-law"]
 	path = src/law/thewulf7/lean-cz-law
-	url = https://github.com/thewulf7/lean-cz-law
+	url = https://github.com/thewulf7/lean-cz-law.git
 [submodule "src/law/aidxhxr/zakonlean"]
 	path = src/law/aidxhxr/zakonlean
-	url = https://github.com/aidxhxr/zakonlean
+	url = https://github.com/aidxhxr/zakonlean.git
 [submodule "src/law/richardsondx/lean-saskatchewan-law"]
 	path = src/law/richardsondx/lean-saskatchewan-law
-	url = https://github.com/richardsondx/lean-saskatchewan-law
+	url = https://github.com/richardsondx/lean-saskatchewan-law.git
 [submodule "src/law/KarstenKreh/gesetz-lean"]
 	path = src/law/KarstenKreh/gesetz-lean
-	url = https://github.com/KarstenKreh/gesetz-lean
+	url = https://github.com/KarstenKreh/gesetz-lean.git
 [submodule "src/law/rafaym1/pakistan-constitution"]
 	path = src/law/rafaym1/pakistan-constitution
-	url = https://github.com/rafaym1/pakistan-constitution
+	url = https://github.com/rafaym1/pakistan-constitution.git
 [submodule "src/law/kalbornoz-vibe/br-tax-lean"]
 	path = src/law/kalbornoz-vibe/br-tax-lean
-	url = https://github.com/kalbornoz-vibe/br-tax-lean
+	url = https://github.com/kalbornoz-vibe/br-tax-lean.git
 [submodule "src/law/lefttocodify/open-world-audits"]
 	path = src/law/lefttocodify/open-world-audits
-	url = https://github.com/lefttocodify/open-world-audits
+	url = https://github.com/lefttocodify/open-world-audits.git
 [submodule "src/law/alethialabs-io/koigonapisa"]
 	path = src/law/alethialabs-io/koigonapisa
-	url = https://github.com/alethialabs-io/koigonapisa
+	url = https://github.com/alethialabs-io/koigonapisa.git
 [submodule "src/law/fiscalisto/leyes-mexico-lean"]
 	path = src/law/fiscalisto/leyes-mexico-lean
-	url = https://github.com/fiscalisto/leyes-mexico-lean
+	url = https://github.com/fiscalisto/leyes-mexico-lean.git
 [submodule "src/law/yyw0220-rgb/lean-kr-law"]
 	path = src/law/yyw0220-rgb/lean-kr-law
-	url = https://github.com/yyw0220-rgb/lean-kr-law
+	url = https://github.com/yyw0220-rgb/lean-kr-law.git
 [submodule "src/law/KDS5601/Korean_Law_Lean"]
 	path = src/law/KDS5601/Korean_Law_Lean
-	url = https://github.com/KDS5601/Korean_Law_Lean
+	url = https://github.com/KDS5601/Korean_Law_Lean.git
 [submodule "src/law/scuba3198/nepaleansambidhan"]
 	path = src/law/scuba3198/nepaleansambidhan
-	url = https://github.com/scuba3198/nepaleansambidhan
+	url = https://github.com/scuba3198/nepaleansambidhan.git
 [submodule "src/law/conao3/rust-ritsulint"]
 	path = src/law/conao3/rust-ritsulint
-	url = https://github.com/conao3/rust-ritsulint
+	url = https://github.com/conao3/rust-ritsulint.git
 [submodule "src/law/Cendar-Lab/constituicao-1988-lean"]
 	path = src/law/Cendar-Lab/constituicao-1988-lean
-	url = https://github.com/Cendar-Lab/constituicao-1988-lean
+	url = https://github.com/Cendar-Lab/constituicao-1988-lean.git
 [submodule "src/law/FelixGraeber/leanrecht"]
 	path = src/law/FelixGraeber/leanrecht
-	url = https://github.com/FelixGraeber/leanrecht
+	url = https://github.com/FelixGraeber/leanrecht.git
 [submodule "src/law/dhrupo/bangladesher-songbidhan"]
 	path = src/law/dhrupo/bangladesher-songbidhan
-	url = https://github.com/dhrupo/bangladesher-songbidhan
+	url = https://github.com/dhrupo/bangladesher-songbidhan.git
 [submodule "src/law/raduuuuu/lean-ro-law"]
 	path = src/law/raduuuuu/lean-ro-law
-	url = https://github.com/raduuuuu/lean-ro-law
+	url = https://github.com/raduuuuu/lean-ro-law.git
 [submodule "src/law/hughbe/cpr-lean"]
 	path = src/law/hughbe/cpr-lean
-	url = https://github.com/hughbe/cpr-lean
+	url = https://github.com/hughbe/cpr-lean.git
 [submodule "src/law/lean-cn-law/lean4terms"]
 	path = src/law/lean-cn-law/lean4terms
-	url = https://github.com/lean-cn-law/lean4terms
+	url = https://github.com/lean-cn-law/lean4terms.git
 [submodule "src/law/nibzard/nn-ingest"]
 	path = src/law/nibzard/nn-ingest
-	url = https://github.com/nibzard/nn-ingest
+	url = https://github.com/nibzard/nn-ingest.git
 [submodule "src/law/Witmanyin/lean-macau-law"]
 	path = src/law/Witmanyin/lean-macau-law
-	url = https://github.com/Witmanyin/lean-macau-law
+	url = https://github.com/Witmanyin/lean-macau-law.git
 [submodule "src/law/marekkowalczyk/polish-law-lean"]
 	path = src/law/marekkowalczyk/polish-law-lean
-	url = https://github.com/marekkowalczyk/polish-law-lean
+	url = https://github.com/marekkowalczyk/polish-law-lean.git
 [submodule "src/law/mischasigtermans/welsh-law-lean"]
 	path = src/law/mischasigtermans/welsh-law-lean
-	url = https://github.com/mischasigtermans/welsh-law-lean
+	url = https://github.com/mischasigtermans/welsh-law-lean.git
 [submodule "src/law/bryanquocle/food-law-lean"]
 	path = src/law/bryanquocle/food-law-lean
-	url = https://github.com/bryanquocle/food-law-lean
+	url = https://github.com/bryanquocle/food-law-lean.git
 [submodule "src/law/Coeternal-LLC/law-dsl"]
 	path = src/law/Coeternal-LLC/law-dsl
-	url = https://github.com/Coeternal-LLC/law-dsl
+	url = https://github.com/Coeternal-LLC/law-dsl.git
 [submodule "src/law/meetr1912/lean-halifax-law"]
 	path = src/law/meetr1912/lean-halifax-law
-	url = https://github.com/meetr1912/lean-halifax-law
+	url = https://github.com/meetr1912/lean-halifax-law.git
 [submodule "src/law/oldsnakenewtrik/lean-london-ont-law"]
 	path = src/law/oldsnakenewtrik/lean-london-ont-law
-	url = https://github.com/oldsnakenewtrik/lean-london-ont-law
+	url = https://github.com/oldsnakenewtrik/lean-london-ont-law.git
 [submodule "src/law/olebird/lean-norway-law"]
 	path = src/law/olebird/lean-norway-law
-	url = https://github.com/olebird/lean-norway-law
+	url = https://github.com/olebird/lean-norway-law.git
 [submodule "src/law/elcomparemaquito/ley-chilena-lean"]
 	path = src/law/elcomparemaquito/ley-chilena-lean
-	url = https://github.com/elcomparemaquito/ley-chilena-lean
+	url = https://github.com/elcomparemaquito/ley-chilena-lean.git
 [submodule "src/law/liyiliuxingyu/china-criminal-law-formalization"]
 	path = src/law/liyiliuxingyu/china-criminal-law-formalization
-	url = https://github.com/liyiliuxingyu/china-criminal-law-formalization
+	url = https://github.com/liyiliuxingyu/china-criminal-law-formalization.git
 [submodule "src/law/mehdievaltimes/legalean"]
 	path = src/law/mehdievaltimes/legalean
-	url = https://github.com/mehdievaltimes/legalean
+	url = https://github.com/mehdievaltimes/legalean.git
 [submodule "src/law/alecgard/uk-law-as-lean"]
 	path = src/law/alecgard/uk-law-as-lean
-	url = https://github.com/alecgard/uk-law-as-lean
+	url = https://github.com/alecgard/uk-law-as-lean.git
 [submodule "src/law/bruno-lambreht/lean-br-law"]
 	path = src/law/bruno-lambreht/lean-br-law
-	url = https://github.com/bruno-lambreht/lean-br-law
+	url = https://github.com/bruno-lambreht/lean-br-law.git
 [submodule "src/law/Fink692/Lean-Law"]
 	path = src/law/Fink692/Lean-Law
-	url = https://github.com/Fink692/Lean-Law
+	url = https://github.com/Fink692/Lean-Law.git
 [submodule "src/law/craneq-io/engine"]
 	path = src/law/craneq-io/engine
-	url = https://github.com/craneq-io/engine
+	url = https://github.com/craneq-io/engine.git
 [submodule "src/law/hermesheekon-ctrl/FormalizeLaw-KR"]
 	path = src/law/hermesheekon-ctrl/FormalizeLaw-KR
-	url = https://github.com/hermesheekon-ctrl/FormalizeLaw-KR
+	url = https://github.com/hermesheekon-ctrl/FormalizeLaw-KR.git
 [submodule "src/law/MaCeeeee/konflikt-lesarten"]
 	path = src/law/MaCeeeee/konflikt-lesarten
-	url = https://github.com/MaCeeeee/konflikt-lesarten
+	url = https://github.com/MaCeeeee/konflikt-lesarten.git
 [submodule "src/law/nicolasburtey/el-salvador-laws"]
 	path = src/law/nicolasburtey/el-salvador-laws
-	url = https://github.com/nicolasburtey/el-salvador-laws
+	url = https://github.com/nicolasburtey/el-salvador-laws.git
 [submodule "src/law/PabloPC05/lean-ley-espanola"]
 	path = src/law/PabloPC05/lean-ley-espanola
-	url = https://github.com/PabloPC05/lean-ley-espanola
+	url = https://github.com/PabloPC05/lean-ley-espanola.git
 [submodule "src/law/saientropy/lean-indian-law"]
 	path = src/law/saientropy/lean-indian-law
-	url = https://github.com/saientropy/lean-indian-law
+	url = https://github.com/saientropy/lean-indian-law.git
 [submodule "src/law/williamsinitiativesltd/uk-tax-rules-checker"]
 	path = src/law/williamsinitiativesltd/uk-tax-rules-checker
-	url = https://github.com/williamsinitiativesltd/uk-tax-rules-checker
+	url = https://github.com/williamsinitiativesltd/uk-tax-rules-checker.git
 [submodule "src/law/CyrusNuevoDia/lean-toronto-law"]
 	path = src/law/CyrusNuevoDia/lean-toronto-law
-	url = https://github.com/CyrusNuevoDia/lean-toronto-law
+	url = https://github.com/CyrusNuevoDia/lean-toronto-law.git
 [submodule "src/law/Flecart/deontic"]
 	path = src/law/Flecart/deontic
-	url = https://github.com/Flecart/deontic
+	url = https://github.com/Flecart/deontic.git
 [submodule "src/law/MicaelZaretsky/rflaw"]
 	path = src/law/MicaelZaretsky/rflaw
-	url = https://github.com/MicaelZaretsky/rflaw
+	url = https://github.com/MicaelZaretsky/rflaw.git
 [submodule "src/law/hrf666666/china-tax-lean"]
 	path = src/law/hrf666666/china-tax-lean
-	url = https://github.com/hrf666666/china-tax-lean
+	url = https://github.com/hrf666666/china-tax-lean.git
 [submodule "src/law/marcodelpin/tollens"]
 	path = src/law/marcodelpin/tollens
-	url = https://github.com/marcodelpin/tollens
+	url = https://github.com/marcodelpin/tollens.git
 [submodule "src/law/peyton-thalman/retirement-tax-proofs"]
 	path = src/law/peyton-thalman/retirement-tax-proofs
-	url = https://github.com/peyton-thalman/retirement-tax-proofs
+	url = https://github.com/peyton-thalman/retirement-tax-proofs.git
 [submodule "src/law/sayyadirfanali/dhaal"]
 	path = src/law/sayyadirfanali/dhaal
-	url = https://github.com/sayyadirfanali/dhaal
+	url = https://github.com/sayyadirfanali/dhaal.git
 [submodule "src/law/tgergo1/formal-fundamental-law"]
 	path = src/law/tgergo1/formal-fundamental-law
-	url = https://github.com/tgergo1/formal-fundamental-law
+	url = https://github.com/tgergo1/formal-fundamental-law.git
 [submodule "src/law/shinnc/malaysia-law-lean"]
 	path = src/law/shinnc/malaysia-law-lean
-	url = https://github.com/shinnc/malaysia-law-lean
+	url = https://github.com/shinnc/malaysia-law-lean.git
 [submodule "src/law/vinicius-pi/SeldenLean"]
 	path = src/law/vinicius-pi/SeldenLean
-	url = https://github.com/vinicius-pi/SeldenLean
+	url = https://github.com/vinicius-pi/SeldenLean.git
 [submodule "src/law/titusng0110/Hohfeld-McCarthy-Calculus"]
 	path = src/law/titusng0110/Hohfeld-McCarthy-Calculus
-	url = https://github.com/titusng0110/Hohfeld-McCarthy-Calculus
+	url = https://github.com/titusng0110/Hohfeld-McCarthy-Calculus.git
 [submodule "src/law/bcmccarty/canon-law-lean"]
 	path = src/law/bcmccarty/canon-law-lean
-	url = https://github.com/bcmccarty/canon-law-lean
+	url = https://github.com/bcmccarty/canon-law-lean.git
 [submodule "src/law/UALNT/lean-danish-law"]
 	path = src/law/UALNT/lean-danish-law
-	url = https://github.com/UALNT/lean-danish-law
+	url = https://github.com/UALNT/lean-danish-law.git
 [submodule "src/law/yu2001-s/lean-tw-law"]
 	path = src/law/yu2001-s/lean-tw-law
-	url = https://github.com/yu2001-s/lean-tw-law
+	url = https://github.com/yu2001-s/lean-tw-law.git
 [submodule "src/law/lulgabc/codes-fr"]
 	path = src/law/lulgabc/codes-fr
-	url = https://github.com/lulgabc/codes-fr
+	url = https://github.com/lulgabc/codes-fr.git
 [submodule "src/law/djcopp/nz-law-lean"]
 	path = src/law/djcopp/nz-law-lean
-	url = https://github.com/djcopp/nz-law-lean
+	url = https://github.com/djcopp/nz-law-lean.git
 [submodule "src/law/sigmadeltasoftware/belgian-law-lean"]
 	path = src/law/sigmadeltasoftware/belgian-law-lean
-	url = https://github.com/sigmadeltasoftware/belgian-law-lean
+	url = https://github.com/sigmadeltasoftware/belgian-law-lean.git
 [submodule "src/law/aperswal/lean-treaty-law"]
 	path = src/law/aperswal/lean-treaty-law
-	url = https://github.com/aperswal/lean-treaty-law
+	url = https://github.com/aperswal/lean-treaty-law.git
 [submodule "src/law/santiberis/lean-usmca"]
 	path = src/law/santiberis/lean-usmca
-	url = https://github.com/santiberis/lean-usmca
+	url = https://github.com/santiberis/lean-usmca.git
 [submodule "src/law/santiberis/lean-lex"]
 	path = src/law/santiberis/lean-lex
-	url = https://github.com/santiberis/lean-lex
+	url = https://github.com/santiberis/lean-lex.git
 [submodule "src/law/advocu/lean-indian-constitution"]
 	path = src/law/advocu/lean-indian-constitution
-	url = https://github.com/advocu/lean-indian-constitution
+	url = https://github.com/advocu/lean-indian-constitution.git
 [submodule "src/law/DorianSternVukotic/hr-tax-formal"]
 	path = src/law/DorianSternVukotic/hr-tax-formal
-	url = https://github.com/DorianSternVukotic/hr-tax-formal
+	url = https://github.com/DorianSternVukotic/hr-tax-formal.git
 [submodule "src/law/GustavFredrikson/lean-eu-law"]
 	path = src/law/GustavFredrikson/lean-eu-law
-	url = https://github.com/GustavFredrikson/lean-eu-law
+	url = https://github.com/GustavFredrikson/lean-eu-law.git
 [submodule "src/law/johnb8005/lean-swiss-law"]
 	path = src/law/johnb8005/lean-swiss-law
-	url = https://github.com/johnb8005/lean-swiss-law
+	url = https://github.com/johnb8005/lean-swiss-law.git
 [submodule "src/law/OdeenChang/uk-law-lean"]
 	path = src/law/OdeenChang/uk-law-lean
-	url = https://github.com/OdeenChang/uk-law-lean
+	url = https://github.com/OdeenChang/uk-law-lean.git
 [submodule "src/law/lszoszk/iccpr-lean"]
 	path = src/law/lszoszk/iccpr-lean
-	url = https://github.com/lszoszk/iccpr-lean
+	url = https://github.com/lszoszk/iccpr-lean.git
 [submodule "src/law/DarthDanAmesh/CoK2010inLean4"]
 	path = src/law/DarthDanAmesh/CoK2010inLean4
-	url = https://github.com/DarthDanAmesh/CoK2010inLean4
+	url = https://github.com/DarthDanAmesh/CoK2010inLean4.git
 [submodule "src/law/aidxhxr/atazanlean"]
 	path = src/law/aidxhxr/atazanlean
-	url = https://github.com/aidxhxr/atazanlean
+	url = https://github.com/aidxhxr/atazanlean.git
 [submodule "src/law/modikalch42-oss/uk-lean-formalation"]
 	path = src/law/modikalch42-oss/uk-lean-formalation
-	url = https://github.com/modikalch42-oss/uk-lean-formalation
+	url = https://github.com/modikalch42-oss/uk-lean-formalation.git
 [submodule "src/law/paul-cch/frLEAN"]
 	path = src/law/paul-cch/frLEAN
-	url = https://github.com/paul-cch/frLEAN
+	url = https://github.com/paul-cch/frLEAN.git
 [submodule "src/law/igBerroteran/lean-venezuelan-law"]
 	path = src/law/igBerroteran/lean-venezuelan-law
-	url = https://github.com/igBerroteran/lean-venezuelan-law
+	url = https://github.com/igBerroteran/lean-venezuelan-law.git
 [submodule "src/law/jkuncheria/nyc-apartment-law-lean"]
 	path = src/law/jkuncheria/nyc-apartment-law-lean
-	url = https://github.com/jkuncheria/nyc-apartment-law-lean
+	url = https://github.com/jkuncheria/nyc-apartment-law-lean.git
 [submodule "src/law/slj1618/lean_law"]
 	path = src/law/slj1618/lean_law
-	url = https://github.com/slj1618/lean_law
+	url = https://github.com/slj1618/lean_law.git
 [submodule "src/law/BuildIndus/PakistanLawFormalized"]
 	path = src/law/BuildIndus/PakistanLawFormalized
-	url = https://github.com/BuildIndus/PakistanLawFormalized
+	url = https://github.com/BuildIndus/PakistanLawFormalized.git
 [submodule "src/law/legalcode-md/lean-icelandic-law"]
 	path = src/law/legalcode-md/lean-icelandic-law
-	url = https://github.com/legalcode-md/lean-icelandic-law
+	url = https://github.com/legalcode-md/lean-icelandic-law.git
 [submodule "src/law/docceri/finnishlawlean"]
 	path = src/law/docceri/finnishlawlean
-	url = https://github.com/docceri/finnishlawlean
+	url = https://github.com/docceri/finnishlawlean.git
 [submodule "src/law/Friebay/lt-law"]
 	path = src/law/Friebay/lt-law
-	url = https://github.com/Friebay/lt-law
+	url = https://github.com/Friebay/lt-law.git
 [submodule "src/law/joangorting/lean-danish-law"]
 	path = src/law/joangorting/lean-danish-law
-	url = https://github.com/joangorting/lean-danish-law
+	url = https://github.com/joangorting/lean-danish-law.git
 [submodule "src/law/sime443/lean-croatian-law"]
 	path = src/law/sime443/lean-croatian-law
-	url = https://github.com/sime443/lean-croatian-law
+	url = https://github.com/sime443/lean-croatian-law.git
 [submodule "src/law/pratikkuikel/sambidhancheck"]
 	path = src/law/pratikkuikel/sambidhancheck
-	url = https://github.com/pratikkuikel/sambidhancheck
+	url = https://github.com/pratikkuikel/sambidhancheck.git
 [submodule "src/law/MorkMindy74/calculemus_lean_it"]
 	path = src/law/MorkMindy74/calculemus_lean_it
-	url = https://github.com/MorkMindy74/calculemus_lean_it
+	url = https://github.com/MorkMindy74/calculemus_lean_it.git
 [submodule "src/law/JuliBD/lean-german-law"]
 	path = src/law/JuliBD/lean-german-law
-	url = https://github.com/JuliBD/lean-german-law
+	url = https://github.com/JuliBD/lean-german-law.git
 [submodule "src/law/miopiodio/irish-law"]
 	path = src/law/miopiodio/irish-law
-	url = https://github.com/miopiodio/irish-law
+	url = https://github.com/miopiodio/irish-law.git
 [submodule "src/law/ls-lorenzo97/lean-italian-law"]
 	path = src/law/ls-lorenzo97/lean-italian-law
-	url = https://github.com/ls-lorenzo97/lean-italian-law
+	url = https://github.com/ls-lorenzo97/lean-italian-law.git
 [submodule "src/law/marrielserinas/lean-saligang-batas"]
 	path = src/law/marrielserinas/lean-saligang-batas
-	url = https://github.com/marrielserinas/lean-saligang-batas
+	url = https://github.com/marrielserinas/lean-saligang-batas.git
 [submodule "src/law/neopunisher/texas-law-lean"]
 	path = src/law/neopunisher/texas-law-lean
-	url = https://github.com/neopunisher/texas-law-lean
+	url = https://github.com/neopunisher/texas-law-lean.git
 [submodule "src/law/sk1122/pramana"]
 	path = src/law/sk1122/pramana
-	url = https://github.com/sk1122/pramana
+	url = https://github.com/sk1122/pramana.git
 [submodule "src/law/gdavidss/direito-em-lean"]
 	path = src/law/gdavidss/direito-em-lean
-	url = https://github.com/gdavidss/direito-em-lean
+	url = https://github.com/gdavidss/direito-em-lean.git
 [submodule "src/law/CyrusNuevoDia/lean-san-francisco-law"]
 	path = src/law/CyrusNuevoDia/lean-san-francisco-law
-	url = https://github.com/CyrusNuevoDia/lean-san-francisco-law
+	url = https://github.com/CyrusNuevoDia/lean-san-francisco-law.git
 [submodule "src/law/KhalilouKarl/normvm"]
 	path = src/law/KhalilouKarl/normvm
-	url = https://github.com/KhalilouKarl/normvm
+	url = https://github.com/KhalilouKarl/normvm.git
 [submodule "src/law/world-autoformalization-project/korean-law"]
 	path = src/law/world-autoformalization-project/korean-law
-	url = https://github.com/world-autoformalization-project/korean-law
+	url = https://github.com/world-autoformalization-project/korean-law.git
 [submodule "src/law/CarterCole/lean-law-core"]
 	path = src/law/CarterCole/lean-law-core
-	url = https://github.com/CarterCole/lean-law-core
+	url = https://github.com/CarterCole/lean-law-core.git
 [submodule "src/law/santiberis/lean-latam-law"]
 	path = src/law/santiberis/lean-latam-law
-	url = https://github.com/santiberis/lean-latam-law
+	url = https://github.com/santiberis/lean-latam-law.git
 [submodule "src/law/EytanRozenblum/loi_francaise_lean"]
 	path = src/law/EytanRozenblum/loi_francaise_lean
-	url = https://github.com/EytanRozenblum/loi_francaise_lean
+	url = https://github.com/EytanRozenblum/loi_francaise_lean.git
 [submodule "src/law/RYucel/lean-kktc-law"]
 	path = src/law/RYucel/lean-kktc-law
-	url = https://github.com/RYucel/lean-kktc-law
+	url = https://github.com/RYucel/lean-kktc-law.git
 [submodule "src/law/attila-aranyi/hungarian-law"]
 	path = src/law/attila-aranyi/hungarian-law
-	url = https://github.com/attila-aranyi/hungarian-law
+	url = https://github.com/attila-aranyi/hungarian-law.git
 [submodule "src/law/kayarabettu-gif/Lean-Madison-Law"]
 	path = src/law/kayarabettu-gif/Lean-Madison-Law
-	url = https://github.com/kayarabettu-gif/Lean-Madison-Law
+	url = https://github.com/kayarabettu-gif/Lean-Madison-Law.git
 [submodule "src/law/mammut001/lean-law-cn"]
 	path = src/law/mammut001/lean-law-cn
-	url = https://github.com/mammut001/lean-law-cn
+	url = https://github.com/mammut001/lean-law-cn.git
 [submodule "src/law/pascalandy/lean-corpus-template"]
 	path = src/law/pascalandy/lean-corpus-template
-	url = https://github.com/pascalandy/lean-corpus-template
+	url = https://github.com/pascalandy/lean-corpus-template.git
 [submodule "src/law/prajwalsouza/indian-laws-in-lean"]
 	path = src/law/prajwalsouza/indian-laws-in-lean
-	url = https://github.com/prajwalsouza/indian-laws-in-lean
+	url = https://github.com/prajwalsouza/indian-laws-in-lean.git
 [submodule "src/law/rnlwpql0928-ui/kr-law-atlas"]
 	path = src/law/rnlwpql0928-ui/kr-law-atlas
-	url = https://github.com/rnlwpql0928-ui/kr-law-atlas
+	url = https://github.com/rnlwpql0928-ui/kr-law-atlas.git
 [submodule "src/law/walter-bd/lean-py-law"]
 	path = src/law/walter-bd/lean-py-law
-	url = https://github.com/walter-bd/lean-py-law
+	url = https://github.com/walter-bd/lean-py-law.git
 [submodule "src/law/vladknysh/ua-law"]
 	path = src/law/vladknysh/ua-law
-	url = https://github.com/vladknysh/ua-law
+	url = https://github.com/vladknysh/ua-law.git
 [submodule "src/law/reaganm99/China-Local-Law-in-Lean"]
 	path = src/law/reaganm99/China-Local-Law-in-Lean
-	url = https://github.com/reaganm99/China-Local-Law-in-Lean
+	url = https://github.com/reaganm99/China-Local-Law-in-Lean.git
 [submodule "src/law/OlegVAkulov/lean-russia-law"]
 	path = src/law/OlegVAkulov/lean-russia-law
-	url = https://github.com/OlegVAkulov/lean-russia-law
+	url = https://github.com/OlegVAkulov/lean-russia-law.git
 [submodule "src/law/Yezilong11/china-law-lean"]
 	path = src/law/Yezilong11/china-law-lean
-	url = https://github.com/Yezilong11/china-law-lean
+	url = https://github.com/Yezilong11/china-law-lean.git
 [submodule "src/law/hediwg13/krlaw-verify"]
 	path = src/law/hediwg13/krlaw-verify
-	url = https://github.com/hediwg13/krlaw-verify
+	url = https://github.com/hediwg13/krlaw-verify.git
 [submodule "src/law/syedazeez337/lean-indian-constitution"]
 	path = src/law/syedazeez337/lean-indian-constitution
-	url = https://github.com/syedazeez337/lean-indian-constitution
+	url = https://github.com/syedazeez337/lean-indian-constitution.git
 [submodule "src/law/platonicsocrates/lean-us-tax-code"]
 	path = src/law/platonicsocrates/lean-us-tax-code
-	url = https://github.com/platonicsocrates/lean-us-tax-code
+	url = https://github.com/platonicsocrates/lean-us-tax-code.git
 [submodule "src/law/jnmarti/lean-tax-sv"]
 	path = src/law/jnmarti/lean-tax-sv
-	url = https://github.com/jnmarti/lean-tax-sv
+	url = https://github.com/jnmarti/lean-tax-sv.git
 [submodule "src/law/tdarshan0917-hub/ConstitutionalParoleFormalization-Public"]
 	path = src/law/tdarshan0917-hub/ConstitutionalParoleFormalization-Public
-	url = https://github.com/tdarshan0917-hub/ConstitutionalParoleFormalization-Public
+	url = https://github.com/tdarshan0917-hub/ConstitutionalParoleFormalization-Public.git
 [submodule "src/law/SirMacke/sweden-agency-regulations"]
 	path = src/law/SirMacke/sweden-agency-regulations
-	url = https://github.com/SirMacke/sweden-agency-regulations
+	url = https://github.com/SirMacke/sweden-agency-regulations.git
 [submodule "src/law/aaronher1030-glitch/lean-ph-law"]
 	path = src/law/aaronher1030-glitch/lean-ph-law
-	url = https://github.com/aaronher1030-glitch/lean-ph-law
+	url = https://github.com/aaronher1030-glitch/lean-ph-law.git
 [submodule "src/law/andoseiryu-atlassupport/jp-law-lean"]
 	path = src/law/andoseiryu-atlassupport/jp-law-lean
-	url = https://github.com/andoseiryu-atlassupport/jp-law-lean
+	url = https://github.com/andoseiryu-atlassupport/jp-law-lean.git
 [submodule "src/law/anosatsuk124/intensional-law"]
 	path = src/law/anosatsuk124/intensional-law
-	url = https://github.com/anosatsuk124/intensional-law
+	url = https://github.com/anosatsuk124/intensional-law.git
 [submodule "src/law/bharara/lean-pakistan-constitution"]
 	path = src/law/bharara/lean-pakistan-constitution
-	url = https://github.com/bharara/lean-pakistan-constitution
+	url = https://github.com/bharara/lean-pakistan-constitution.git
 [submodule "src/law/Faustus-Faber/StateMachineBD"]
 	path = src/law/Faustus-Faber/StateMachineBD
-	url = https://github.com/Faustus-Faber/StateMachineBD
+	url = https://github.com/Faustus-Faber/StateMachineBD.git
 [submodule "src/law/sbf-developer/Danish-Constitution-Grundloven-LEAN"]
 	path = src/law/sbf-developer/Danish-Constitution-Grundloven-LEAN
-	url = https://github.com/sbf-developer/Danish-Constitution-Grundloven-LEAN
+	url = https://github.com/sbf-developer/Danish-Constitution-Grundloven-LEAN.git
 [submodule "src/law/ragbase/lean-code-du-travail"]
 	path = src/law/ragbase/lean-code-du-travail
-	url = https://github.com/ragbase/lean-code-du-travail
+	url = https://github.com/ragbase/lean-code-du-travail.git
 [submodule "src/law/devskale/lean4austrianlaw"]
 	path = src/law/devskale/lean4austrianlaw
-	url = https://github.com/devskale/lean4austrianlaw
+	url = https://github.com/devskale/lean4austrianlaw.git
 [submodule "src/law/allthingssecurity/leangst"]
 	path = src/law/allthingssecurity/leangst
-	url = https://github.com/allthingssecurity/leangst
+	url = https://github.com/allthingssecurity/leangst.git
 [submodule "src/law/Godeloop/us-constitution-lean"]
 	path = src/law/Godeloop/us-constitution-lean
-	url = https://github.com/Godeloop/us-constitution-lean
+	url = https://github.com/Godeloop/us-constitution-lean.git
 [submodule "src/law/ovodilen/RF-Election-Law-Lean"]
 	path = src/law/ovodilen/RF-Election-Law-Lean
-	url = https://github.com/ovodilen/RF-Election-Law-Lean
+	url = https://github.com/ovodilen/RF-Election-Law-Lean.git
 [submodule "src/law/hhr2449/LawDiff"]
 	path = src/law/hhr2449/LawDiff
-	url = https://github.com/hhr2449/LawDiff
+	url = https://github.com/hhr2449/LawDiff.git
 [submodule "src/law/srpnt/leanlaw"]
 	path = src/law/srpnt/leanlaw
-	url = https://github.com/srpnt/leanlaw
+	url = https://github.com/srpnt/leanlaw.git
 [submodule "src/law/festy23/lean-russian-laws"]
 	path = src/law/festy23/lean-russian-laws
-	url = https://github.com/festy23/lean-russian-laws
+	url = https://github.com/festy23/lean-russian-laws.git
 [submodule "src/law/jessems/lean-swiss-law"]
 	path = src/law/jessems/lean-swiss-law
-	url = https://github.com/jessems/lean-swiss-law
+	url = https://github.com/jessems/lean-swiss-law.git
 [submodule "src/law/zkokelj/lean-slovenian-law"]
 	path = src/law/zkokelj/lean-slovenian-law
-	url = https://github.com/zkokelj/lean-slovenian-law
+	url = https://github.com/zkokelj/lean-slovenian-law.git
 [submodule "src/law/mejiasd3v/spanish-law-lean"]
 	path = src/law/mejiasd3v/spanish-law-lean
-	url = https://github.com/mejiasd3v/spanish-law-lean
+	url = https://github.com/mejiasd3v/spanish-law-lean.git
 [submodule "src/law/evengrey/canadian-tax-lean"]
 	path = src/law/evengrey/canadian-tax-lean
-	url = https://github.com/evengrey/canadian-tax-lean
+	url = https://github.com/evengrey/canadian-tax-lean.git
 [submodule "src/law/phisite/thai-law-lean"]
 	path = src/law/phisite/thai-law-lean
-	url = https://github.com/phisite/thai-law-lean
+	url = https://github.com/phisite/thai-law-lean.git
 [submodule "src/law/Kingsley1116/macau-law-lean"]
 	path = src/law/Kingsley1116/macau-law-lean
-	url = https://github.com/Kingsley1116/macau-law-lean
+	url = https://github.com/Kingsley1116/macau-law-lean.git
 [submodule "src/law/allthingssecurity/leanita"]
 	path = src/law/allthingssecurity/leanita
-	url = https://github.com/allthingssecurity/leanita
+	url = https://github.com/allthingssecurity/leanita.git
 [submodule "src/law/AlejoReyna/LEANstitucion_Mexicana"]
 	path = src/law/AlejoReyna/LEANstitucion_Mexicana
-	url = https://github.com/AlejoReyna/LEANstitucion_Mexicana
+	url = https://github.com/AlejoReyna/LEANstitucion_Mexicana.git
 [submodule "src/law/Sy-D/lean-german-law"]
 	path = src/law/Sy-D/lean-german-law
-	url = https://github.com/Sy-D/lean-german-law
+	url = https://github.com/Sy-D/lean-german-law.git
 [submodule "src/law/derekblair/canadian-law-lean"]
 	path = src/law/derekblair/canadian-law-lean
-	url = https://github.com/derekblair/canadian-law-lean
+	url = https://github.com/derekblair/canadian-law-lean.git
 [submodule "src/law/andrewbaxter/hourei"]
 	path = src/law/andrewbaxter/hourei
-	url = https://github.com/andrewbaxter/hourei
+	url = https://github.com/andrewbaxter/hourei.git
 [submodule "src/law/Mati46p/pl-law-verify"]
 	path = src/law/Mati46p/pl-law-verify
-	url = https://github.com/Mati46p/pl-law-verify
+	url = https://github.com/Mati46p/pl-law-verify.git
 [submodule "src/law/ActiveTK/hourei-lean"]
 	path = src/law/ActiveTK/hourei-lean
-	url = https://github.com/ActiveTK/hourei-lean
+	url = https://github.com/ActiveTK/hourei-lean.git
 [submodule "src/law/futuremeng/OpenLaw"]
 	path = src/law/futuremeng/OpenLaw
-	url = https://github.com/futuremeng/OpenLaw
+	url = https://github.com/futuremeng/OpenLaw.git
 [submodule "src/law/themrzmaster/compilalei"]
 	path = src/law/themrzmaster/compilalei
-	url = https://github.com/themrzmaster/compilalei
+	url = https://github.com/themrzmaster/compilalei.git
 [submodule "src/law/VictorGSchneider/lean-lei-br"]
 	path = src/law/VictorGSchneider/lean-lei-br
-	url = https://github.com/VictorGSchneider/lean-lei-br
+	url = https://github.com/VictorGSchneider/lean-lei-br.git
 [submodule "src/law/kaijin7/constitution-ec"]
 	path = src/law/kaijin7/constitution-ec
-	url = https://github.com/kaijin7/constitution-ec
+	url = https://github.com/kaijin7/constitution-ec.git
 [submodule "src/law/nochinxx/venLEAN"]
 	path = src/law/nochinxx/venLEAN
-	url = https://github.com/nochinxx/venLEAN
+	url = https://github.com/nochinxx/venLEAN.git
 [submodule "src/law/santiberis/lean-rmf-sat-mx"]
 	path = src/law/santiberis/lean-rmf-sat-mx
-	url = https://github.com/santiberis/lean-rmf-sat-mx
+	url = https://github.com/santiberis/lean-rmf-sat-mx.git
 [submodule "src/law/aaronher1030-glitch/Lean-Formalization-Tax-code-of-the-Philippines"]
 	path = src/law/aaronher1030-glitch/Lean-Formalization-Tax-code-of-the-Philippines
-	url = https://github.com/aaronher1030-glitch/Lean-Formalization-Tax-code-of-the-Philippines
+	url = https://github.com/aaronher1030-glitch/Lean-Formalization-Tax-code-of-the-Philippines.git
 [submodule "src/law/kkris0/lean-slovenian-law"]
 	path = src/law/kkris0/lean-slovenian-law
-	url = https://github.com/kkris0/lean-slovenian-law
+	url = https://github.com/kkris0/lean-slovenian-law.git
 [submodule "src/law/Itaru372/jp-constitution-loophole-lean"]
 	path = src/law/Itaru372/jp-constitution-loophole-lean
-	url = https://github.com/Itaru372/jp-constitution-loophole-lean
+	url = https://github.com/Itaru372/jp-constitution-loophole-lean.git
 [submodule "src/law/williamtheconqueror48-art/parisiman"]
 	path = src/law/williamtheconqueror48-art/parisiman
-	url = https://github.com/williamtheconqueror48-art/parisiman
+	url = https://github.com/williamtheconqueror48-art/parisiman.git
 [submodule "src/law/YeonwooSung/lean-law"]
 	path = src/law/YeonwooSung/lean-law
-	url = https://github.com/YeonwooSung/lean-law
+	url = https://github.com/YeonwooSung/lean-law.git
 [submodule "src/law/Formalized-UA-Law/criminal-sanctions"]
 	path = src/law/Formalized-UA-Law/criminal-sanctions
-	url = https://github.com/Formalized-UA-Law/criminal-sanctions
+	url = https://github.com/Formalized-UA-Law/criminal-sanctions.git
 [submodule "src/law/Fuyh314/SinoLex"]
 	path = src/law/Fuyh314/SinoLex
-	url = https://github.com/Fuyh314/SinoLex
+	url = https://github.com/Fuyh314/SinoLex.git
 [submodule "src/law/coerent-ro/coerent-lean"]
 	path = src/law/coerent-ro/coerent-lean
-	url = https://github.com/coerent-ro/coerent-lean
+	url = https://github.com/coerent-ro/coerent-lean.git
 [submodule "src/law/jyjung-pineipfirm/kr-ip-law-lean"]
 	path = src/law/jyjung-pineipfirm/kr-ip-law-lean
-	url = https://github.com/jyjung-pineipfirm/kr-ip-law-lean
+	url = https://github.com/jyjung-pineipfirm/kr-ip-law-lean.git
 [submodule "src/law/miyosep/korean-law-lean"]
 	path = src/law/miyosep/korean-law-lean
-	url = https://github.com/miyosep/korean-law-lean
+	url = https://github.com/miyosep/korean-law-lean.git
 [submodule "src/law/larsbx/hanbali-formal-kernel"]
 	path = src/law/larsbx/hanbali-formal-kernel
-	url = https://github.com/larsbx/hanbali-formal-kernel
+	url = https://github.com/larsbx/hanbali-formal-kernel.git
 [submodule "src/law/Aureliusf/leanformalization-constitution-78"]
 	path = src/law/Aureliusf/leanformalization-constitution-78
-	url = https://github.com/Aureliusf/leanformalization-constitution-78
+	url = https://github.com/Aureliusf/leanformalization-constitution-78.git
 [submodule "src/law/esnorki2008/lean-guatemalan-law"]
 	path = src/law/esnorki2008/lean-guatemalan-law
-	url = https://github.com/esnorki2008/lean-guatemalan-law
+	url = https://github.com/esnorki2008/lean-guatemalan-law.git
 [submodule "src/law/ridwan-sharomi/lean-nigeria-s134"]
 	path = src/law/ridwan-sharomi/lean-nigeria-s134
-	url = https://github.com/ridwan-sharomi/lean-nigeria-s134
+	url = https://github.com/ridwan-sharomi/lean-nigeria-s134.git
 [submodule "src/law/doomdagadiggiedahdah/lean-california-law"]
 	path = src/law/doomdagadiggiedahdah/lean-california-law
-	url = https://github.com/doomdagadiggiedahdah/lean-california-law
+	url = https://github.com/doomdagadiggiedahdah/lean-california-law.git
 [submodule "src/law/yogkshem-technology/filing-scrutiny-formalisation"]
 	path = src/law/yogkshem-technology/filing-scrutiny-formalisation
-	url = https://github.com/yogkshem-technology/filing-scrutiny-formalisation
+	url = https://github.com/yogkshem-technology/filing-scrutiny-formalisation.git
 [submodule "src/law/essamgouda97/lean-egyptian-law"]
 	path = src/law/essamgouda97/lean-egyptian-law
-	url = https://github.com/essamgouda97/lean-egyptian-law
+	url = https://github.com/essamgouda97/lean-egyptian-law.git
 [submodule "src/law/hamley241/we-the-provers"]
 	path = src/law/hamley241/we-the-provers
-	url = https://github.com/hamley241/we-the-provers
+	url = https://github.com/hamley241/we-the-provers.git
 [submodule "src/law/Formalized-UA-Law/tax-references"]
 	path = src/law/Formalized-UA-Law/tax-references
-	url = https://github.com/Formalized-UA-Law/tax-references
+	url = https://github.com/Formalized-UA-Law/tax-references.git
 [submodule "src/law/Solarity-AI/torah-in-lean"]
 	path = src/law/Solarity-AI/torah-in-lean
-	url = https://github.com/Solarity-AI/torah-in-lean
+	url = https://github.com/Solarity-AI/torah-in-lean.git
 [submodule "src/law/TingRubato/lean-us-immigration"]
 	path = src/law/TingRubato/lean-us-immigration
-	url = https://github.com/TingRubato/lean-us-immigration
+	url = https://github.com/TingRubato/lean-us-immigration.git
 [submodule "src/law/simistern/lean-ontario-rta"]
 	path = src/law/simistern/lean-ontario-rta
-	url = https://github.com/simistern/lean-ontario-rta
+	url = https://github.com/simistern/lean-ontario-rta.git
 [submodule "src/law/sandsowkd/lean-colorado-laws"]
 	path = src/law/sandsowkd/lean-colorado-laws
-	url = https://github.com/sandsowkd/lean-colorado-laws
+	url = https://github.com/sandsowkd/lean-colorado-laws.git
 [submodule "src/law/assafch/lean-israel-pension"]
 	path = src/law/assafch/lean-israel-pension
-	url = https://github.com/assafch/lean-israel-pension
+	url = https://github.com/assafch/lean-israel-pension.git
 [submodule "src/law/leonagel/lawn"]
 	path = src/law/leonagel/lawn
-	url = https://github.com/leonagel/lawn
+	url = https://github.com/leonagel/lawn.git
 [submodule "src/law/mirzaherdic/bih-law-lean"]
 	path = src/law/mirzaherdic/bih-law-lean
-	url = https://github.com/mirzaherdic/bih-law-lean
+	url = https://github.com/mirzaherdic/bih-law-lean.git
 [submodule "src/law/45ck/lean-australian-law"]
 	path = src/law/45ck/lean-australian-law
-	url = https://github.com/45ck/lean-australian-law
+	url = https://github.com/45ck/lean-australian-law.git
 [submodule "src/law/intelemi/leyes-ec"]
 	path = src/law/intelemi/leyes-ec
-	url = https://github.com/intelemi/leyes-ec
+	url = https://github.com/intelemi/leyes-ec.git
 [submodule "src/law/pavelkudrna83/lean-czech-law"]
 	path = src/law/pavelkudrna83/lean-czech-law
-	url = https://github.com/pavelkudrna83/lean-czech-law
+	url = https://github.com/pavelkudrna83/lean-czech-law.git
 [submodule "src/law/elazarg/law"]
 	path = src/law/elazarg/law
-	url = https://github.com/elazarg/law
+	url = https://github.com/elazarg/law.git
 [submodule "src/law/jyrkialakuijala/finnish-law-lean"]
 	path = src/law/jyrkialakuijala/finnish-law-lean
-	url = https://github.com/jyrkialakuijala/finnish-law-lean
+	url = https://github.com/jyrkialakuijala/finnish-law-lean.git
 [submodule "src/law/liubosdzl33/lean4-au-law"]
 	path = src/law/liubosdzl33/lean4-au-law
-	url = https://github.com/liubosdzl33/lean4-au-law
+	url = https://github.com/liubosdzl33/lean4-au-law.git
 [submodule "src/law/raphaelmans/ph-compliance-lean"]
 	path = src/law/raphaelmans/ph-compliance-lean
-	url = https://github.com/raphaelmans/ph-compliance-lean
+	url = https://github.com/raphaelmans/ph-compliance-lean.git
 [submodule "src/law/provengmp/rules"]
 	path = src/law/provengmp/rules
-	url = https://github.com/provengmp/rules
+	url = https://github.com/provengmp/rules.git
 [submodule "src/law/SeanC818/lean-irish-law"]
 	path = src/law/SeanC818/lean-irish-law
-	url = https://github.com/SeanC818/lean-irish-law
+	url = https://github.com/SeanC818/lean-irish-law.git
 [submodule "src/law/guustgoossens/belgian-law-formal"]
 	path = src/law/guustgoossens/belgian-law-formal
-	url = https://github.com/guustgoossens/belgian-law-formal
+	url = https://github.com/guustgoossens/belgian-law-formal.git
 [submodule "src/law/salvaluslaw/lean4hk-law"]
 	path = src/law/salvaluslaw/lean4hk-law
-	url = https://github.com/salvaluslaw/lean4hk-law
+	url = https://github.com/salvaluslaw/lean4hk-law.git
 [submodule "src/law/seryn33/cgi-lean"]
 	path = src/law/seryn33/cgi-lean
-	url = https://github.com/seryn33/cgi-lean
+	url = https://github.com/seryn33/cgi-lean.git
 [submodule "src/law/leolca/lean-br-law"]
 	path = src/law/leolca/lean-br-law
-	url = https://github.com/leolca/lean-br-law
+	url = https://github.com/leolca/lean-br-law.git
 [submodule "src/law/Calcutatator/uk-law-lean"]
 	path = src/law/Calcutatator/uk-law-lean
-	url = https://github.com/Calcutatator/uk-law-lean
+	url = https://github.com/Calcutatator/uk-law-lean.git
 [submodule "src/law/akhil-619/taxlean"]
 	path = src/law/akhil-619/taxlean
-	url = https://github.com/akhil-619/taxlean
+	url = https://github.com/akhil-619/taxlean.git
 [submodule "src/law/elazarg/normative-metatheory"]
 	path = src/law/elazarg/normative-metatheory
-	url = https://github.com/elazarg/normative-metatheory
+	url = https://github.com/elazarg/normative-metatheory.git
 [submodule "src/law/muratataturo/japan-law-as-code"]
 	path = src/law/muratataturo/japan-law-as-code
-	url = https://github.com/muratataturo/japan-law-as-code
+	url = https://github.com/muratataturo/japan-law-as-code.git
 [submodule "src/law/zharia/legal-za-uniform-rules-of-court"]
 	path = src/law/zharia/legal-za-uniform-rules-of-court
-	url = https://github.com/zharia/legal-za-uniform-rules-of-court
+	url = https://github.com/zharia/legal-za-uniform-rules-of-court.git
 [submodule "src/law/vishakhaytwork-beep/leancharta"]
 	path = src/law/vishakhaytwork-beep/leancharta
-	url = https://github.com/vishakhaytwork-beep/leancharta
+	url = https://github.com/vishakhaytwork-beep/leancharta.git
 [submodule "src/law/renjie22122-maker/Multi_Jurisdictional_Formal_Legal_Reasoning"]
 	path = src/law/renjie22122-maker/Multi_Jurisdictional_Formal_Legal_Reasoning
-	url = https://github.com/renjie22122-maker/Multi_Jurisdictional_Formal_Legal_Reasoning
+	url = https://github.com/renjie22122-maker/Multi_Jurisdictional_Formal_Legal_Reasoning.git
 [submodule "src/law/zharia/legal-za-domestic-violence-act"]
 	path = src/law/zharia/legal-za-domestic-violence-act
-	url = https://github.com/zharia/legal-za-domestic-violence-act
+	url = https://github.com/zharia/legal-za-domestic-violence-act.git
 [submodule "src/law/rkever2000/kerala-police-manual-lean"]
 	path = src/law/rkever2000/kerala-police-manual-lean
-	url = https://github.com/rkever2000/kerala-police-manual-lean
+	url = https://github.com/rkever2000/kerala-police-manual-lean.git
 [submodule "src/law/MikeChongCan/lean-bill-c22"]
 	path = src/law/MikeChongCan/lean-bill-c22
-	url = https://github.com/MikeChongCan/lean-bill-c22
+	url = https://github.com/MikeChongCan/lean-bill-c22.git
 [submodule "src/law/simo899t/legal_lean"]
 	path = src/law/simo899t/legal_lean
-	url = https://github.com/simo899t/legal_lean
+	url = https://github.com/simo899t/legal_lean.git
 [submodule "src/law/emberian/deodeflog"]
 	path = src/law/emberian/deodeflog
-	url = https://github.com/emberian/deodeflog
+	url = https://github.com/emberian/deodeflog.git
 [submodule "src/law/Jacoposchenetti/osservatorio-spesa-pubblica"]
 	path = src/law/Jacoposchenetti/osservatorio-spesa-pubblica
-	url = https://github.com/Jacoposchenetti/osservatorio-spesa-pubblica
+	url = https://github.com/Jacoposchenetti/osservatorio-spesa-pubblica.git
 [submodule "src/law/reaganm99/Massachusetts-Law-in-Lean"]
 	path = src/law/reaganm99/Massachusetts-Law-in-Lean
-	url = https://github.com/reaganm99/Massachusetts-Law-in-Lean
+	url = https://github.com/reaganm99/Massachusetts-Law-in-Lean.git
 [submodule "src/law/Evgastap/nl-tax-lean"]
 	path = src/law/Evgastap/nl-tax-lean
-	url = https://github.com/Evgastap/nl-tax-lean
+	url = https://github.com/Evgastap/nl-tax-lean.git
 [submodule "src/law/JuanARoig/lean-electoral-count-reform-act"]
 	path = src/law/JuanARoig/lean-electoral-count-reform-act
-	url = https://github.com/JuanARoig/lean-electoral-count-reform-act
+	url = https://github.com/JuanARoig/lean-electoral-count-reform-act.git
 [submodule "src/law/matteomekhail/australia-lean"]
 	path = src/law/matteomekhail/australia-lean
-	url = https://github.com/matteomekhail/australia-lean
+	url = https://github.com/matteomekhail/australia-lean.git
 [submodule "src/law/dj-booth/lean-nz-law"]
 	path = src/law/dj-booth/lean-nz-law
-	url = https://github.com/dj-booth/lean-nz-law
+	url = https://github.com/dj-booth/lean-nz-law.git
 [submodule "src/law/Zaangazowanie/bw-lean"]
 	path = src/law/Zaangazowanie/bw-lean
-	url = https://github.com/Zaangazowanie/bw-lean
+	url = https://github.com/Zaangazowanie/bw-lean.git
 [submodule "src/law/MasterSwords1/openfisca-morocco"]
 	path = src/law/MasterSwords1/openfisca-morocco
-	url = https://github.com/MasterSwords1/openfisca-morocco
+	url = https://github.com/MasterSwords1/openfisca-morocco.git
 [submodule "src/law/lszoszk/lean-law-map"]
 	path = src/law/lszoszk/lean-law-map
-	url = https://github.com/lszoszk/lean-law-map
+	url = https://github.com/lszoszk/lean-law-map.git
 [submodule "jillclimb"]
 	path = src/openai/jillclimb
 	url = https://github.com/openai/jillclimb.git
+[submodule "crypto-notes"]
+	path = src/anthropic/crypto-notes
+	url = https://github.com/anthropics/crypto-notes.git
