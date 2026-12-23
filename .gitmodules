@@ -713,7 +713,7 @@
 	path = src/law/edu-ap/legal-lean
 	url = https://github.com/edu-ap/legal-lean.git
 [submodule "awesome-formal-law"]
-	path = src/lists/lexifina/awesome-formal-law
+	path = src/lexifina/awesome-formal-law
 	url = https://github.com/lexifina/awesome-formal-law.git
 [submodule "china-law"]
 	path = src/lexifina/china-law
