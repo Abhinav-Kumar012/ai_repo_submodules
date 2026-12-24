@@ -1681,3 +1681,6 @@
 [submodule "crypto-notes"]
 	path = src/anthropic/crypto-notes
 	url = https://github.com/anthropics/crypto-notes.git
+[submodule "quantum-topology"]
+	path = src/individual/formal-math-library/quantum-topology
+	url = https://github.com/formal-math-library/quantum-topology.git
