@@ -1042,9 +1042,6 @@
 [submodule "src/law/brenorb/leis-formais"]
 	path = src/law/brenorb/leis-formais
 	url = https://github.com/brenorb/leis-formais.git
-[submodule "src/law/muahahaha55/LexProof"]
-	path = src/law/muahahaha55/LexProof
-	url = https://github.com/muahahaha55/LexProof.git
 [submodule "src/law/s5gw2wc849-lang/cotisations-sociales-et-patronales"]
 	path = src/law/s5gw2wc849-lang/cotisations-sociales-et-patronales
 	url = https://github.com/s5gw2wc849-lang/cotisations-sociales-et-patronales.git
