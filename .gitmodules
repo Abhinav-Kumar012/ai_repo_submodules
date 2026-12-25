@@ -1684,3 +1684,6 @@
 [submodule "quantum-topology"]
 	path = src/individual/formal-math-library/quantum-topology
 	url = https://github.com/formal-math-library/quantum-topology.git
+[submodule "nagi-quant"]
+	path = src/individual/nagisanzenin/nagi-quant
+	url = https://github.com/nagisanzenin/nagi-quant.git
