@@ -886,9 +886,6 @@
 [submodule "src/law/pCwOrM/lean-tr-law"]
 	path = src/law/pCwOrM/lean-tr-law
 	url = https://github.com/pCwOrM/lean-tr-law.git
-[submodule "src/law/MartinMikusat/lean-slovak-law"]
-	path = src/law/MartinMikusat/lean-slovak-law
-	url = https://github.com/MartinMikusat/lean-slovak-law.git
 [submodule "src/law/conao3/lean-ritsuryo"]
 	path = src/law/conao3/lean-ritsuryo
 	url = https://github.com/conao3/lean-ritsuryo.git
