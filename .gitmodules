@@ -1681,3 +1681,6 @@
 [submodule "nagi-quant"]
 	path = src/individual/nagisanzenin/nagi-quant
 	url = https://github.com/nagisanzenin/nagi-quant.git
+[submodule "lean-world-laws"]
+	path = src/law/lists/kaminskypavel/lean-world-laws
+	url = https://github.com/kaminskypavel/lean-world-laws.git
