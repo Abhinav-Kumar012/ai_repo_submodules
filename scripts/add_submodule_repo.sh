@@ -33,13 +33,13 @@ if [ -n "$(git ls-files --stage -- "$SUB_PATH")" ]; then
     fail "Destination is already tracked: $SUB_PATH (use scripts/update_submodule_ref.sh to update it)"
 fi
 
-NAME=$(basename "$SUB_PATH")
+NAME=$SUB_PATH
 
-# Do not silently move a different submodule that uses the same name.
+# Submodule names are their paths; do not overwrite an existing section.
 if [ -f .gitmodules ]; then
     EXISTING_PATH=$(git config -f .gitmodules "submodule.$NAME.path" 2>/dev/null || true)
-    if [ -n "$EXISTING_PATH" ] && [ "$EXISTING_PATH" != "$SUB_PATH" ]; then
-        fail "Submodule name '$NAME' is already used by: $EXISTING_PATH"
+    if [ -n "$EXISTING_PATH" ]; then
+        fail "Submodule already exists in .gitmodules at: $SUB_PATH"
     fi
 fi
 
@@ -54,6 +54,9 @@ case "$SHA" in
         fail "Remote returned an invalid HEAD commit for: $URL"
         ;;
 esac
+
+# Create the destination directory and any missing parent directories.
+mkdir -p -- "$SUB_PATH" || fail "Could not create destination directory: $SUB_PATH"
 
 # Record the submodule configuration and its gitlink directly in the index.
 git config -f .gitmodules "submodule.$NAME.path" "$SUB_PATH"

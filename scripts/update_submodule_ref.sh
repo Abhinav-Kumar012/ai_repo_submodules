@@ -29,17 +29,8 @@ if [ -n "$INDEX_ENTRY" ] && [ "${INDEX_ENTRY%% *}" != "160000" ]; then
     fail "Path is tracked but is not a submodule: $SUB_PATH"
 fi
 
-# Match the configured path and derive the corresponding URL key.
-PATH_ENTRIES=$(git config -f .gitmodules --get-regexp '^submodule\..*\.path$' 2>/dev/null || true)
-URL=
-while read -r KEY PATH_VALUE; do
-    if [ "$PATH_VALUE" = "$SUB_PATH" ]; then
-        URL=$(git config -f .gitmodules "${KEY%.path}.url" 2>/dev/null || true)
-        break
-    fi
-done <<EOF
-$PATH_ENTRIES
-EOF
+# Submodule names are their paths, so resolve the URL directly.
+URL=$(git config -f .gitmodules "submodule.$SUB_PATH.url" 2>/dev/null || true)
 
 [ -n "$URL" ] || fail "Submodule and URL not found for path: $SUB_PATH"
 

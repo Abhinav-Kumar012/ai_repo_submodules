@@ -97,7 +97,7 @@ That script resolves every submodule's remote HEAD with `git ls-remote` — a re
 To add a new submodule (also without cloning):
 
 ```sh
-./scripts/add_sumodule_repo.sh <repo-url> <destination-path>
+./scripts/add_submodule_repo.sh <repo-url> <destination-path>
 ```
 
 To bump a single submodule to its remote HEAD by hand:

@@ -1,685 +1,685 @@
-[submodule "math"]
+[submodule "src/openai/math"]
 	path = src/openai/math
 	url = https://github.com/openai/math.git
-[submodule "NavierStokesAndEuler"]
+[submodule "src/openai/NavierStokesAndEuler"]
 	path = src/openai/NavierStokesAndEuler
 	url = https://github.com/openai/NavierStokesAndEuler.git
-[submodule "ten-proofs"]
+[submodule "src/openai/ten-proofs"]
 	path = src/openai/ten-proofs
 	url = https://github.com/openai/ten-proofs.git
-[submodule "formal-math"]
+[submodule "src/anthropic/formal-math"]
 	path = src/anthropic/formal-math
 	url = https://github.com/anthropics/formal-math.git
-[submodule "fermats-last-theorem"]
+[submodule "src/anthropic/fermats-last-theorem"]
 	path = src/anthropic/fermats-last-theorem
 	url = https://github.com/anthropics/fermats-last-theorem.git
-[submodule "deepmind-research"]
+[submodule "src/deepmind/deepmind-research"]
 	path = src/deepmind/deepmind-research
 	url = https://github.com/google-deepmind/deepmind-research.git
-[submodule "formal-conjectures"]
+[submodule "src/deepmind/formal-conjectures"]
 	path = src/deepmind/formal-conjectures
 	url = https://github.com/google-deepmind/formal-conjectures.git
-[submodule "cryptids"]
+[submodule "src/deepmind/cryptids"]
 	path = src/deepmind/cryptids
 	url = https://github.com/google-deepmind/cryptids.git
-[submodule "pre1500s"]
+[submodule "src/deepmind/formal-papers/pre1500s"]
 	path = src/deepmind/formal-papers/pre1500s
 	url = https://github.com/google-deepmind/formal-papers-pre1500.git
-[submodule "1500s"]
+[submodule "src/deepmind/formal-papers/1500s"]
 	path = src/deepmind/formal-papers/1500s
 	url = https://github.com/google-deepmind/formal-papers-1500s.git
-[submodule "1600s"]
+[submodule "src/deepmind/formal-papers/1600s"]
 	path = src/deepmind/formal-papers/1600s
 	url = https://github.com/google-deepmind/formal-papers-1600s.git
-[submodule "1700s"]
+[submodule "src/deepmind/formal-papers/1700s"]
 	path = src/deepmind/formal-papers/1700s
 	url = https://github.com/google-deepmind/formal-papers-1700s.git
-[submodule "1900s"]
+[submodule "src/deepmind/formal-papers/1900s"]
 	path = src/deepmind/formal-papers/1900s
 	url = https://github.com/google-deepmind/formal-papers-1900s.git
-[submodule "1910s"]
+[submodule "src/deepmind/formal-papers/1910s"]
 	path = src/deepmind/formal-papers/1910s
 	url = https://github.com/google-deepmind/formal-papers-1910s.git
-[submodule "1800s"]
+[submodule "src/deepmind/formal-papers/1800s"]
 	path = src/deepmind/formal-papers/1800s
 	url = https://github.com/google-deepmind/formal-papers-1800s.git
-[submodule "1920s"]
+[submodule "src/deepmind/formal-papers/1920s"]
 	path = src/deepmind/formal-papers/1920s
 	url = https://github.com/google-deepmind/formal-papers-1920s.git
-[submodule "2026"]
+[submodule "src/deepmind/formal-papers/2026"]
 	path = src/deepmind/formal-papers/2026
 	url = https://github.com/google-deepmind/formal-papers-2026.git
-[submodule "1930s"]
+[submodule "src/deepmind/formal-papers/1930s"]
 	path = src/deepmind/formal-papers/1930s
 	url = https://github.com/google-deepmind/formal-papers-1930s.git
-[submodule "1950s"]
+[submodule "src/deepmind/formal-papers/1950s"]
 	path = src/deepmind/formal-papers/1950s
 	url = https://github.com/google-deepmind/formal-papers-1950s.git
-[submodule "1940s"]
+[submodule "src/deepmind/formal-papers/1940s"]
 	path = src/deepmind/formal-papers/1940s
 	url = https://github.com/google-deepmind/formal-papers-1940s.git
-[submodule "1960s"]
+[submodule "src/deepmind/formal-papers/1960s"]
 	path = src/deepmind/formal-papers/1960s
 	url = https://github.com/google-deepmind/formal-papers-1960s.git
-[submodule "2024"]
+[submodule "src/deepmind/formal-papers/2024"]
 	path = src/deepmind/formal-papers/2024
 	url = https://github.com/google-deepmind/formal-papers-2024.git
-[submodule "2000"]
+[submodule "src/deepmind/formal-papers/2000"]
 	path = src/deepmind/formal-papers/2000
 	url = https://github.com/google-deepmind/formal-papers-2000.git
-[submodule "1970s"]
+[submodule "src/deepmind/formal-papers/1970s"]
 	path = src/deepmind/formal-papers/1970s
 	url = https://github.com/google-deepmind/formal-papers-1970s.git
-[submodule "1980s"]
+[submodule "src/deepmind/formal-papers/1980s"]
 	path = src/deepmind/formal-papers/1980s
 	url = https://github.com/google-deepmind/formal-papers-1980s.git
-[submodule "1990s"]
+[submodule "src/deepmind/formal-papers/1990s"]
 	path = src/deepmind/formal-papers/1990s
 	url = https://github.com/google-deepmind/formal-papers-1990s.git
-[submodule "2002"]
+[submodule "src/deepmind/formal-papers/2002"]
 	path = src/deepmind/formal-papers/2002
 	url = https://github.com/google-deepmind/formal-papers-2002.git
-[submodule "2003"]
+[submodule "src/deepmind/formal-papers/2003"]
 	path = src/deepmind/formal-papers/2003
 	url = https://github.com/google-deepmind/formal-papers-2003.git
-[submodule "2008"]
+[submodule "src/deepmind/formal-papers/2008"]
 	path = src/deepmind/formal-papers/2008
 	url = https://github.com/google-deepmind/formal-papers-2008.git
-[submodule "2025"]
+[submodule "src/deepmind/formal-papers/2025"]
 	path = src/deepmind/formal-papers/2025
 	url = https://github.com/google-deepmind/formal-papers-2025.git
-[submodule "2009"]
+[submodule "src/deepmind/formal-papers/2009"]
 	path = src/deepmind/formal-papers/2009
 	url = https://github.com/google-deepmind/formal-papers-2009.git
-[submodule "2010"]
+[submodule "src/deepmind/formal-papers/2010"]
 	path = src/deepmind/formal-papers/2010
 	url = https://github.com/google-deepmind/formal-papers-2010.git
-[submodule "2011"]
+[submodule "src/deepmind/formal-papers/2011"]
 	path = src/deepmind/formal-papers/2011
 	url = https://github.com/google-deepmind/formal-papers-2011.git
-[submodule "2012"]
+[submodule "src/deepmind/formal-papers/2012"]
 	path = src/deepmind/formal-papers/2012
 	url = https://github.com/google-deepmind/formal-papers-2012.git
-[submodule "2014"]
+[submodule "src/deepmind/formal-papers/2014"]
 	path = src/deepmind/formal-papers/2014
 	url = https://github.com/google-deepmind/formal-papers-2014.git
-[submodule "2013"]
+[submodule "src/deepmind/formal-papers/2013"]
 	path = src/deepmind/formal-papers/2013
 	url = https://github.com/google-deepmind/formal-papers-2013.git
-[submodule "2015"]
+[submodule "src/deepmind/formal-papers/2015"]
 	path = src/deepmind/formal-papers/2015
 	url = https://github.com/google-deepmind/formal-papers-2015.git
-[submodule "2017"]
+[submodule "src/deepmind/formal-papers/2017"]
 	path = src/deepmind/formal-papers/2017
 	url = https://github.com/google-deepmind/formal-papers-2017.git
-[submodule "2016"]
+[submodule "src/deepmind/formal-papers/2016"]
 	path = src/deepmind/formal-papers/2016
 	url = https://github.com/google-deepmind/formal-papers-2016.git
-[submodule "2020"]
+[submodule "src/deepmind/formal-papers/2020"]
 	path = src/deepmind/formal-papers/2020
 	url = https://github.com/google-deepmind/formal-papers-2020.git
-[submodule "2018"]
+[submodule "src/deepmind/formal-papers/2018"]
 	path = src/deepmind/formal-papers/2018
 	url = https://github.com/google-deepmind/formal-papers-2018.git
-[submodule "2023"]
+[submodule "src/deepmind/formal-papers/2023"]
 	path = src/deepmind/formal-papers/2023
 	url = https://github.com/google-deepmind/formal-papers-2023.git
-[submodule "2019"]
+[submodule "src/deepmind/formal-papers/2019"]
 	path = src/deepmind/formal-papers/2019
 	url = https://github.com/google-deepmind/formal-papers-2019.git
-[submodule "2021"]
+[submodule "src/deepmind/formal-papers/2021"]
 	path = src/deepmind/formal-papers/2021
 	url = https://github.com/google-deepmind/formal-papers-2021.git
-[submodule "2022"]
+[submodule "src/deepmind/formal-papers/2022"]
 	path = src/deepmind/formal-papers/2022
 	url = https://github.com/google-deepmind/formal-papers-2022.git
-[submodule "2001"]
+[submodule "src/deepmind/formal-papers/2001"]
 	path = src/deepmind/formal-papers/2001
 	url = https://github.com/google-deepmind/formal-papers-2001.git
-[submodule "formal-papers"]
+[submodule "src/deepmind/formal-papers/formal-papers"]
 	path = src/deepmind/formal-papers/formal-papers
 	url = https://github.com/google-deepmind/formal-papers.git
-[submodule "2007"]
+[submodule "src/deepmind/formal-papers/2007"]
 	path = src/deepmind/formal-papers/2007
 	url = https://github.com/google-deepmind/formal-papers-2007.git
-[submodule "2006"]
+[submodule "src/deepmind/formal-papers/2006"]
 	path = src/deepmind/formal-papers/2006
 	url = https://github.com/google-deepmind/formal-papers-2006.git
-[submodule "2004"]
+[submodule "src/deepmind/formal-papers/2004"]
 	path = src/deepmind/formal-papers/2004
 	url = https://github.com/google-deepmind/formal-papers-2004.git
-[submodule "2005"]
+[submodule "src/deepmind/formal-papers/2005"]
 	path = src/deepmind/formal-papers/2005
 	url = https://github.com/google-deepmind/formal-papers-2005.git
-[submodule "code-verification"]
+[submodule "src/deepmind/code-verification"]
 	path = src/deepmind/code-verification
 	url = https://github.com/google-deepmind/code-verification.git
-[submodule "superhuman"]
+[submodule "src/deepmind/superhuman"]
 	path = src/deepmind/superhuman
 	url = https://github.com/google-deepmind/superhuman.git
-[submodule "formal-quantum-computation"]
+[submodule "src/deepmind/formal-quantum-computation"]
 	path = src/deepmind/formal-quantum-computation
 	url = https://github.com/google-deepmind/formal-quantum-computation.git
-[submodule "formal-putnam-like"]
+[submodule "src/deepmind/formal-putnam-like"]
 	path = src/deepmind/formal-putnam-like
 	url = https://github.com/google-deepmind/formal-putnam-like.git
-[submodule "alphaproof-nexus-results"]
+[submodule "src/deepmind/alphaproof-nexus-results"]
 	path = src/deepmind/alphaproof-nexus-results
 	url = https://github.com/google-deepmind/alphaproof-nexus-results.git
-[submodule "miniF2F"]
+[submodule "src/deepmind/miniF2F"]
 	path = src/deepmind/miniF2F
 	url = https://github.com/google-deepmind/miniF2F.git
-[submodule "formal-imo"]
+[submodule "src/deepmind/formal-imo"]
 	path = src/deepmind/formal-imo
 	url = https://github.com/google-deepmind/formal-imo.git
-[submodule "debate"]
+[submodule "src/deepmind/debate"]
 	path = src/deepmind/debate
 	url = https://github.com/google-deepmind/debate.git
-[submodule "alphaevolve_repository_of_problems"]
+[submodule "src/deepmind/alphaevolve_repository_of_problems"]
 	path = src/deepmind/alphaevolve_repository_of_problems
 	url = https://github.com/google-deepmind/alphaevolve_repository_of_problems.git
-[submodule "barrier-free-synch-proof"]
+[submodule "src/amazon/amazon-science/barrier-free-synch-proof"]
 	path = src/amazon/amazon-science/barrier-free-synch-proof
 	url = https://github.com/amazon-science/barrier-free-synch-proof.git
-[submodule "verify-rust-std"]
+[submodule "src/amazon/model-checking/verify-rust-std"]
 	path = src/amazon/model-checking/verify-rust-std
 	url = https://github.com/model-checking/verify-rust-std.git
-[submodule "cslib"]
+[submodule "src/lean/cslib"]
 	path = src/lean/cslib
 	url = https://github.com/leanprover/cslib.git
-[submodule "cedar"]
+[submodule "src/amazon/cedar-policy/cedar"]
 	path = src/amazon/cedar-policy/cedar
 	url = https://github.com/cedar-policy/cedar.git
-[submodule "aeneas"]
+[submodule "src/lean/aeneas"]
 	path = src/lean/aeneas
 	url = https://github.com/AeneasVerif/aeneas.git
-[submodule "ArkLib"]
+[submodule "src/lean/ArkLib"]
 	path = src/lean/ArkLib
 	url = https://github.com/Verified-zkEVM/ArkLib.git
-[submodule "mathlib4"]
+[submodule "src/lean/mathlib4"]
 	path = src/lean/mathlib4
 	url = https://github.com/leanprover-community/mathlib4.git
-[submodule "riemann-hypothesis"]
+[submodule "src/lean/riemann-hypothesis"]
 	path = src/lean/riemann-hypothesis
 	url = https://github.com/leanprover-community/riemann-hypothesis.git
-[submodule "physlib"]
+[submodule "src/lean/physlib"]
 	path = src/lean/physlib
 	url = https://github.com/leanprover-community/physlib.git
-[submodule "lean4"]
+[submodule "src/lean/lean4"]
 	path = src/lean/lean4
 	url = https://github.com/leanprover/lean4.git
-[submodule "batteries"]
+[submodule "src/lean/batteries"]
 	path = src/lean/batteries
 	url = https://github.com/leanprover-community/batteries.git
-[submodule "global-law"]
+[submodule "src/lexifina/global-law"]
 	path = src/lexifina/global-law
 	url = https://github.com/lexifina/global-law.git
-[submodule "lean-us-law"]
+[submodule "src/lexifina/lean-us-law"]
 	path = src/lexifina/lean-us-law
 	url = https://github.com/lexifina/lean-us-law.git
-[submodule "india-law"]
+[submodule "src/lexifina/india-law"]
 	path = src/lexifina/india-law
 	url = https://github.com/lexifina/india-law.git
-[submodule "india-maharashtra-law"]
+[submodule "src/lexifina/india-maharashtra-law"]
 	path = src/lexifina/india-maharashtra-law
 	url = https://github.com/lexifina/india-maharashtra-law.git
-[submodule "lean-tax-models"]
+[submodule "src/lexifina/lean-tax-models"]
 	path = src/lexifina/lean-tax-models
 	url = https://github.com/lexifina/lean-tax-models.git
-[submodule "tax-code-search"]
+[submodule "src/lexifina/tax-code-search"]
 	path = src/lexifina/tax-code-search
 	url = https://github.com/lexifina/tax-code-search.git
-[submodule "tax-calculator-search"]
+[submodule "src/lexifina/tax-calculator-search"]
 	path = src/lexifina/tax-calculator-search
 	url = https://github.com/lexifina/tax-calculator-search.git
-[submodule "tax-calculator-benchmarks"]
+[submodule "src/lexifina/tax-calculator-benchmarks"]
 	path = src/lexifina/tax-calculator-benchmarks
 	url = https://github.com/lexifina/tax-calculator-benchmarks.git
-[submodule "LinearIndependenceLog2Pi2"]
+[submodule "src/individual/princeanand099/LinearIndependenceLog2Pi2"]
 	path = src/individual/princeanand099/LinearIndependenceLog2Pi2
 	url = https://github.com/princeanand099/LinearIndependenceLog2Pi2.git
-[submodule "elliptic-log-lean"]
+[submodule "src/individual/princeanand099/elliptic-log-lean"]
 	path = src/individual/princeanand099/elliptic-log-lean
 	url = https://github.com/princeanand099/elliptic-log-lean.git
-[submodule "effective-mahler-t-numbers-lean4"]
+[submodule "src/individual/princeanand099/effective-mahler-t-numbers-lean4"]
 	path = src/individual/princeanand099/effective-mahler-t-numbers-lean4
 	url = https://github.com/princeanand099/effective-mahler-t-numbers-lean4.git
-[submodule "irrationality-2adic-beta4-lean4"]
+[submodule "src/individual/princeanand099/irrationality-2adic-beta4-lean4"]
 	path = src/individual/princeanand099/irrationality-2adic-beta4-lean4
 	url = https://github.com/princeanand099/irrationality-2adic-beta4-lean4.git
-[submodule "open-math-agents"]
+[submodule "src/group/lefttosolve2/open-math-agents"]
 	path = src/group/lefttosolve2/open-math-agents
 	url = https://github.com/lefttosolve2/open-math-agents.git
-[submodule "pequalnp-proofs"]
+[submodule "src/group/open-goat/pequalnp-proofs"]
 	path = src/group/open-goat/pequalnp-proofs
 	url = https://github.com/open-goat/pequalnp-proofs.git
-[submodule "awesome-ai-math"]
+[submodule "src/lists/alvarlaigna/awesome-ai-math"]
 	path = src/lists/alvarlaigna/awesome-ai-math
 	url = https://github.com/alvarlaigna/awesome-ai-math.git
-[submodule "rocq"]
+[submodule "src/rocq-prover/rocq"]
 	path = src/rocq-prover/rocq
 	url = https://github.com/rocq-prover/rocq.git
-[submodule "opam"]
+[submodule "src/rocq-prover/opam"]
 	path = src/rocq-prover/opam
 	url = https://github.com/rocq-prover/opam.git
-[submodule "platform"]
+[submodule "src/rocq-prover/platform"]
 	path = src/rocq-prover/platform
 	url = https://github.com/rocq-prover/platform.git
-[submodule "platform-docs"]
+[submodule "src/rocq-prover/platform-docs"]
 	path = src/rocq-prover/platform-docs
 	url = https://github.com/rocq-prover/platform-docs.git
-[submodule "doc"]
+[submodule "src/rocq-prover/doc"]
 	path = src/rocq-prover/doc
 	url = https://github.com/rocq-prover/doc.git
-[submodule "equations"]
+[submodule "src/rocq-prover/equations"]
 	path = src/rocq-prover/equations
 	url = https://github.com/rocq-prover/equations.git
-[submodule "stdlib"]
+[submodule "src/rocq-prover/stdlib"]
 	path = src/rocq-prover/stdlib
 	url = https://github.com/rocq-prover/stdlib.git
-[submodule "oss-verify-proofs"]
+[submodule "src/theorem-labs/oss-verify-proofs"]
 	path = src/theorem-labs/oss-verify-proofs
 	url = https://github.com/theorem-labs/oss-verify-proofs.git
-[submodule "rocq-linux-process-semantics"]
+[submodule "src/theorem-labs/rocq-linux-process-semantics"]
 	path = src/theorem-labs/rocq-linux-process-semantics
 	url = https://github.com/theorem-labs/rocq-linux-process-semantics.git
-[submodule "oss-verify"]
+[submodule "src/theorem-labs/oss-verify"]
 	path = src/theorem-labs/oss-verify
 	url = https://github.com/theorem-labs/oss-verify.git
-[submodule "metarocq"]
+[submodule "src/rocq-prover/MetaRocq/metarocq"]
 	path = src/rocq-prover/MetaRocq/metarocq
 	url = https://github.com/MetaRocq/metarocq.git
-[submodule "hawk"]
+[submodule "src/METR/hawk"]
 	path = src/METR/hawk
 	url = https://github.com/METR/hawk.git
-[submodule "inspect_ai"]
+[submodule "src/gov/UKGovernmentBEIS/inspect_ai"]
 	path = src/gov/UKGovernmentBEIS/inspect_ai
 	url = https://github.com/UKGovernmentBEIS/inspect_ai.git
-[submodule "inspect_k8s_sandbox"]
+[submodule "src/gov/UKGovernmentBEIS/inspect_k8s_sandbox"]
 	path = src/gov/UKGovernmentBEIS/inspect_k8s_sandbox
 	url = https://github.com/UKGovernmentBEIS/inspect_k8s_sandbox.git
-[submodule "inspect_scout"]
+[submodule "src/meridianlabs-ai/inspect_scout"]
 	path = src/meridianlabs-ai/inspect_scout
 	url = https://github.com/meridianlabs-ai/inspect_scout.git
-[submodule "LeanOpenProblems"]
+[submodule "src/epoch-research/LeanOpenProblems"]
 	path = src/epoch-research/LeanOpenProblems
 	url = https://github.com/epoch-research/LeanOpenProblems.git
-[submodule "LeanOpenProblems-results"]
+[submodule "src/epoch-research/LeanOpenProblems-results"]
 	path = src/epoch-research/LeanOpenProblems-results
 	url = https://github.com/epoch-research/LeanOpenProblems-results.git
-[submodule "ai-math-arxiv"]
+[submodule "src/epoch-research/ai-math-arxiv"]
 	path = src/epoch-research/ai-math-arxiv
 	url = https://github.com/epoch-research/ai-math-arxiv.git
-[submodule "AgreeToDisagree"]
+[submodule "src/AxiomMath/AgreeToDisagree"]
 	path = src/AxiomMath/AgreeToDisagree
 	url = https://github.com/AxiomMath/AgreeToDisagree.git
-[submodule "AnalyticRankExpDecay"]
+[submodule "src/AxiomMath/AnalyticRankExpDecay"]
 	path = src/AxiomMath/AnalyticRankExpDecay
 	url = https://github.com/AxiomMath/AnalyticRankExpDecay.git
-[submodule "AreaLaw2D"]
+[submodule "src/AxiomMath/AreaLaw2D"]
 	path = src/AxiomMath/AreaLaw2D
 	url = https://github.com/AxiomMath/AreaLaw2D.git
-[submodule "BGP212"]
+[submodule "src/AxiomMath/BGP212"]
 	path = src/AxiomMath/BGP212
 	url = https://github.com/AxiomMath/BGP212.git
-[submodule "BSDTamagawa"]
+[submodule "src/AxiomMath/BSDTamagawa"]
 	path = src/AxiomMath/BSDTamagawa
 	url = https://github.com/AxiomMath/BSDTamagawa.git
-[submodule "BandMatrixQUE"]
+[submodule "src/AxiomMath/BandMatrixQUE"]
 	path = src/AxiomMath/BandMatrixQUE
 	url = https://github.com/AxiomMath/BandMatrixQUE.git
-[submodule "BerkovichUncu"]
+[submodule "src/AxiomMath/BerkovichUncu"]
 	path = src/AxiomMath/BerkovichUncu
 	url = https://github.com/AxiomMath/BerkovichUncu.git
-[submodule "Biswal"]
+[submodule "src/AxiomMath/Biswal"]
 	path = src/AxiomMath/Biswal
 	url = https://github.com/AxiomMath/Biswal.git
-[submodule "BondalThomsen"]
+[submodule "src/AxiomMath/BondalThomsen"]
 	path = src/AxiomMath/BondalThomsen
 	url = https://github.com/AxiomMath/BondalThomsen.git
-[submodule "BrowningSawin"]
+[submodule "src/AxiomMath/BrowningSawin"]
 	path = src/AxiomMath/BrowningSawin
 	url = https://github.com/AxiomMath/BrowningSawin.git
-[submodule "CFSG"]
+[submodule "src/AxiomMath/CFSG"]
 	path = src/AxiomMath/CFSG
 	url = https://github.com/AxiomMath/CFSG.git
-[submodule "CFSG-applications"]
+[submodule "src/AxiomMath/CFSG-applications"]
 	path = src/AxiomMath/CFSG-applications
 	url = https://github.com/AxiomMath/CFSG-applications.git
-[submodule "CFSGCorollary"]
+[submodule "src/AxiomMath/CFSGCorollary"]
 	path = src/AxiomMath/CFSGCorollary
 	url = https://github.com/AxiomMath/CFSGCorollary.git
-[submodule "ClusterAlgebras"]
+[submodule "src/AxiomMath/ClusterAlgebras"]
 	path = src/AxiomMath/ClusterAlgebras
 	url = https://github.com/AxiomMath/ClusterAlgebras.git
-[submodule "CollatzPositiveDensity"]
+[submodule "src/AxiomMath/CollatzPositiveDensity"]
 	path = src/AxiomMath/CollatzPositiveDensity
 	url = https://github.com/AxiomMath/CollatzPositiveDensity.git
-[submodule "CycleCutoff"]
+[submodule "src/AxiomMath/CycleCutoff"]
 	path = src/AxiomMath/CycleCutoff
 	url = https://github.com/AxiomMath/CycleCutoff.git
-[submodule "DedekindZetaZeroFree"]
+[submodule "src/AxiomMath/DedekindZetaZeroFree"]
 	path = src/AxiomMath/DedekindZetaZeroFree
 	url = https://github.com/AxiomMath/DedekindZetaZeroFree.git
-[submodule "EnumerativeCombinatorics"]
+[submodule "src/AxiomMath/EnumerativeCombinatorics"]
 	path = src/AxiomMath/EnumerativeCombinatorics
 	url = https://github.com/AxiomMath/EnumerativeCombinatorics.git
-[submodule "EulerianModularity"]
+[submodule "src/AxiomMath/EulerianModularity"]
 	path = src/AxiomMath/EulerianModularity
 	url = https://github.com/AxiomMath/EulerianModularity.git
-[submodule "EvenExponentDihedralMonotonicity"]
+[submodule "src/AxiomMath/EvenExponentDihedralMonotonicity"]
 	path = src/AxiomMath/EvenExponentDihedralMonotonicity
 	url = https://github.com/AxiomMath/EvenExponentDihedralMonotonicity.git
-[submodule "Granville"]
+[submodule "src/AxiomMath/Granville"]
 	path = src/AxiomMath/Granville
 	url = https://github.com/AxiomMath/Granville.git
-[submodule "GranvilleMoore"]
+[submodule "src/AxiomMath/GranvilleMoore"]
 	path = src/AxiomMath/GranvilleMoore
 	url = https://github.com/AxiomMath/GranvilleMoore.git
-[submodule "HJO"]
+[submodule "src/AxiomMath/HJO"]
 	path = src/AxiomMath/HJO
 	url = https://github.com/AxiomMath/HJO.git
-[submodule "HJOa3Small"]
+[submodule "src/AxiomMath/HJOa3Small"]
 	path = src/AxiomMath/HJOa3Small
 	url = https://github.com/AxiomMath/HJOa3Small.git
-[submodule "HigherDyson"]
+[submodule "src/AxiomMath/HigherDyson"]
 	path = src/AxiomMath/HigherDyson
 	url = https://github.com/AxiomMath/HigherDyson.git
-[submodule "HigherDyson2"]
+[submodule "src/AxiomMath/HigherDyson2"]
 	path = src/AxiomMath/HigherDyson2
 	url = https://github.com/AxiomMath/HigherDyson2.git
-[submodule "HigherDyson3"]
+[submodule "src/AxiomMath/HigherDyson3"]
 	path = src/AxiomMath/HigherDyson3
 	url = https://github.com/AxiomMath/HigherDyson3.git
-[submodule "IMO2026"]
+[submodule "src/AxiomMath/IMO2026"]
 	path = src/AxiomMath/IMO2026
 	url = https://github.com/AxiomMath/IMO2026.git
-[submodule "LatentError"]
+[submodule "src/AxiomMath/LatentError"]
 	path = src/AxiomMath/LatentError
 	url = https://github.com/AxiomMath/LatentError.git
-[submodule "LeanEval-solutions"]
+[submodule "src/AxiomMath/LeanEval-solutions"]
 	path = src/AxiomMath/LeanEval-solutions
 	url = https://github.com/AxiomMath/LeanEval-solutions.git
-[submodule "LogNarayana"]
+[submodule "src/AxiomMath/LogNarayana"]
 	path = src/AxiomMath/LogNarayana
 	url = https://github.com/AxiomMath/LogNarayana.git
-[submodule "LyonsWhite"]
+[submodule "src/AxiomMath/LyonsWhite"]
 	path = src/AxiomMath/LyonsWhite
 	url = https://github.com/AxiomMath/LyonsWhite.git
-[submodule "MMP"]
+[submodule "src/AxiomMath/MMP"]
 	path = src/AxiomMath/MMP
 	url = https://github.com/AxiomMath/MMP.git
-[submodule "Mordell"]
+[submodule "src/AxiomMath/Mordell"]
 	path = src/AxiomMath/Mordell
 	url = https://github.com/AxiomMath/Mordell.git
-[submodule "NewmanParity"]
+[submodule "src/AxiomMath/NewmanParity"]
 	path = src/AxiomMath/NewmanParity
 	url = https://github.com/AxiomMath/NewmanParity.git
-[submodule "PartitionElliptic"]
+[submodule "src/AxiomMath/PartitionElliptic"]
 	path = src/AxiomMath/PartitionElliptic
 	url = https://github.com/AxiomMath/PartitionElliptic.git
-[submodule "PartitionParity"]
+[submodule "src/AxiomMath/PartitionParity"]
 	path = src/AxiomMath/PartitionParity
 	url = https://github.com/AxiomMath/PartitionParity.git
-[submodule "PartitionPolynomial"]
+[submodule "src/AxiomMath/PartitionPolynomial"]
 	path = src/AxiomMath/PartitionPolynomial
 	url = https://github.com/AxiomMath/PartitionPolynomial.git
-[submodule "PartitionZheng"]
+[submodule "src/AxiomMath/PartitionZheng"]
 	path = src/AxiomMath/PartitionZheng
 	url = https://github.com/AxiomMath/PartitionZheng.git
-[submodule "PrimeGapsLib"]
+[submodule "src/AxiomMath/PrimeGapsLib"]
 	path = src/AxiomMath/PrimeGapsLib
 	url = https://github.com/AxiomMath/PrimeGapsLib.git
-[submodule "PrincipalComponentError"]
+[submodule "src/AxiomMath/PrincipalComponentError"]
 	path = src/AxiomMath/PrincipalComponentError
 	url = https://github.com/AxiomMath/PrincipalComponentError.git
-[submodule "Putnam2025"]
+[submodule "src/AxiomMath/Putnam2025"]
 	path = src/AxiomMath/Putnam2025
 	url = https://github.com/AxiomMath/Putnam2025.git
-[submodule "QBinomialTrace"]
+[submodule "src/AxiomMath/QBinomialTrace"]
 	path = src/AxiomMath/QBinomialTrace
 	url = https://github.com/AxiomMath/QBinomialTrace.git
-[submodule "QSeriesLib"]
+[submodule "src/AxiomMath/QSeriesLib"]
 	path = src/AxiomMath/QSeriesLib
 	url = https://github.com/AxiomMath/QSeriesLib.git
-[submodule "RR_a3"]
+[submodule "src/AxiomMath/RR_a3"]
 	path = src/AxiomMath/RR_a3
 	url = https://github.com/AxiomMath/RR_a3.git
-[submodule "RamanujanPetersson"]
+[submodule "src/AxiomMath/RamanujanPetersson"]
 	path = src/AxiomMath/RamanujanPetersson
 	url = https://github.com/AxiomMath/RamanujanPetersson.git
-[submodule "RiemannJensen"]
+[submodule "src/AxiomMath/RiemannJensen"]
 	path = src/AxiomMath/RiemannJensen
 	url = https://github.com/AxiomMath/RiemannJensen.git
-[submodule "RogersRamanujan"]
+[submodule "src/AxiomMath/RogersRamanujan"]
 	path = src/AxiomMath/RogersRamanujan
 	url = https://github.com/AxiomMath/RogersRamanujan.git
-[submodule "RogersRamanujan-artifacts"]
+[submodule "src/AxiomMath/RogersRamanujan-artifacts"]
 	path = src/AxiomMath/RogersRamanujan-artifacts
 	url = https://github.com/AxiomMath/RogersRamanujan-artifacts.git
-[submodule "StableAdams"]
+[submodule "src/AxiomMath/StableAdams"]
 	path = src/AxiomMath/StableAdams
 	url = https://github.com/AxiomMath/StableAdams.git
-[submodule "Stacks"]
+[submodule "src/AxiomMath/Stacks"]
 	path = src/AxiomMath/Stacks
 	url = https://github.com/AxiomMath/Stacks.git
-[submodule "SupersingularCongruences"]
+[submodule "src/AxiomMath/SupersingularCongruences"]
 	path = src/AxiomMath/SupersingularCongruences
 	url = https://github.com/AxiomMath/SupersingularCongruences.git
-[submodule "TanArctan"]
+[submodule "src/AxiomMath/TanArctan"]
 	path = src/AxiomMath/TanArctan
 	url = https://github.com/AxiomMath/TanArctan.git
-[submodule "TernaryPoly"]
+[submodule "src/AxiomMath/TernaryPoly"]
 	path = src/AxiomMath/TernaryPoly
 	url = https://github.com/AxiomMath/TernaryPoly.git
-[submodule "Weil"]
+[submodule "src/AxiomMath/Weil"]
 	path = src/AxiomMath/Weil
 	url = https://github.com/AxiomMath/Weil.git
-[submodule "ZeroFree"]
+[submodule "src/AxiomMath/ZeroFree"]
 	path = src/AxiomMath/ZeroFree
 	url = https://github.com/AxiomMath/ZeroFree.git
-[submodule "Zeta5Irrational"]
+[submodule "src/AxiomMath/Zeta5Irrational"]
 	path = src/AxiomMath/Zeta5Irrational
 	url = https://github.com/AxiomMath/Zeta5Irrational.git
-[submodule "ZetaZeros"]
+[submodule "src/AxiomMath/ZetaZeros"]
 	path = src/AxiomMath/ZetaZeros
 	url = https://github.com/AxiomMath/ZetaZeros.git
-[submodule "ZetaZerosV2"]
+[submodule "src/AxiomMath/ZetaZerosV2"]
 	path = src/AxiomMath/ZetaZerosV2
 	url = https://github.com/AxiomMath/ZetaZerosV2.git
-[submodule "andrews_dhar_problem"]
+[submodule "src/AxiomMath/andrews_dhar_problem"]
 	path = src/AxiomMath/andrews_dhar_problem
 	url = https://github.com/AxiomMath/andrews_dhar_problem.git
-[submodule "challenge_3"]
+[submodule "src/AxiomMath/challenge_3"]
 	path = src/AxiomMath/challenge_3
 	url = https://github.com/AxiomMath/challenge_3.git
-[submodule "dead-ends"]
+[submodule "src/AxiomMath/dead-ends"]
 	path = src/AxiomMath/dead-ends
 	url = https://github.com/AxiomMath/dead-ends.git
-[submodule "erdos-public"]
+[submodule "src/AxiomMath/erdos-public"]
 	path = src/AxiomMath/erdos-public
 	url = https://github.com/AxiomMath/erdos-public.git
-[submodule "erh-preprint"]
+[submodule "src/AxiomMath/erh-preprint"]
 	path = src/AxiomMath/erh-preprint
 	url = https://github.com/AxiomMath/erh-preprint.git
-[submodule "erh-totally-real"]
+[submodule "src/AxiomMath/erh-totally-real"]
 	path = src/AxiomMath/erh-totally-real
 	url = https://github.com/AxiomMath/erh-totally-real.git
-[submodule "fel-polynomial"]
+[submodule "src/AxiomMath/fel-polynomial"]
 	path = src/AxiomMath/fel-polynomial
 	url = https://github.com/AxiomMath/fel-polynomial.git
-[submodule "gdm-formal-conjectures"]
+[submodule "src/AxiomMath/gdm-formal-conjectures"]
 	path = src/AxiomMath/gdm-formal-conjectures
 	url = https://github.com/AxiomMath/gdm-formal-conjectures.git
-[submodule "kaprekar4"]
+[submodule "src/AxiomMath/kaprekar4"]
 	path = src/AxiomMath/kaprekar4
 	url = https://github.com/AxiomMath/kaprekar4.git
-[submodule "lattice-triangle"]
+[submodule "src/AxiomMath/lattice-triangle"]
 	path = src/AxiomMath/lattice-triangle
 	url = https://github.com/AxiomMath/lattice-triangle.git
-[submodule "parity-differential"]
+[submodule "src/AxiomMath/parity-differential"]
 	path = src/AxiomMath/parity-differential
 	url = https://github.com/AxiomMath/parity-differential.git
-[submodule "partial-regularity"]
+[submodule "src/AxiomMath/partial-regularity"]
 	path = src/AxiomMath/partial-regularity
 	url = https://github.com/AxiomMath/partial-regularity.git
-[submodule "paucity"]
+[submodule "src/AxiomMath/paucity"]
 	path = src/AxiomMath/paucity
 	url = https://github.com/AxiomMath/paucity.git
-[submodule "quadratic-dinv"]
+[submodule "src/AxiomMath/quadratic-dinv"]
 	path = src/AxiomMath/quadratic-dinv
 	url = https://github.com/AxiomMath/quadratic-dinv.git
-[submodule "ramanujan-tau-misses-primes"]
+[submodule "src/AxiomMath/ramanujan-tau-misses-primes"]
 	path = src/AxiomMath/ramanujan-tau-misses-primes
 	url = https://github.com/AxiomMath/ramanujan-tau-misses-primes.git
-[submodule "record-compositions"]
+[submodule "src/AxiomMath/record-compositions"]
 	path = src/AxiomMath/record-compositions
 	url = https://github.com/AxiomMath/record-compositions.git
-[submodule "zeta-h123"]
+[submodule "src/AxiomMath/zeta-h123"]
 	path = src/AxiomMath/zeta-h123
 	url = https://github.com/AxiomMath/zeta-h123.git
-[submodule "PrimeNumberTheoremAnd"]
+[submodule "src/individual/AlexKontorovich/PrimeNumberTheoremAnd"]
 	path = src/individual/AlexKontorovich/PrimeNumberTheoremAnd
 	url = https://github.com/AlexKontorovich/PrimeNumberTheoremAnd.git
-[submodule "laver-reflection"]
+[submodule "src/individual/Rogerhu12/laver-reflection"]
 	path = src/individual/Rogerhu12/laver-reflection
 	url = https://github.com/Rogerhu12/laver-reflection.git
-[submodule "continuous-flexibility"]
+[submodule "src/individual/Rogerhu12/continuous-flexibility"]
 	path = src/individual/Rogerhu12/continuous-flexibility
 	url = https://github.com/Rogerhu12/continuous-flexibility.git
-[submodule "math-preprints"]
+[submodule "src/individual/Rogerhu12/math-preprints"]
 	path = src/individual/Rogerhu12/math-preprints
 	url = https://github.com/Rogerhu12/math-preprints.git
-[submodule "hecke-seven-eighths"]
+[submodule "src/individual/Rogerhu12/hecke-seven-eighths"]
 	path = src/individual/Rogerhu12/hecke-seven-eighths
 	url = https://github.com/Rogerhu12/hecke-seven-eighths.git
-[submodule "math-research-public"]
+[submodule "src/individual/Rogerhu12/math-research-public"]
 	path = src/individual/Rogerhu12/math-research-public
 	url = https://github.com/Rogerhu12/math-research-public.git
-[submodule "openai-math-extensions"]
+[submodule "src/individual/Rogerhu12/openai-math-extensions"]
 	path = src/individual/Rogerhu12/openai-math-extensions
 	url = https://github.com/Rogerhu12/openai-math-extensions.git
-[submodule "convex-nivat-lean"]
+[submodule "src/individual/Rogerhu12/convex-nivat-lean"]
 	path = src/individual/Rogerhu12/convex-nivat-lean
 	url = https://github.com/Rogerhu12/convex-nivat-lean.git
-[submodule "Erdos1045"]
+[submodule "src/individual/Rogerhu12/Erdos1045"]
 	path = src/individual/Rogerhu12/Erdos1045
 	url = https://github.com/Rogerhu12/Erdos1045.git
-[submodule "erdos888-sharp"]
+[submodule "src/individual/Rogerhu12/erdos888-sharp"]
 	path = src/individual/Rogerhu12/erdos888-sharp
 	url = https://github.com/Rogerhu12/erdos888-sharp.git
-[submodule "kzoacn-math"]
+[submodule "src/individual/kzoacn/kzoacn-math"]
 	path = src/individual/kzoacn/kzoacn-math
 	url = https://github.com/kzoacn/math.git
-[submodule "goldbach-proofs"]
+[submodule "src/group/CGandGameEngineLearner/goldbach-proofs"]
 	path = src/group/CGandGameEngineLearner/goldbach-proofs
 	url = https://github.com/CGandGameEngineLearner/goldbach-proofs.git
-[submodule "alpoge-anon-claude"]
+[submodule "src/individual/AndrewVSutherland/alpoge-anon-claude"]
 	path = src/individual/AndrewVSutherland/alpoge-anon-claude
 	url = https://github.com/AndrewVSutherland/alpoge-anon-claude.git
-[submodule "symmetric-q-stability-lean"]
+[submodule "src/google-research/symmetric-q-stability-lean"]
 	path = src/google-research/symmetric-q-stability-lean
 	url = https://github.com/google-research/symmetric-q-stability-lean.git
-[submodule "Sphere-Packing-Lean"]
+[submodule "src/math-inc/Sphere-Packing-Lean"]
 	path = src/math-inc/Sphere-Packing-Lean
 	url = https://github.com/math-inc/Sphere-Packing-Lean.git
-[submodule "strongpnt"]
+[submodule "src/math-inc/strongpnt"]
 	path = src/math-inc/strongpnt
 	url = https://github.com/math-inc/strongpnt.git
-[submodule "RiemannHypothesisCurves"]
+[submodule "src/math-inc/RiemannHypothesisCurves"]
 	path = src/math-inc/RiemannHypothesisCurves
 	url = https://github.com/math-inc/RiemannHypothesisCurves.git
-[submodule "KakeyaFiniteFields"]
+[submodule "src/math-inc/KakeyaFiniteFields"]
 	path = src/math-inc/KakeyaFiniteFields
 	url = https://github.com/math-inc/KakeyaFiniteFields.git
-[submodule "ZkLinalg"]
+[submodule "src/math-inc/ZkLinalg"]
 	path = src/math-inc/ZkLinalg
 	url = https://github.com/math-inc/ZkLinalg.git
-[submodule "Erdos1196"]
+[submodule "src/math-inc/Erdos1196"]
 	path = src/math-inc/Erdos1196
 	url = https://github.com/math-inc/Erdos1196.git
-[submodule "IMO2025"]
+[submodule "src/harmonic-ai/IMO2025"]
 	path = src/harmonic-ai/IMO2025
 	url = https://github.com/harmonic-ai/IMO2025.git
-[submodule "Kimina-Prover-Preview"]
+[submodule "src/MoonshotAI/Kimina-Prover-Preview"]
 	path = src/MoonshotAI/Kimina-Prover-Preview
 	url = https://github.com/MoonshotAI/Kimina-Prover-Preview.git
-[submodule "CombiBench"]
+[submodule "src/MoonshotAI/CombiBench"]
 	path = src/MoonshotAI/CombiBench
 	url = https://github.com/MoonshotAI/CombiBench.git
-[submodule "DeepSeek-Prover-V2"]
+[submodule "src/deepseek-ai/DeepSeek-Prover-V2"]
 	path = src/deepseek-ai/DeepSeek-Prover-V2
 	url = https://github.com/deepseek-ai/DeepSeek-Prover-V2.git
-[submodule "Mathesis"]
+[submodule "src/Huawei-AI4Math/Mathesis"]
 	path = src/Huawei-AI4Math/Mathesis
 	url = https://github.com/Huawei-AI4Math/Mathesis.git
-[submodule "Research"]
+[submodule "src/MiniMax-AI/Research"]
 	path = src/MiniMax-AI/Research
 	url = https://github.com/MiniMax-AI/Research.git
-[submodule "atlas-lean"]
+[submodule "src/facebookresearch/atlas-lean"]
 	path = src/facebookresearch/atlas-lean
 	url = https://github.com/facebookresearch/atlas-lean.git
-[submodule "QuantumLean-Bench"]
+[submodule "src/lean-dojo/QuantumLean-Bench"]
 	path = src/lean-dojo/QuantumLean-Bench
 	url = https://github.com/lean-dojo/QuantumLean-Bench.git
-[submodule "science-in-lean"]
+[submodule "src/richardsondx/science-in-lean"]
 	path = src/richardsondx/science-in-lean
 	url = https://github.com/richardsondx/science-in-lean.git
-[submodule "lean-astronomy"]
+[submodule "src/richardsondx/lean-astronomy"]
 	path = src/richardsondx/lean-astronomy
 	url = https://github.com/richardsondx/lean-astronomy.git
-[submodule "lean-chemistry"]
+[submodule "src/richardsondx/lean-chemistry"]
 	path = src/richardsondx/lean-chemistry
 	url = https://github.com/richardsondx/lean-chemistry.git
-[submodule "lean-biology"]
+[submodule "src/richardsondx/lean-biology"]
 	path = src/richardsondx/lean-biology
 	url = https://github.com/richardsondx/lean-biology.git
-[submodule "lean-earth-science"]
+[submodule "src/richardsondx/lean-earth-science"]
 	path = src/richardsondx/lean-earth-science
 	url = https://github.com/richardsondx/lean-earth-science.git
-[submodule "lean-climate-science"]
+[submodule "src/richardsondx/lean-climate-science"]
 	path = src/richardsondx/lean-climate-science
 	url = https://github.com/richardsondx/lean-climate-science.git
-[submodule "lean-neuroscience"]
+[submodule "src/richardsondx/lean-neuroscience"]
 	path = src/richardsondx/lean-neuroscience
 	url = https://github.com/richardsondx/lean-neuroscience.git
-[submodule "lean-medicine"]
+[submodule "src/richardsondx/lean-medicine"]
 	path = src/richardsondx/lean-medicine
 	url = https://github.com/richardsondx/lean-medicine.git
-[submodule "lean-ecology"]
+[submodule "src/richardsondx/lean-ecology"]
 	path = src/richardsondx/lean-ecology
 	url = https://github.com/richardsondx/lean-ecology.git
-[submodule "lean-materials-science"]
+[submodule "src/richardsondx/lean-materials-science"]
 	path = src/richardsondx/lean-materials-science
 	url = https://github.com/richardsondx/lean-materials-science.git
-[submodule "physics-in-lean"]
+[submodule "src/richardsondx/physics-in-lean"]
 	path = src/richardsondx/physics-in-lean
 	url = https://github.com/richardsondx/physics-in-lean.git
-[submodule "FormalGen"]
+[submodule "src/science/lamm-mit/FormalGen"]
 	path = src/science/lamm-mit/FormalGen
 	url = https://github.com/lamm-mit/FormalGen.git
-[submodule "Lean4PHYS_WIP"]
+[submodule "src/science/souspilot/Lean4PHYS_WIP"]
 	path = src/science/souspilot/Lean4PHYS_WIP
 	url = https://github.com/souspilot/Lean4PHYS_WIP.git
-[submodule "formal-science"]
+[submodule "src/science/jmeadows17/formal-science"]
 	path = src/science/jmeadows17/formal-science
 	url = https://github.com/jmeadows17/formal-science.git
-[submodule "Lean-QIT"]
+[submodule "src/science/QuAIR/Lean-QIT"]
 	path = src/science/QuAIR/Lean-QIT
 	url = https://github.com/QuAIR/Lean-QIT.git
-[submodule "Lean-QuantumAlg"]
+[submodule "src/science/QudeLeap/Lean-QuantumAlg"]
 	path = src/science/QudeLeap/Lean-QuantumAlg
 	url = https://github.com/QudeLeap/Lean-QuantumAlg.git
-[submodule "QICLean"]
+[submodule "src/science/LionSR/QICLean"]
 	path = src/science/LionSR/QICLean
 	url = https://github.com/LionSR/QICLean.git
-[submodule "oqp-batch-2026"]
+[submodule "src/science/physical-superintelligence/oqp-batch-2026"]
 	path = src/science/physical-superintelligence/oqp-batch-2026
 	url = https://github.com/physical-superintelligence/oqp-batch-2026.git
-[submodule "EpsilonEridani"]
+[submodule "src/science/eic/EpsilonEridani"]
 	path = src/science/eic/EpsilonEridani
 	url = https://github.com/eic/EpsilonEridani.git
-[submodule "hoa"]
+[submodule "src/science/humanfia/hoa"]
 	path = src/science/humanfia/hoa
 	url = https://github.com/humanfia/hoa.git
 [submodule "src/law/lean-cn-law/lean-cn-law"]
@@ -712,82 +712,82 @@
 [submodule "src/law/edu-ap/legal-lean"]
 	path = src/law/edu-ap/legal-lean
 	url = https://github.com/edu-ap/legal-lean.git
-[submodule "awesome-formal-law"]
+[submodule "src/lexifina/awesome-formal-law"]
 	path = src/lexifina/awesome-formal-law
 	url = https://github.com/lexifina/awesome-formal-law.git
-[submodule "china-law"]
+[submodule "src/lexifina/china-law"]
 	path = src/lexifina/china-law
 	url = https://github.com/lexifina/china-law.git
 [submodule "src/law/pzauner/eu-law-lean"]
 	path = src/law/pzauner/eu-law-lean
 	url = https://github.com/pzauner/eu-law-lean.git
-[submodule "TauCeti"]
+[submodule "src/lean/TauCeti"]
 	path = src/lean/TauCeti
 	url = https://github.com/TauCetiProject/TauCeti.git
-[submodule "TauCetiRoadmap"]
+[submodule "src/lean/TauCetiRoadmap"]
 	path = src/lean/TauCetiRoadmap
 	url = https://github.com/TauCetiProject/TauCetiRoadmap.git
-[submodule "TauCetiReview"]
+[submodule "src/lean/TauCetiReview"]
 	path = src/lean/TauCetiReview
 	url = https://github.com/TauCetiProject/TauCetiReview.git
-[submodule "Seed-Prover"]
+[submodule "src/ByteDance-Seed/Seed-Prover"]
 	path = src/ByteDance-Seed/Seed-Prover
 	url = https://github.com/ByteDance-Seed/Seed-Prover.git
-[submodule "Goedel-Prover"]
+[submodule "src/Goedel-LM/Goedel-Prover"]
 	path = src/Goedel-LM/Goedel-Prover
 	url = https://github.com/Goedel-LM/Goedel-Prover.git
-[submodule "Goedel-Prover-V2"]
+[submodule "src/Goedel-LM/Goedel-Prover-V2"]
 	path = src/Goedel-LM/Goedel-Prover-V2
 	url = https://github.com/Goedel-LM/Goedel-Prover-V2.git
-[submodule "Goedel-Prover-V3"]
+[submodule "src/princeton-pli/Goedel-Prover-V3"]
 	path = src/princeton-pli/Goedel-Prover-V3
 	url = https://github.com/princeton-pli/Goedel-Prover-V3.git
-[submodule "Hyra-results"]
+[submodule "src/Tencent-Hunyuan/Hyra-results"]
 	path = src/Tencent-Hunyuan/Hyra-results
 	url = https://github.com/Tencent-Hunyuan/Hyra-results.git
-[submodule "StepFun-Prover-Preview"]
+[submodule "src/stepfun-ai/StepFun-Prover-Preview"]
 	path = src/stepfun-ai/StepFun-Prover-Preview
 	url = https://github.com/stepfun-ai/StepFun-Prover-Preview.git
-[submodule "StepFun-Formalizer"]
+[submodule "src/stepfun-ai/StepFun-Formalizer"]
 	path = src/stepfun-ai/StepFun-Formalizer
 	url = https://github.com/stepfun-ai/StepFun-Formalizer.git
-[submodule "OProver"]
+[submodule "src/multimodal-art-projection/OProver"]
 	path = src/multimodal-art-projection/OProver
 	url = https://github.com/multimodal-art-projection/OProver.git
-[submodule "LeanstralSafeVerify"]
+[submodule "src/mistralai/LeanstralSafeVerify"]
 	path = src/mistralai/LeanstralSafeVerify
 	url = https://github.com/mistralai/LeanstralSafeVerify.git
-[submodule "FLTEval"]
+[submodule "src/mistralai/FLTEval"]
 	path = src/mistralai/FLTEval
 	url = https://github.com/mistralai/FLTEval.git
-[submodule "lean-pool"]
+[submodule "src/individual/Vilin97/lean-pool"]
 	path = src/individual/Vilin97/lean-pool
 	url = https://github.com/Vilin97/lean-pool.git
-[submodule "FLT"]
+[submodule "src/ImperialCollegeLondon/FLT"]
 	path = src/ImperialCollegeLondon/FLT
 	url = https://github.com/ImperialCollegeLondon/FLT.git
-[submodule "alphageometry"]
+[submodule "src/deepmind/alphageometry"]
 	path = src/deepmind/alphageometry
 	url = https://github.com/google-deepmind/alphageometry.git
-[submodule "alphageometry2"]
+[submodule "src/deepmind/alphageometry2"]
 	path = src/deepmind/alphageometry2
 	url = https://github.com/google-deepmind/alphageometry2.git
-[submodule "rattle"]
+[submodule "src/anthropic/rattle"]
 	path = src/anthropic/rattle
 	url = https://github.com/anthropics/rattle.git
-[submodule "blackadar-handelman-lean4"]
+[submodule "src/individual/princeanand099/blackadar-handelman-lean4"]
 	path = src/individual/princeanand099/blackadar-handelman-lean4
 	url = https://github.com/princeanand099/blackadar-handelman-lean4.git
-[submodule "erdos"]
+[submodule "src/group/plasma-ai/erdos"]
 	path = src/group/plasma-ai/erdos
 	url = https://github.com/plasma-ai/erdos.git
-[submodule "erdosproblems"]
+[submodule "src/individual/teorth/erdosproblems"]
 	path = src/individual/teorth/erdosproblems
 	url = https://github.com/teorth/erdosproblems.git
-[submodule "RH-Alpoge-Reconstruction"]
+[submodule "src/individual/jimjamzola/RH-Alpoge-Reconstruction"]
 	path = src/individual/jimjamzola/RH-Alpoge-Reconstruction
 	url = https://github.com/jimjamzola/RH-Alpoge-Reconstruction.git
-[submodule "google-research"]
+[submodule "src/google-research/google-research"]
 	path = src/google-research/google-research
 	url = https://github.com/google-research/google-research.git
 [submodule "src/law/CatalaLang/catala"]
@@ -1669,18 +1669,21 @@
 [submodule "src/law/lszoszk/lean-law-map"]
 	path = src/law/lszoszk/lean-law-map
 	url = https://github.com/lszoszk/lean-law-map.git
-[submodule "jillclimb"]
+[submodule "src/openai/jillclimb"]
 	path = src/openai/jillclimb
 	url = https://github.com/openai/jillclimb.git
-[submodule "crypto-notes"]
+[submodule "src/anthropic/crypto-notes"]
 	path = src/anthropic/crypto-notes
 	url = https://github.com/anthropics/crypto-notes.git
-[submodule "quantum-topology"]
+[submodule "src/individual/formal-math-library/quantum-topology"]
 	path = src/individual/formal-math-library/quantum-topology
 	url = https://github.com/formal-math-library/quantum-topology.git
-[submodule "nagi-quant"]
+[submodule "src/individual/nagisanzenin/nagi-quant"]
 	path = src/individual/nagisanzenin/nagi-quant
 	url = https://github.com/nagisanzenin/nagi-quant.git
-[submodule "lean-world-laws"]
+[submodule "src/law/lists/kaminskypavel/lean-world-laws"]
 	path = src/law/lists/kaminskypavel/lean-world-laws
 	url = https://github.com/kaminskypavel/lean-world-laws.git
+[submodule "src/microsoft/FrodoKEM_on_Rust"]
+	path = src/microsoft/FrodoKEM_on_Rust
+	url = https://github.com/microsoft/FrodoKEM_on_Rust.git
