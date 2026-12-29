@@ -1687,3 +1687,6 @@
 [submodule "src/microsoft/FrodoKEM_on_Rust"]
 	path = src/microsoft/FrodoKEM_on_Rust
 	url = https://github.com/microsoft/FrodoKEM_on_Rust.git
+[submodule "src/individual/constantterm/gln"]
+	path = src/individual/constantterm/gln
+	url = https://github.com/constantterm/gln.git
