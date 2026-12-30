@@ -1696,3 +1696,6 @@
 [submodule "src/individual/Thraetaona/rudolph-1976-lean"]
 	path = src/individual/Thraetaona/rudolph-1976-lean
 	url = https://github.com/Thraetaona/rudolph-1976-lean.git
+[submodule "src/individual/latticedefect/unified-field-lean"]
+	path = src/individual/latticedefect/unified-field-lean
+	url = https://github.com/latticedefect/unified-field-lean.git
