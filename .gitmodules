@@ -1693,3 +1693,6 @@
 [submodule "src/group/bensilone/publicpaper"]
 	path = src/group/bensilone/publicpaper
 	url = https://github.com/bensilone/publicpaper.git
+[submodule "src/individual/Thraetaona/rudolph-1976-lean"]
+	path = src/individual/Thraetaona/rudolph-1976-lean
+	url = https://github.com/Thraetaona/rudolph-1976-lean.git
