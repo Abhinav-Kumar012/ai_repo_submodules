@@ -1690,3 +1690,6 @@
 [submodule "src/individual/constantterm/gln"]
 	path = src/individual/constantterm/gln
 	url = https://github.com/constantterm/gln.git
+[submodule "src/group/bensilone/publicpaper"]
+	path = src/group/bensilone/publicpaper
+	url = https://github.com/bensilone/publicpaper.git
