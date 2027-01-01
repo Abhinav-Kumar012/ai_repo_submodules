@@ -1699,3 +1699,6 @@
 [submodule "src/individual/latticedefect/unified-field-lean"]
 	path = src/individual/latticedefect/unified-field-lean
 	url = https://github.com/latticedefect/unified-field-lean.git
+[submodule "src/anomalyco/blood"]
+	path = src/anomalyco/blood
+	url = https://github.com/anomalyco/blood.git
